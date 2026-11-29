@@ -1,0 +1,200 @@
+{
+  "_sources": {
+    "website": "https://chesterlongroofing.wixsite.com/home (checked 2026-11-29): free Wix site (©2017). 'A Licensed Roofing Contractor With Years of Experience. Chester Long Roofing has been serving as a leading Roofing Contractor since 1981 ... from the most complex and large scale construction projects to the smallest of repair jobs ... get in touch for your free estimate.' Services: Gutter Declogging, Complete Re-Roofing, Slate Repair. Book Online: Inspection (2 hr, $100), Itemization (4 hr, $200). Contact: 330-539-2438 (330-539-CHET), 1128 6th St NW, Canton, Ohio 44703, ChesterLongRoofing@gmail.com. Social icons link to Wix's own pages.",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'Chester Long Roofing', 5.0 stars from 4 reviews, 'Roofing contractor', 1128 6th St NW, Canton, OH 44703 (matches the site). Marked 'Temporarily closed' and lists phone +1 330-454-3464 (differs from the site's 330-539-2438). Reviews all 7-8 years old; one is by 'CHESTER LONG' and one by 'Sara Long' (likely family), so only Zanial Franklin's is quoted.",
+    "brand": "From their own site and logo: black header and logo plate with red script lettering and red headings. primary = brick red #b8322a (white 6.0:1), dark = near-black #141414 (white 18.4:1), accent = light coral #f08a76 (7.5:1 on dark). Taken by eye from the site; confirm with the owner. Concept mark (stacked slate scales) is original.",
+    "reviews": "Google Reviews tab, same session: Zanial Franklin, 5 stars, 7 years ago, copied verbatim."
+  },
+  "gap": "Google lists the business as 'Temporarily closed' with a different phone number than the website, and the 2017 Wix site's social links point to Wix itself, so homeowners who search for a Canton roofer are told Chester Long isn't working.",
+  "market": "US",
+  "company": {
+    "name": "Chester Long Roofing",
+    "trade": "Roofing and slate repair",
+    "city": "Canton, OH",
+    "serviceArea": [
+      "Canton"
+    ],
+    "phone": "330-539-2438"
+  },
+  "logo": {
+    "initials": "CL",
+    "tagline": "Roofing & Slate Repair · Canton, OH",
+    "svg": "/assets/logos/chester-long-roofing.svg"
+  },
+  "brand": {
+    "primary": "#b8322a",
+    "dark": "#141414",
+    "accent": "#f08a76"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Chester Long Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 4,
+    "profileUrl": "https://www.google.com/maps/place/Chester+Long+Roofing/@40.8035579,-81.3849218,17z/data=!3m1!4b1!4m6!3m5!1s0x8836d17f7601a725:0x19bb0dce05441187!8m2!3d40.8035579!4d-81.3849218!16s%2Fg%2F11gjs74yg_"
+  },
+  "hero": {
+    "eyebrow": "Roofer in Canton, OH since 1981",
+    "headline": "Roofing and slate repair in Canton.",
+    "subhead": "Complete re-roofs, slate repair and gutter work, from a Canton roofer working since 1981. Tell us about your roof and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Roofing since 1981",
+      "Big jobs and small repairs",
+      "Fair prices"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Slate repair",
+      "Complete re-roof",
+      "Gutters or inspection"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Chester Long Roofing assistant. Leak, loose slate or a roof that's had its day? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "A Canton roofer since 1981.",
+    "body": "Chester Long has been roofing since 1981, on everything from large re-roofing jobs to the smallest repair. Clients come first, and he goes the extra mile to get it right.",
+    "cards": [
+      {
+        "title": "Older homes",
+        "body": "Slate roofs repaired by someone who knows how they go together."
+      },
+      {
+        "title": "Worn-out roofs",
+        "body": "Complete re-roofs when patching no longer makes sense."
+      },
+      {
+        "title": "Small fixes",
+        "body": "Leaks, loose pieces and clogged gutters handled too."
+      }
+    ],
+    "closing": "Tell us what's going on up there and we'll take a look."
+  },
+  "problems": {
+    "headline": "A leaking roof shouldn't mean a runaround.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "A leak that waits while you chase roofers."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A cheap patch that turns into a big bill."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A tarp on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and old shingles left in the yard."
+      }
+    ],
+    "bridge": "You need an experienced roofer who tells it straight and fixes it right."
+  },
+  "solutions": {
+    "headline": "Re-roofs, slate repair and gutters.",
+    "services": [
+      {
+        "title": "Complete re-roofing",
+        "body": "Old roofs stripped and replaced, done efficiently and built to last.",
+        "photo": "siding"
+      },
+      {
+        "title": "Slate repair",
+        "body": "Cracked, slipped and missing slates replaced to match your roof.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Gutters & inspections",
+        "body": "Gutter declogging and roof inspections with an itemized report.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Estimate. Roof it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form or give Chester a call."
+      },
+      {
+        "title": "Look & free estimate",
+        "body": "An honest look at the roof and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Repairs or a full re-roof, done efficiently and reliably."
+      },
+      {
+        "title": "Final check",
+        "body": "Everything checked and cleaned up before we leave."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Canton homeowners call Chester Long.",
+    "themes": [
+      {
+        "title": "Since 1981",
+        "body": "Over four decades of roofing experience."
+      },
+      {
+        "title": "Slate know-how",
+        "body": "Repairs on the older roofs many crews avoid."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Quality work at a fair price, a repeat client says."
+      },
+      {
+        "title": "Any size job",
+        "body": "From a single repair to a complete re-roof."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Zanial Franklin",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "They do quality work at a fair price. I’ve had them do work on my roof several times. A+"
+    }
+  ],
+  "finalCta": {
+    "headline": "Need your roof looked at?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "microcopy": "No pressure. Just an honest answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "Do you repair slate roofs?",
+      "a": "Yes. Slate repair is one of our specialties, from a few cracked slates to larger sections."
+    },
+    {
+      "q": "Do I need a whole new roof?",
+      "a": "Not always. We'll tell you honestly whether a repair will do or a re-roof makes more sense."
+    },
+    {
+      "q": "Do you clean out gutters?",
+      "a": "Yes. Gutter declogging, plus a look at the roof while we're up there."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Chester, you get a text and email confirmation, and he follows up to set up a look at your roof."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
