@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://dangoodcarpentry.godaddysites.com/ (checked 2026-11-29): free GoDaddy site, 'Call for a FREE Quote Today!', slogan 'How Good Are We? We're Dan Good!'. Priorities: craftsmanship, reliability ('open communication ... transparent scheduling'), service. Services page: woodworking projects (keepsake boxes, butcher blocks, Adirondack chairs), finish carpentry (crown molding, faux beams, wainscot, interior doors, window trim, mantles), assembly services, custom drums, remodels and renovations (kitchens), repair expertise (wood rot, storm damage). About: family-owned; Daniel Sanchez has done construction since high school (rough framing, finish carpentry, painting, tiling, HVAC, some commercial), started the business in 2023; Savannah Sanchez keeps him on schedule. Contact: 'To get a free quote ... just drop us a line', DanGoodCarpentryLLC@gmail.com, (940) 447-1018, hours Mon-Fri 6am-4pm, Sat 6am-12pm. Socials: Facebook, Instagram, TikTok, YouTube.",
+    "location": "Google search (2026-11-29): Facebook page 'Dan Good Carpentry | Fort Worth TX', 'Carpentry and remodeling', 221 followers, phone (940) 447-1018 (matches the site and sheet). Facebook posts: floating shelves, an arbor built for The Bowden Events & Weddings (Jun 2023).",
+    "listing": "Google Maps search for 'Dan Good Carpentry LLC TX' (2026-11-29, user's Chrome) shows no listing for this business. google = null, no reviews. The Facebook page shows 5.0 from 4 recommendations; not used (not Google, text not checked).",
+    "brand": "From their own site: charcoal header bar (#2b2b2b-ish) with a light wordmark and warm wood tones (theme-color #fcdcb9). primary = walnut #8a5a2b (white 5.9:1), dark = charcoal #222120 (white 16.1:1), accent = wood shaving #f2c48d (10.0:1 on dark). Taken by eye from the site; confirm with the owner."
+  },
+  "gap": "No Google Business Profile at all, so the business doesn't show up when Fort Worth homeowners search for a carpenter, and the free GoDaddy site splits carpentry work between custom drum pages and 'Fun Facts About Wood' with the quote form tucked onto a separate Contact page.",
+  "market": "US",
+  "company": {
+    "name": "Dan Good Carpentry LLC",
+    "trade": "Finish carpentry and remodeling",
+    "city": "Fort Worth, TX",
+    "serviceArea": [
+      "Fort Worth"
+    ],
+    "phone": "(940) 447-1018"
+  },
+  "logo": {
+    "initials": "DG",
+    "tagline": "Finish Carpentry · Fort Worth, TX",
+    "svg": "/assets/logos/dan-good-carpentry-llc.svg"
+  },
+  "brand": {
+    "primary": "#8a5a2b",
+    "dark": "#222120",
+    "accent": "#f2c48d"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Dan Good Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned carpenter, Fort Worth, TX",
+    "headline": "Finish carpentry and remodels in Fort Worth.",
+    "subhead": "Crown molding, trim, doors, mantles, shelves and kitchen remodels, built by a family-owned shop that sweats the details. Send a few photos and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Family-owned",
+      "Transparent scheduling",
+      "Own woodworking shop"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Trim, molding or doors",
+      "Remodel or renovation",
+      "Repair (wood rot, storm)",
+      "Custom woodwork or shelves"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Dan Good Carpentry assistant. Got some trim, a remodel or a custom piece in mind? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "How good are we? We're Dan Good.",
+    "body": "Daniel Sanchez has been building since high school, from rough framing and tile to finish carpentry. In 2023 he and Savannah turned it into a family business built on craftsmanship, reliability and service.",
+    "cards": [
+      {
+        "title": "Finish work",
+        "body": "Crown molding, faux beams, wainscot, window trim and mantles."
+      },
+      {
+        "title": "Remodels",
+        "body": "Outdated rooms and kitchens made more functional."
+      },
+      {
+        "title": "Shop-built pieces",
+        "body": "Floating shelves, butcher blocks and furniture from our own shop."
+      }
+    ],
+    "closing": "Send a few photos and Daniel will take a look."
+  },
+  "problems": {
+    "headline": "Good carpentry shouldn't be this hard to book.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting days to hear back about a small job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that changes once the work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Jobs that drag on with no idea when they'll finish."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Gappy miters and trim that doesn't sit flat."
+      }
+    ],
+    "bridge": "You need a carpenter who keeps you posted and gets the details right."
+  },
+  "solutions": {
+    "headline": "Trim, remodels, repairs and custom woodwork.",
+    "services": [
+      {
+        "title": "Finish carpentry",
+        "body": "Crown molding, wainscot, faux beams, interior doors, window trim and mantles.",
+        "photo": "door"
+      },
+      {
+        "title": "Remodels & renovations",
+        "body": "Kitchens and rooms reworked to fit how you live now.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Repairs & custom pieces",
+        "body": "Wood rot and storm damage fixed properly, plus shelves and shop-built furniture.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Clear plan. Clean cuts. Done on schedule.",
+    "steps": [
+      {
+        "title": "Send your project",
+        "body": "Use the form with a few photos, or give Daniel a call."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price and a realistic schedule for the work."
+      },
+      {
+        "title": "Build & updates",
+        "body": "Open communication so you always know where the job stands."
+      },
+      {
+        "title": "Final walk-through",
+        "body": "Every joint and finish checked with you before we call it done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Fort Worth homeowners call Dan Good.",
+    "themes": [
+      {
+        "title": "Craftsmanship",
+        "body": "Beautiful and practical work on every job, big or small."
+      },
+      {
+        "title": "Reliability",
+        "body": "Deadlines met and other trades coordinated."
+      },
+      {
+        "title": "Family-owned",
+        "body": "You deal with Daniel and Savannah directly."
+      },
+      {
+        "title": "A real workshop",
+        "body": "Custom pieces built in-house, down to handmade drums."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a carpentry project in mind?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Just good work."
+  },
+  "faq": [
+    {
+      "q": "Do you take small jobs?",
+      "a": "Yes. From a single mantle or a set of floating shelves to a full remodel."
+    },
+    {
+      "q": "Can you build custom pieces?",
+      "a": "Yes. Our shop builds shelves, butcher blocks, outdoor furniture and more."
+    },
+    {
+      "q": "Do you repair wood rot and storm damage?",
+      "a": "Yes, and we fix the cause properly rather than covering up related problems."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Daniel, you get a text and email confirmation, and he follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
