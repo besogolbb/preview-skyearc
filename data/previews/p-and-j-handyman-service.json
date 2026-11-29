@@ -1,0 +1,183 @@
+{
+  "_sources": {
+    "website": "https://pandjhandymanservice.godaddysites.com/ (checked 2026-11-29): free GoDaddy site (©2020). Banner 'Contact us for a FREE quote!'. Home: 'Let's make your house a home! Your home repair solutions', Book Online, newsletter '10% off your first service'. About: 'I have always loved fixing things ... From woodworking to electrical installation ... skills you need for household repairs and improvements ... a major repair or a renovation ... at a fair price ... get the job done right the first time ... full consultation to explain available options'. Services: Repairs; Maintenance & Home Services ('take care of your honey-do list', 'Call for a free consultation'). Contact: '24 Hour Emergency Service Available ... For emergency service, please contact us by phone', email-only form, PNJHANDYMANSERV@GMAIL.COM, hours Mon-Fri 7-5, Sat 7-3, areas served 'Palmyra, PA & Surrounding Area', 484-948-8521. Hero photo is a generic stock image.",
+    "listing": "Google Business Profile (2026-11-29, user's Chrome): 'P&J Handyman Services', Handyman, 'Open 24 hours', phone +1 484-948-8521 (matches); no reviews, no photos, no website ('Add website' prompt). https://www.google.com/maps/place/P%26J+Handyman+Services/@40.3009495,-76.5614295,12z/data=!3m1!4b1!4m6!3m5!1s0xa0fa6c753c9fc935:0x990acc56f8af345!8m2!3d40.3009496!4d-76.5614295!16s%2Fg%2F11l2zyp347 . google = null (no rating yet).",
+    "brand": "No brand colours: the site is a GoDaddy template (beige #f3f2ea, black text) with a stock hero photo, and the Google listing has no photos to sample. brand omitted, defaults apply."
+  },
+  "gap": "The Google listing has no website link, no photos and no reviews, and the GoDaddy site's contact form only asks for an email address, so a 24-hour handyman gives homeowners almost nothing to go on.",
+  "market": "US",
+  "company": {
+    "name": "P&J Handyman Service",
+    "trade": "Handyman and home repairs",
+    "city": "Palmyra, PA",
+    "serviceArea": [
+      "Palmyra"
+    ],
+    "phone": "484-948-8521"
+  },
+  "logo": {
+    "initials": "PJ",
+    "tagline": "Handyman & Repairs · Palmyra, PA",
+    "svg": "/assets/logos/p-and-j-handyman-service.svg"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "P&J Handyman",
+  "google": null,
+  "hero": {
+    "eyebrow": "Handyman in Palmyra, PA",
+    "headline": "Handyman and home repairs in Palmyra.",
+    "subhead": "Repairs, maintenance and small renovations, from woodworking to fixture installs, done right the first time at a fair price. Emergency calls answered 24 hours.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "24-hour emergency service",
+      "Fair prices",
+      "Done right the first time"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Job type",
+    "options": [
+      "Repair",
+      "Honey-do list",
+      "Small renovation",
+      "Emergency"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the P&J Handyman assistant. Got a repair or a honey-do list? Tell me what needs doing and I'll help you get a free quote.",
+  "about": {
+    "headline": "Your home repair solution.",
+    "body": "P&J has always loved fixing things. From woodworking to installs, we bring the skills and experience for household repairs and improvements, and explain your options before any work starts.",
+    "cards": [
+      {
+        "title": "Repairs",
+        "body": "Doors, trim, fixtures and the things that stopped working."
+      },
+      {
+        "title": "Maintenance",
+        "body": "The honey-do list handled before small problems grow."
+      },
+      {
+        "title": "Small renovations",
+        "body": "Updates and improvements at a fair price."
+      }
+    ],
+    "closing": "Send your list and we'll take a look."
+  },
+  "problems": {
+    "headline": "Small jobs shouldn't be hard to get done.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back for a small job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No idea what a repair will cost until the bill."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Waiting weeks for someone to show up."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Fixes that need fixing again."
+      }
+    ],
+    "bridge": "You need a handyman who shows up, explains the options and does it right the first time."
+  },
+  "solutions": {
+    "headline": "Repairs, maintenance and renovations.",
+    "services": [
+      {
+        "title": "Home repairs",
+        "body": "Doors, trim, woodwork and fixtures repaired properly.",
+        "photo": "door"
+      },
+      {
+        "title": "Maintenance & honey-do lists",
+        "body": "Regular upkeep so small problems don't become big damage.",
+        "photo": "deck"
+      },
+      {
+        "title": "Small renovations",
+        "body": "Room updates and improvements with a full consultation first.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Tell us. Quote it. Fix it right.",
+    "steps": [
+      {
+        "title": "Send your list",
+        "body": "Use the form, or call for emergencies any time."
+      },
+      {
+        "title": "Consultation & quote",
+        "body": "We explain your options and give you a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done right the first time, with constant communication."
+      },
+      {
+        "title": "Final check",
+        "body": "We walk through the work with you before we leave."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Palmyra homeowners call P&J.",
+    "themes": [
+      {
+        "title": "24-hour emergencies",
+        "body": "Call any time when something can't wait."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Professional skills without the big-company price."
+      },
+      {
+        "title": "Done right",
+        "body": "The job finished properly the first time."
+      },
+      {
+        "title": "Options explained",
+        "body": "A full consultation so you choose what's right."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a list that needs doing?",
+    "body": "Send your list or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Emergencies: call any time."
+  },
+  "faq": [
+    {
+      "q": "Do you take emergency calls?",
+      "a": "Yes. 24-hour emergency service is available. Call 484-948-8521."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Palmyra, PA and the surrounding area."
+    },
+    {
+      "q": "Can I send a list of small jobs?",
+      "a": "Yes. Send the whole honey-do list and we'll quote it in one visit."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to P&J, you get a text and email confirmation, and we follow up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
