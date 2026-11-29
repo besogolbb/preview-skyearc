@@ -1,0 +1,206 @@
+{
+  "_sources": {
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'TNS Construction, LLC', 5.0 stars from 1 review, category 'Home builder', opens 8 AM Mon, website godaddysites.com, phone +1 262-751-9656 (matches the sheet). Drawn service area covers the Charlotte metro: Concord, Kannapolis, Harrisburg, Huntersville, Charlotte, Mint Hill, Matthews.",
+    "website": "https://tnsconstructionllc.godaddysites.com/ (checked 2026-11-29): free GoDaddy site. 'Transforming Spaces with Precision. Professional building contractor with an eye for detail.' Founded 2021 in Concord, NC. Owner Tionn Nash, 'over 20 years of physically building as well as supervising' projects incl. rough and finish carpentry, custom homes, full gut rehab, kitchens, bathrooms, basements, roofing. Services listed: remodeling/renovations/additions for kitchens, bathrooms, basements, garages, decks, living rooms, fireplaces; new homes design/build. Gallery: deck replacement. 'We stay in constant communication with our customers until the job is done. To get a free quote ... just drop us a line.' 'Get a Free Quote!' form at the bottom (name, email, phone, address, attach files). Call or text 262-751-9656, tnsconstruction2021@gmail.com, Instagram @tnsconstructionllc. Testimonials section empty.",
+    "brand": "No brand colours online (GoDaddy template, theme-color #e1dad2 is the template's beige). Sampled from their own listing cover photo (white shaker kitchen with a navy-slate island): primary = island navy #34506f (white 8.3:1), dark = near-black #15181d (white 17.8:1), accent = light steel blue #8fb3dc (8.2:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner.",
+    "reviews": "Google Reviews tab, same session: the only review, 5 stars, by Joel Bliss (4 years ago), copied verbatim."
+  },
+  "gap": "Free GoDaddy subdomain with the quote form buried at the very bottom: the homepage opens on a generic 'Contact Us' button, the testimonials block is empty and only one Google review shows, so a 20-year remodeler looks newer and smaller than he is.",
+  "market": "US",
+  "company": {
+    "name": "TNS Construction, LLC",
+    "trade": "Kitchen and bathroom remodeling",
+    "city": "Concord, NC",
+    "serviceArea": [
+      "Concord",
+      "Kannapolis",
+      "Harrisburg",
+      "Huntersville",
+      "Charlotte",
+      "Mint Hill",
+      "Matthews"
+    ],
+    "phone": "262-751-9656"
+  },
+  "logo": {
+    "initials": "TNS",
+    "tagline": "Kitchens & Baths · Concord, NC",
+    "svg": "/assets/logos/tns-construction-llc.svg"
+  },
+  "brand": {
+    "primary": "#34506f",
+    "dark": "#15181d",
+    "accent": "#8fb3dc"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "TNS Construction",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/TNS+Construction,+LLC/@35.2466374,-80.7507669,10z/data=!3m1!4b1!4m6!3m5!1s0x2efd4fab79920c4d:0xfbe5f2658d4fc7af!8m2!3d35.2466374!4d-80.750767!16s%2Fg%2F11nns7ljgp"
+  },
+  "hero": {
+    "eyebrow": "Kitchen and bath remodeler, Concord, NC",
+    "headline": "Kitchen and bathroom remodeling in Concord.",
+    "subhead": "Kitchens, bathrooms, basements and decks, built by an owner with over 20 years on the tools. Send a few photos and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "20+ years building",
+      "Owner on every job",
+      "Constant communication"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen",
+      "Bathroom",
+      "Basement or garage",
+      "Deck or addition"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the TNS Construction assistant. Planning a kitchen, bath or basement remodel? Tell me a little about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Remodels built with precision, start to finish.",
+    "body": "Tionn Nash has spent over 20 years building and supervising everything from finish carpentry and full gut rehabs to custom homes. Since 2021 he's brought that experience to homeowners around Concord and Charlotte.",
+    "cards": [
+      {
+        "title": "Kitchens & baths",
+        "body": "Cabinets, counters, tile and layouts reworked for how you live."
+      },
+      {
+        "title": "More living space",
+        "body": "Basements, garages and living rooms finished out properly."
+      },
+      {
+        "title": "Outdoors & additions",
+        "body": "Deck replacements, additions and new home design/build."
+      }
+    ],
+    "closing": "Send a few photos and Tionn will take a look."
+  },
+  "problems": {
+    "headline": "Remodeling shouldn't feel like a gamble.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Waiting weeks just to get a number."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A budget that grows once the walls are open."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for months."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Gaps, crooked tile and trim that doesn't line up."
+      }
+    ],
+    "bridge": "You need one experienced builder who keeps you in the loop until the job is done."
+  },
+  "solutions": {
+    "headline": "Kitchens, baths and the rest of the house.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "Cabinets, islands, counters and full gut rehabs, finished with an eye for detail.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom remodels",
+        "body": "Showers, tile and vanities rebuilt from the studs out.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Basements, decks & additions",
+        "body": "Basements, garages, fireplaces, deck replacements and additions.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Clear scope. Steady updates. A clean finish.",
+    "steps": [
+      {
+        "title": "Send your project",
+        "body": "Use the form with a few photos, or call or text Tionn."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Tionn looks at the space and lays out a clear scope and price."
+      },
+      {
+        "title": "Build & updates",
+        "body": "Constant communication from demo day to the final walk-through."
+      },
+      {
+        "title": "Final walk-through",
+        "body": "Every detail checked with you before the job is called done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Concord homeowners call TNS.",
+    "themes": [
+      {
+        "title": "20+ years building",
+        "body": "From finish carpentry to custom homes and full gut rehabs."
+      },
+      {
+        "title": "Owner-run",
+        "body": "You deal with Tionn, not a call center."
+      },
+      {
+        "title": "Constant communication",
+        "body": "Kept in the loop until the job is done."
+      },
+      {
+        "title": "Honors his word",
+        "body": "5.0 on Google from a client who says so."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Joel Bliss",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Someone who honors their word"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to remodel?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a clear free estimate before any work is booked.",
+    "microcopy": "No pressure. Just straight answers."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Concord and the Charlotte area, including Kannapolis, Harrisburg, Huntersville, Mint Hill and Matthews."
+    },
+    {
+      "q": "Do you do full gut remodels?",
+      "a": "Yes. Kitchens, bathrooms and basements, from a refresh to a full gut rehab."
+    },
+    {
+      "q": "Can I send photos for an estimate?",
+      "a": "Yes. Attach photos to the form or text them to 262-751-9656 and we'll take a look."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Tionn, you get a text and email confirmation, and he follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
