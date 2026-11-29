@@ -112,8 +112,9 @@ Use the installed `logo-design` skill (`~/.claude/skills/logo-design`, run its s
 | `rooftiles` | `public/assets/roofing/photo-tiles{-500,-960,,-hero}.webp` | Close-up of interlocking concrete roof tiles after rain | CC BY-SA 4.0 |
 | `brokentiles` | `public/assets/roofing/photo-brokentiles{-500,-960,}.webp` | Pile of broken grey concrete roof tiles with moss | CC0 |
 | `tilemoss` | `public/assets/roofing/photo-moss{-500,-960,}.webp` | Moss and lichen on a weathered cement tile (a "before" shot) | Public domain |
+| `fence` | `public/assets/fencing/photo-fence{-500,-960,,-hero}.webp` | White timber privacy fence with a slatted top, red house behind, snow (fencing) | CC0 |
 
-`{-500,-960,}` means three files: `…-500.webp`, `…-960.webp` and `….webp` (1280w). Only keys with a `-hero` file are sharp enough for the full-width hero: **`kitchen`, `plumbing`, `framing`, `stairs`, `siding`, `driveway`, `rooftiles`**. Use one of those for `hero.photo`.
+`{-500,-960,}` means three files: `…-500.webp`, `…-960.webp` and `….webp` (1280w). Only keys with a `-hero` file are sharp enough for the full-width hero: **`kitchen`, `plumbing`, `framing`, `stairs`, `siding`, `driveway`, `rooftiles`, `fence`**. Use one of those for `hero.photo`.
 
 Note: the key and the file stem don't always match (`rooftiles` → `photo-tiles`, `tilemoss` → `photo-moss`). Always reference the **key** in JSON.
 
@@ -130,6 +131,7 @@ Fit by trade: metal roofs → `roofing`; concrete/terracotta tile roofs → `roo
 | `electrical` | electrical, kitchen, framing |
 | `builders` | framing, kitchen, deck |
 | `concrete` | driveway, sidewalk, asphalt |
+| `fencing` | fence, gate, deck |
 
 Pick the 3 service photos to match the 3 real services (a decking service gets `deck`, not `kitchen`). Never use the same photo on two cards unless the library has nothing closer.
 

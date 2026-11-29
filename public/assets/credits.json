@@ -285,6 +285,22 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Front_door_of_house_with_staging_for_sale.jpg",
    "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-fence.webp",
+   "files": [
+    "photo-fence-500.webp",
+    "photo-fence-960.webp",
+    "photo-fence.webp",
+    "photo-fence-hero.webp"
+   ],
+   "id": "fence-estormiz",
+   "alt": "Fence Pursitie Oulu 20170305",
+   "by": "Estormiz",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Fence_Pursitie_Oulu_20170305.jpg",
+   "source": "Wikimedia Commons"
   }
  ]
 }

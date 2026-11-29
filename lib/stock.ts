@@ -155,6 +155,19 @@ export const STOCK = {
     licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Front_door_of_house_with_staging_for_sale.jpg",
   },
+  fence: {
+    id: "fence-estormiz",
+    base: "fencing/photo-fence",
+    w: 1280,
+    h: 909,
+    large: true,
+    hero: { w: 2200, h: 1563 },
+    alt: "White timber privacy fence with a slatted top in front of a red house",
+    by: "Estormiz",
+    licence: "CC0",
+    licenceUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    page: "https://commons.wikimedia.org/wiki/File:Fence_Pursitie_Oulu_20170305.jpg",
+  },
   stairs: {
     id: "stairs-vastateparks",
     base: "carpentry/photo-stairs",
@@ -289,6 +302,7 @@ export const NICHES = {
   electrical: ["electrical", "kitchen", "framing"],
   builders: ["framing", "kitchen", "deck"],
   concrete: ["driveway", "sidewalk", "asphalt"],
+  fencing: ["fence", "gate", "deck"],
 } satisfies Record<string, StockKey[]>;
 
 export type NicheKey = keyof typeof NICHES;
