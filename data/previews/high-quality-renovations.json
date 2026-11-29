@@ -1,0 +1,186 @@
+{
+  "_sources": {
+    "website": "https://highqualityrenovations.godaddysites.com/ (checked 2026-11-29): free GoDaddy site, banner 'Call for a FREE Quote Today!', stock kitchen hero, 37-photo gallery. 'Our services for a remodel start at 7-10k for labor you buy the materials we do all the work'. Bathroom and kitchen upgrade articles (borrowed copy). Services page: permits, remodels and renovations (kitchen), repair expertise (wood rot, storm damage) - template text. About Us page is still the template placeholder ('Welcome visitors & announce promotions'). Contact: 'To get a free quote ... drop us a line', name Donye Davis, 522 W Riverside Ave Ste N, Spokane (labelled 'REGISTERED AGENT, LLC'), (425) 532-8494, Renovationshighquality@gmail.com, Mon-Fri 8-5.",
+    "location": "Sheet says Spokane, WA. The Spokane address on the site is a registered-agent mailing address, not a work location. A Google search for the phone shows the business on Yelp's 'Carpentry / Bathroom Remodel / Contractors in South Hill, WA' lists with (425) 532-8494; Yelp itself showed a device-verification screen, so the listing wasn't opened. Page uses 'South Hill, WA'; confirm the service area with the owner.",
+    "listing": "Google Maps search 'High Quality Renovations Spokane WA' (2026-11-29, user's Chrome): no listing for this business (only similarly named competitors). google = null, no reviews.",
+    "brand": "No logo or brand online. The only colour the owner chose is the site theme, a lavender grey #c3c4ce (banner). Palette built on that hue: primary = slate periwinkle #4b5178 (white 7.6:1), dark = deep navy #171a2b (white 17.2:1), accent = the site's #c3c4ce (9.9:1 on dark). Confirm with the owner."
+  },
+  "gap": "No Google Business Profile, and the free GoDaddy site still shows template placeholder text on its About page and a Spokane registered-agent address as its location, so homeowners can't tell who High Quality Renovations is or where it works.",
+  "market": "US",
+  "company": {
+    "name": "High Quality Renovations",
+    "trade": "Kitchen and bathroom remodeling",
+    "city": "South Hill, WA",
+    "phone": "(425) 532-8494"
+  },
+  "logo": {
+    "initials": "HQ",
+    "tagline": "Kitchens & Baths · Washington",
+    "svg": "/assets/logos/high-quality-renovations.svg"
+  },
+  "brand": {
+    "primary": "#4b5178",
+    "dark": "#171a2b",
+    "accent": "#c3c4ce"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "High Quality Renovations",
+  "google": null,
+  "hero": {
+    "eyebrow": "Kitchen and bath remodeler, Washington",
+    "headline": "Kitchen and bathroom remodeling in South Hill.",
+    "subhead": "Cabinets, countertops, fixtures and full kitchen and bath remodels, with straightforward labor pricing. Send a few photos and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Kitchens & bathrooms",
+      "Clear labor pricing",
+      "Repairs too"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Bathroom remodel",
+      "Cabinets, counters or fixtures",
+      "Repair (wood rot, storm)"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the High Quality Renovations assistant. Planning a kitchen or bathroom update? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Bigger-ticket results without the big-ticket labor bill.",
+    "body": "High Quality Renovations focuses on kitchens and bathrooms, the rooms that matter most to how you live and what your home is worth. Donye keeps pricing simple so a remodel feels within reach.",
+    "cards": [
+      {
+        "title": "Kitchens",
+        "body": "Cabinets, countertops, lighting, faucets and appliances updated."
+      },
+      {
+        "title": "Bathrooms",
+        "body": "Showers, vanities and tile for one of the best-return projects."
+      },
+      {
+        "title": "Repairs",
+        "body": "Wood rot and storm damage fixed without covering up problems."
+      }
+    ],
+    "closing": "Send a few photos and Donye will take a look."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't come with sticker shock.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting weeks just to hear a number."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Labor and materials blurred into one big total."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "No kitchen or bathroom for months."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Cabinet doors and tile that don't line up."
+      }
+    ],
+    "bridge": "You need a remodeler who prices it clearly and keeps you posted until it's done."
+  },
+  "solutions": {
+    "headline": "Kitchens, bathrooms and repairs.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "New cabinetry, countertops, light fixtures, faucets and appliances.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom remodels",
+        "body": "Showers, tile, vanities and fixtures for a bathroom that adds value.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Home repairs",
+        "body": "Wood rot and storm damage repaired properly, not just covered up.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Clear price. Steady updates. Clean finish.",
+    "steps": [
+      {
+        "title": "Send your project",
+        "body": "Use the form with a few photos, or give Donye a call."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear labor price, with materials you choose."
+      },
+      {
+        "title": "Build & updates",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Final walk-through",
+        "body": "Every detail checked with you before we call it finished."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why homeowners call High Quality Renovations.",
+    "themes": [
+      {
+        "title": "Clear pricing",
+        "body": "Labor priced up front; you buy the materials you want."
+      },
+      {
+        "title": "Kitchen & bath focus",
+        "body": "The two rooms that add the most value."
+      },
+      {
+        "title": "Communication",
+        "body": "In touch until the job is done."
+      },
+      {
+        "title": "Repairs done right",
+        "body": "Root problems fixed, not hidden."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new kitchen or bath?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Just a clear number."
+  },
+  "faq": [
+    {
+      "q": "How is a remodel priced?",
+      "a": "Remodel labor typically starts around $7,000 to $10,000. You buy the materials you want, and we do all the work."
+    },
+    {
+      "q": "Can I choose my own materials?",
+      "a": "Yes. You pick and buy the cabinets, counters and fixtures; we install them."
+    },
+    {
+      "q": "Do you do repairs as well as remodels?",
+      "a": "Yes. Wood rot, storm damage and other repairs, handled so related problems aren't covered up."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your project."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Donye, you get a text and email confirmation, and Donye follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
