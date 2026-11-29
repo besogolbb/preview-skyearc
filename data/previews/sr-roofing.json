@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://momohossini1002015.wixsite.com/srroofing (checked 2026-11-29): free Wix site. 'Masterful experience in metal roof Adelaide. With more than 5 years of experience in metal roofing installation and replacement ... residential and commercial properties. Whether the job is for warehouse roofing, a renovation, or your newly built garage'. 'We are a family-owned roofing business in Adelaide'. Services page headings: Skylight Installation, Cladding roof, Roof Replacement, Spinaway Installation, Colorbond sheets installations, Insulation/Blankets, Fascia Installation, Rain gutter and box gutter installation, Roof Batten. Projects: Hallett Cove metal roof (Jan 2021), West Lakes metal sheets (Aug 2022). Contact: 23 O'Grady Dr, Para Hills 5096, Sr.roofing@outlook.com.au, +61 477 036 247 (also a 1300 576 075 link), contact form, Instagram @roofingsr. The home page also names 'Watermaster Roofing' and claims Victorian Plumbing Industry Commission registration - copied text, not used.",
+    "listing": "Google Business Profile (2026-11-29, user's Chrome): 'Srroofing', category 'General contractor', 23 O'Grady Dr, Para Hills SA 5096, opens 7 AM Mon, website momohossini1002015.wixsite.com, phone +61 477 036 247 (matches); no reviews. https://www.google.com/maps/place/Srroofing/@-34.8091948,138.6508706,17z/data=!3m1!4b1!4m6!3m5!1s0x6ab0b5878cbfd041:0x95a24d1e49fe53ed!8m2!3d-34.8091948!4d138.6508706!16s%2Fg%2F11y335hwcp . google = null (no rating yet).",
+    "brand": "No logo or brand colours online. Sampled from their own listing cover photo (new dark blue-grey Colorbond roof under a pale sky): primary = slate blue #3a4a68 (white 8.9:1), dark = near-black #161c1f (white 17.2:1), accent = pale steel #b9c4d2 (9.7:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner."
+  },
+  "gap": "The Google listing has no reviews and is filed as 'General contractor' rather than roofer, and the free Wix site's home page names another company ('Watermaster Roofing'), which can make a homeowner wonder who they're actually hiring.",
+  "market": "AU",
+  "company": {
+    "name": "SR Roofing",
+    "trade": "Metal roofing",
+    "city": "Para Hills, SA",
+    "serviceArea": [
+      "Para Hills",
+      "Northern Adelaide",
+      "Adelaide"
+    ],
+    "phone": "0477 036 247"
+  },
+  "logo": {
+    "initials": "SR",
+    "tagline": "Metal Roofing · Adelaide",
+    "svg": "/assets/logos/sr-roofing.svg"
+  },
+  "brand": {
+    "primary": "#3a4a68",
+    "dark": "#161c1f",
+    "accent": "#b9c4d2"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "SR Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned metal roofers, Para Hills",
+    "headline": "Metal roofing in Para Hills and Adelaide.",
+    "subhead": "Colorbond re-roofs, new metal roofs, gutters, fascia, skylights and whirlybirds for homes, garages and warehouses across Adelaide. Tell us about your roof and get a quote.",
+    "trustLine": [
+      "Metal roofing specialists",
+      "Family owned",
+      "Homes & commercial"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Roof replacement",
+      "New Colorbond roof",
+      "Gutters or fascia",
+      "Skylight or whirlybird"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the SR Roofing assistant. Need a new metal roof, gutters or a skylight? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Healthier, stronger metal roofs.",
+    "body": "SR Roofing is a family-owned Adelaide business with more than 5 years in metal roof installation and replacement, for homes, new garages and warehouses alike. Quality service, materials and workmanship on every job.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Old roofs replaced with new Colorbond sheeting."
+      },
+      {
+        "title": "Garages & sheds",
+        "body": "Metal roofs and cladding for new builds."
+      },
+      {
+        "title": "Commercial",
+        "body": "Warehouse roofing and box gutters."
+      }
+    ],
+    "closing": "Call or send a few photos to arrange an inspection."
+  },
+  "problems": {
+    "headline": "A new roof shouldn't come with headaches.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing roofers for a price on your re-roof."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that appear once the old roof is off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-stripped roof waiting on the weather."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and screws left in the yard."
+      }
+    ],
+    "bridge": "You need metal roofers who quote it clearly and finish on time and on budget."
+  },
+  "solutions": {
+    "headline": "Metal roofs, gutters and the details.",
+    "services": [
+      {
+        "title": "Roof replacement & Colorbond",
+        "body": "Old roofs stripped and replaced with new Colorbond sheets, battens and insulation blankets.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Gutters, fascia & box gutters",
+        "body": "Rain gutters, box gutters and fascia installed for homes and commercial buildings.",
+        "photo": "siding"
+      },
+      {
+        "title": "Skylights, whirlybirds & cladding",
+        "body": "Skylight installation, spinaway whirlybirds and wall cladding.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Roof it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form or call to arrange an inspection."
+      },
+      {
+        "title": "Inspection & quote",
+        "body": "A look at the roof and a clear, written price."
+      },
+      {
+        "title": "The install",
+        "body": "Done to industry standards, on time and on budget."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Final check with you and the site cleaned up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Adelaide homeowners call SR Roofing.",
+    "themes": [
+      {
+        "title": "Metal roof specialists",
+        "body": "Installation and replacement is what we do."
+      },
+      {
+        "title": "Family owned",
+        "body": "Friendly, courteous and professional."
+      },
+      {
+        "title": "Any size job",
+        "body": "From a new garage to a warehouse."
+      },
+      {
+        "title": "On time, on budget",
+        "body": "Like the Hallett Cove re-roof."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Para Hills and across Adelaide, with past jobs from Hallett Cove to West Lakes."
+    },
+    {
+      "q": "Should I replace my tile roof with metal?",
+      "a": "Colorbond is durable, low maintenance and light. We'll inspect your roof and talk you through it."
+    },
+    {
+      "q": "Do you install skylights and whirlybirds?",
+      "a": "Yes. Skylights, spinaway whirlybirds, insulation blankets, gutters and fascia."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to SR Roofing, you get a text and email confirmation, and we follow up to arrange an inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
