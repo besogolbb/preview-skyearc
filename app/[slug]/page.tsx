@@ -151,7 +151,7 @@ function PreviewView({ p }: { p: Preview }) {
                       <Stars rating={g.rating} />
                       <strong>{g.rating.toFixed(1)} Google rating</strong>
                       <span className="pill__sep" aria-hidden="true">·</span>
-                      <span>{g.reviewCount} reviews</span>
+                      <span>{g.reviewCount} {g.reviewCount === 1 ? "review" : "reviews"}</span>
                     </a>
                   ) : (
                     <p className="kicker kicker--light">{eyebrow}</p>
@@ -375,7 +375,7 @@ function PreviewView({ p }: { p: Preview }) {
                       <a className="bridge__score" href={g.profileUrl} target="_blank" rel="noopener noreferrer">
                         <Stars rating={g.rating} />
                         <strong>{g.rating.toFixed(1)}</strong>
-                        <span>from {g.reviewCount} Google reviews</span>
+                        <span>from {g.reviewCount} Google {g.reviewCount === 1 ? "review" : "reviews"}</span>
                       </a>
                     )}
                   </Reveal>
