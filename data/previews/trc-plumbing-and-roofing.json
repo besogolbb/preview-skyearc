@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://trcplumbingandroofing.godaddysites.com/ (checked 2026-11-29): free GoDaddy one-pager (©2021). 'Reliable and honest. Book now for our unparalleled service!' 'Trc plumbing and roofing has 17 years experience in the plumbing industry. Tom and his team service both domestic and commercial areas, whether its a toilet change over, or a new roof needing to be installed'. 'We will provide you with a free consultation to explain all of your available options'. Areas of service: hot water services, storm water, water tanks, new homes, renovations, roofing, guttering, gas, maintenance, wood fires, sewer, backflow testing. 'Call now for an obligation free quote 0402828302 OR email trcplumbing@outlook.com ... For emergency service, to get a free quote ... drop us a line.' WhatsApp link. Gladstone Park, Victoria. Areas served: Northern Melbourne, Western Melbourne, Metro. Quote form at the bottom. Instagram @trcplumbing.",
+    "listing": "Google Maps searches by name + phone and 'TRC Plumbing Gladstone Park VIC' (2026-11-29, user's Chrome): no listing for this business; nearby plumbers show 11-108 reviews. google = null, no reviews.",
+    "brand": "From their own site: big 'TRC' letters in slate navy (#2d3a48) with teal (#20838a theme-color, #4b9196 panel) and mint (#6cc0a0) accents. primary = teal #1b7379 (white 5.6:1), dark = slate navy #22303d (white 13.5:1), accent = mint #6cc0a0 (6.2:1 on dark). Concept mark (pipe tee as a 'T') is original."
+  },
+  "gap": "No Google Business Profile at all, so a plumber and roofer with 17 years' experience doesn't show up for Northern and Western Melbourne searches, where competitors list 10 to 100+ reviews; the free GoDaddy one-pager hides the quote form at the very bottom.",
+  "market": "AU",
+  "company": {
+    "name": "TRC Plumbing and Roofing",
+    "trade": "Plumbing and roofing",
+    "city": "Gladstone Park, VIC",
+    "serviceArea": [
+      "Gladstone Park",
+      "Northern Melbourne",
+      "Western Melbourne",
+      "Metro Melbourne"
+    ],
+    "phone": "0402 828 302"
+  },
+  "logo": {
+    "initials": "TRC",
+    "tagline": "Plumbing & Roofing · Northern Melbourne",
+    "svg": "/assets/logos/trc-plumbing-and-roofing.svg"
+  },
+  "brand": {
+    "primary": "#1b7379",
+    "dark": "#22303d",
+    "accent": "#6cc0a0"
+  },
+  "assetFolder": "plumbing",
+  "assistantName": "TRC Plumbing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Plumber and roofer, Gladstone Park",
+    "headline": "Plumbing and roofing in Gladstone Park.",
+    "subhead": "Hot water, gas, drains, stormwater, roofing and guttering across Northern and Western Melbourne, from a team with 17 years on the tools. Call for an obligation-free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "17 years experience",
+      "Domestic & commercial",
+      "Emergency service"
+    ],
+    "photo": "plumbing"
+  },
+  "quoteField": {
+    "label": "Urgency",
+    "options": [
+      "Emergency today",
+      "This week",
+      "Quote only"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the TRC Plumbing assistant. Hot water, a leak or something on the roof? Tell me what's going on and I'll help you get a quote.",
+  "about": {
+    "headline": "Reliable and honest, every job.",
+    "body": "TRC Plumbing and Roofing has 17 years in the plumbing industry. Tom and his team look after homes and businesses, from a toilet changeover to a brand-new roof, and get it done in an honest, reliable way.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Hot water, gas, toilets, taps and maintenance."
+      },
+      {
+        "title": "Outside",
+        "body": "Roofing, guttering, stormwater and water tanks."
+      },
+      {
+        "title": "Builds & businesses",
+        "body": "New homes, renovations, commercial work and backflow testing."
+      }
+    ],
+    "closing": "Call, WhatsApp or send your job and Tom will get back to you."
+  },
+  "problems": {
+    "headline": "Getting a plumber out shouldn't be a battle.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "No hot water and nobody calling back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A call-out that turns into a mystery bill."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Waiting all day for a plumber who doesn't show."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Mud and offcuts left behind after the job."
+      }
+    ],
+    "bridge": "You need a plumber who answers, explains your options and turns up."
+  },
+  "solutions": {
+    "headline": "Plumbing, gas and roofing under one roof.",
+    "services": [
+      {
+        "title": "Hot water, gas & maintenance",
+        "body": "Hot water services, gas, wood fires, toilets, taps and backflow testing.",
+        "photo": "plumbing"
+      },
+      {
+        "title": "Roofing & guttering",
+        "body": "New roofs, roof repairs, guttering, downpipes and stormwater.",
+        "photo": "roofing"
+      },
+      {
+        "title": "New homes & renovations",
+        "body": "Plumbing for new builds and renos, plus sewer and water tanks.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Fixed right.",
+    "steps": [
+      {
+        "title": "Tell us the job",
+        "body": "Use the form, call or WhatsApp. Emergencies by phone."
+      },
+      {
+        "title": "Free consultation",
+        "body": "Your options explained so you choose the right scope."
+      },
+      {
+        "title": "The work",
+        "body": "Done to a high standard, with updates along the way."
+      },
+      {
+        "title": "Job done",
+        "body": "Tested, tidied and walked through with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Melbourne's north and west call TRC.",
+    "themes": [
+      {
+        "title": "17 years",
+        "body": "Experience across plumbing, gas and roofing."
+      },
+      {
+        "title": "Honest advice",
+        "body": "A free consultation on every option."
+      },
+      {
+        "title": "One team",
+        "body": "Plumbing and roofing without juggling trades."
+      },
+      {
+        "title": "Emergencies",
+        "body": "Call for urgent jobs."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a plumbing or roofing job?",
+    "body": "Send a few details or call now. You'll get an obligation-free quote before any work is booked.",
+    "microcopy": "No pressure. Emergencies: call 0402 828 302."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Gladstone Park and Northern, Western and metro Melbourne."
+    },
+    {
+      "q": "Do you do emergency plumbing?",
+      "a": "Yes. For emergencies, call 0402 828 302 directly."
+    },
+    {
+      "q": "Do you do roofing as well as plumbing?",
+      "a": "Yes. New roofs, roof repairs, guttering and stormwater, alongside plumbing and gas."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Tom, you get a text and email confirmation, and he follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
