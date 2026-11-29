@@ -1,0 +1,220 @@
+{
+  "_sources": {
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'Sierra Vista Roofing, LLC', 4.8 stars from 56 reviews, category 'Roofing contractor', opens 7 AM Mon, website godaddysites.com, phone +1 480-669-8937 (matches the sheet). Drawn service area covers the Phoenix metro (Phoenix, Mesa, Tempe, Scottsdale, Gilbert, Chandler, Glendale, Queen Creek, Apache Junction). Review topics: work quality 9, daily cleanup 7, timely completion 6, fair quote 5, underlayment replacement 4, better materials 4, polite crew 3, scheduling 3.",
+    "website": "https://sierravistaroofingllc.godaddysites.com/ (checked 2026-11-29): free GoDaddy site. 'We specialize in residential tile and shingles roofing systems'. All Services: tile roofing (tile, ceramic, concrete and Spanish tile replacement and install; leak and defect repairs; missing/broken tiles; damaged underlayment), asphalt shingle roofing (replacement, install, repairs), walk decks (install and repair). Express Services: tile removal and reset, broken tile repair, flat roof repair. Mesa, Arizona; office (480)-669-8937; Sierravistaroofing@gmail.com; 'Se Habla Español'; hours Mon-Fri 8-4, Sat 9-2. Footer: 'Licensed. Bonded. Insured. ROC# 327917'. Testimonials page has only three empty headings (Yelp, HomeAdvisor, Google).",
+    "brand": "Site theme-color #2B2B2B (template charcoal), no logo colours. Palette sampled from their own listing cover photo (aerial of a sand-coloured tile roof in the desert): primary = terracotta clay #94553a (white 5.8:1), dark = warm near-black #1f1d1c (white 16.8:1), accent = sand tile #dcc3ae (10.0:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner.",
+    "reviews": "Google Reviews tab, same session: 3 complete 5-star reviews copied verbatim covering different jobs (Pat: full re-roof with TU-43 underlayment, Mark Halpert: leak repair, aurelio laguna: complete roof replacement). Jorge (salesperson) and Carla named in reviews."
+  },
+  "gap": "4.8 stars from 56 Google reviews, but the free GoDaddy site's Testimonials page is three empty headings and the only quote form sits on a separate Contact page, so homeowners comparing roofers never see the reviews that win the job.",
+  "market": "US",
+  "company": {
+    "name": "Sierra Vista Roofing, LLC",
+    "trade": "Tile and shingle roofing",
+    "city": "Mesa, AZ",
+    "serviceArea": [
+      "Mesa",
+      "Gilbert",
+      "Chandler",
+      "Tempe",
+      "Scottsdale",
+      "Phoenix",
+      "Queen Creek",
+      "Apache Junction"
+    ],
+    "phone": "(480) 669-8937",
+    "credential": "Licensed, bonded and insured · AZ ROC #327917"
+  },
+  "logo": {
+    "initials": "SV",
+    "tagline": "Tile & Shingle Roofing · Mesa, AZ",
+    "svg": "/assets/logos/sierra-vista-roofing-llc.svg"
+  },
+  "brand": {
+    "primary": "#94553a",
+    "dark": "#1f1d1c",
+    "accent": "#dcc3ae"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Sierra Vista Roofing",
+  "google": {
+    "rating": 4.8,
+    "reviewCount": 56,
+    "profileUrl": "https://www.google.com/maps/place/Sierra+Vista+Roofing,+LLC/@33.5611935,-111.9691895,10z/data=!3m1!4b1!4m6!3m5!1s0x872ba701886501e3:0x206a7ded09dd9a3a!8m2!3d33.5611935!4d-111.9691896!16s%2Fg%2F11jpw5q1sv"
+  },
+  "hero": {
+    "eyebrow": "Tile and shingle roofer, Mesa, AZ",
+    "headline": "Tile and shingle roofing in Mesa.",
+    "subhead": "Re-roofs, underlayment replacement and leak repairs on tile and shingle homes across the East Valley. Licensed, bonded and insured, with a detailed written quote up front.",
+    "primaryCta": "Get a roof quote",
+    "trustLine": [
+      "AZ ROC #327917",
+      "Cleaned up every day",
+      "Se habla español"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Underlayment replacement",
+      "Full re-roof",
+      "Broken tiles or flat roof"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Sierra Vista Roofing assistant. Got a leak, broken tiles or an old underlayment? Tell me a bit about your roof and I'll help you get a quote.",
+  "about": {
+    "headline": "Arizona roofs, done to standard.",
+    "body": "Sierra Vista Roofing works on residential tile and shingle roofs across the Phoenix metro. You deal with the same crew from start to finish, they clean up every day, and you get photos of the finished work.",
+    "cards": [
+      {
+        "title": "Tile roofs",
+        "body": "Concrete, ceramic and Spanish tile: underlayment, repairs and re-roofs."
+      },
+      {
+        "title": "Shingle roofs",
+        "body": "Asphalt shingle replacement and storm or leak repairs."
+      },
+      {
+        "title": "Flat roofs & walk decks",
+        "body": "Flat roof repairs and walk decks installed or repaired."
+      }
+    ],
+    "closing": "Tell us what's going on up there and we'll take a look."
+  },
+  "problems": {
+    "headline": "Getting a roof done in the Valley shouldn't be a gamble.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak that waits while you chase roofers."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up after the tiles come off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Crews that disappear for days mid-job."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and scraps left in the yard and the pool."
+      }
+    ],
+    "bridge": "You need a licensed crew that quotes it clearly, shows up and cleans up."
+  },
+  "solutions": {
+    "headline": "Tile, shingle and flat roof work.",
+    "services": [
+      {
+        "title": "Tile roofs & underlayment",
+        "body": "Tiles lifted and stacked, new underlayment, battens and flashings, then the tiles reset.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Shingle roofing",
+        "body": "Asphalt shingle re-roofs and repairs, from storm damage to worn-out roofs.",
+        "photo": "siding"
+      },
+      {
+        "title": "Repairs, flat roofs & walk decks",
+        "body": "Leak repairs, broken and missing tiles, flat roof coatings and walk decks.",
+        "photo": "brokentiles"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Roof it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form or call the office. Se habla español."
+      },
+      {
+        "title": "Detailed written quote",
+        "body": "Material options explained in plain English, with the price up front."
+      },
+      {
+        "title": "Same crew, every day",
+        "body": "On schedule, with updates if anything needs to change."
+      },
+      {
+        "title": "Clean finish & photos",
+        "body": "Site cleaned daily and photos of the finished work sent over."
+      }
+    ]
+  },
+  "why": {
+    "headline": "4.8 stars from 56 Google reviews.",
+    "themes": [
+      {
+        "title": "Work quality",
+        "body": "The most mentioned topic in their reviews."
+      },
+      {
+        "title": "Daily cleanup",
+        "body": "No nails or scraps left behind, pools and patios covered."
+      },
+      {
+        "title": "Fair, thorough quotes",
+        "body": "Clear options and competitive prices, reviewers say."
+      },
+      {
+        "title": "Licensed in Arizona",
+        "body": "Licensed, bonded and insured, ROC #327917."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Pat",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "text": "Very pleased with Jorge and the crew.  We dealt with the same folks throughout the project.  Same crew every day, six days a week.  Never missed Mon-Sat except a rain day.  They cleaned up every day and we are not finding nails or scraps around.  I'm no roofer but it looks nice, especially the curved sections.  Painted everything with well-matched paint.  I got two other bids, both a third higher for the same product.  We got two layers of TU-43 with all new flashings, etc.   I would use them again no doubt."
+    },
+    {
+      "author": "Mark Halpert",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Sierra Vista Roofing provided a detailed written quote for my leaking roof. They provided fast service to repair the leaks for a reasonable price. They were all friendly and I would recommend them for roofing repairs."
+    },
+    {
+      "author": "aurelio laguna",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "I needed to completely replace my roof, and I considered 10 different roofing companies before making my decision. Sierra Vista Roofing exceeded all of my expectations.\n\nThey offered a fair price, used top-quality materials, and clearly demonstrated a high level of expertise in what they do. Their employees were extremely hardworking, professional, and respectful, and the work schedule was followed with remarkable precision.\n\nAnd, to top it all off, their customer service, professionalism, and understanding of the customer’s needs were truly outstanding. From beginning to end, I felt that they genuinely cared about doing the job right and making sure I was satisfied.\n\nI recommend Sierra Vista Roofing without hesitation. On a scale of 0 to 10, I would gladly give them an 11!\n\nThank you, Sierra Vista Roofing, for all your help and for an excellent job!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Need your roof looked at?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a detailed written quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Mesa and the Phoenix metro, including Gilbert, Chandler, Tempe, Scottsdale, Phoenix, Queen Creek and Apache Junction."
+    },
+    {
+      "q": "My tile roof leaks. Do I need a whole new roof?",
+      "a": "Not always. Often the tiles are fine and the underlayment underneath has worn out. We lift the tiles, replace the underlayment and reset them."
+    },
+    {
+      "q": "Do you fix broken or missing tiles?",
+      "a": "Yes. Broken tile repair, tile removal and reset for other trades, and flat roof repairs."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Sierra Vista Roofing is licensed, bonded and insured in Arizona, ROC #327917."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the office, you get a text and email confirmation, and we follow up to set up a look at your roof."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
