@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://rouncecarpentry.godaddysites.com/ (checked 2026-11-29): free GoDaddy site (©2025). 'High-quality carpentry. Renovate Restore Create.' 'I'm not your average carpenter - I'm a licensed, insured, and experienced craftsman dedicated to quality, precision, and honesty ... custom build, renovation, or restoration ... With 20 years of experience'. Services: custom furniture (chairs, tables, storage, entertainment units), cabinet making (bookcases, benchtops, kitchen renovations, home office, vanities, built-ins), pergolas (construction, custom design, covers, screens, 'including council approval service'), bathroom (design, vanity installation, renovations, repairs), decking (timber and composite, sealing and finishing), house builds (frames, handrails, skirting, windows, doors, architraves, carports, balustrading, balconies, stairs, fencing and gates, concreting foundations), handyman, joinery (shop and office fitouts), painting. Contact page: rouncecarpentry@gmail.com, Manly NSW, 'ASK FOR A QUOTE - Adam - 0451 515 391'; no enquiry form.",
+    "business": "Google search (2026-11-29): ABN 97 471 810 373, 'ROUNCE CARPENTRY' registered 20 Jul 2011. Directory listings also show Terrigal NSW (TradieBuzz) and Byron Bay (Service.com.au); the site says Manly, which the page uses.",
+    "listing": "Google Maps search 'Rounce Carpentry Manly' (2026-11-29, user's Chrome) jumps to a different business (Northern Carpentry & Joinery); no listing with 0451 515 391. google = null, no reviews.",
+    "brand": "From their own site: mustard yellow theme (#f2c222, banner and cookie box), gold wordmark, black footer. Yellow fails as text on white, so primary = deep gold #7a650a (white 5.7:1), dark = near-black #161616 (white 18.1:1), accent = their mustard #f2c222 (10.8:1 on dark). Confirm with the owner."
+  },
+  "gap": "No Google Business Profile, and the free GoDaddy site's Contact page has no enquiry form at all, just an email and 'Ask for a quote - Adam', so a licensed carpenter with 20 years' experience relies on people copying a number down.",
+  "market": "AU",
+  "company": {
+    "name": "Rounce Carpentry",
+    "trade": "Carpentry and joinery",
+    "city": "Manly, NSW",
+    "serviceArea": [
+      "Manly",
+      "Northern Beaches"
+    ],
+    "phone": "0451 515 391",
+    "credential": "Licensed and insured carpenter"
+  },
+  "logo": {
+    "initials": "R",
+    "tagline": "Carpentry & Joinery · Manly",
+    "svg": "/assets/logos/rounce-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#7a650a",
+    "dark": "#161616",
+    "accent": "#f2c222"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Rounce Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Licensed carpenter, Manly",
+    "headline": "Carpentry and custom joinery in Manly.",
+    "subhead": "Pergolas, decks, kitchens, vanities, built-ins and custom furniture, from a licensed and insured carpenter with 20 years on the tools. Send a few photos and ask for a quote.",
+    "trustLine": [
+      "20 years experience",
+      "Licensed & insured",
+      "Custom builds"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pergola or deck",
+      "Kitchen, vanity or built-ins",
+      "Custom furniture",
+      "Renovation or repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Rounce Carpentry assistant. Got a pergola, deck or custom build in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Renovate. Restore. Create.",
+    "body": "Adam is a licensed, insured craftsman with 20 years of experience, from intricate custom work to seamless installations. Every job is tailored to your needs, with quality, precision and honesty.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Pergolas with council approval handled, and timber or composite decks."
+      },
+      {
+        "title": "Inside the house",
+        "body": "Kitchens, vanities, bookcases and built-in storage."
+      },
+      {
+        "title": "One-off pieces",
+        "body": "Custom tables, chairs and entertainment units."
+      }
+    ],
+    "closing": "Send a few photos and Adam will take a look."
+  },
+  "problems": {
+    "headline": "Good carpentry on the Beaches shouldn't be this hard to book.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing chippies for a price on your pergola."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A budget that blows out halfway through."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Jobs that drag on for weeks."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Joinery that doesn't line up or sit flush."
+      }
+    ],
+    "bridge": "You need a licensed carpenter who genuinely loves the trade and gets the detail right."
+  },
+  "solutions": {
+    "headline": "Pergolas, decks and custom joinery.",
+    "services": [
+      {
+        "title": "Pergolas & decking",
+        "body": "Custom pergolas, covers and screens with council approval, plus timber and composite decks.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Kitchens, vanities & built-ins",
+        "body": "Cabinet making, benchtops, vanities, home offices and built-in furniture.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Renovations & repairs",
+        "body": "Bathrooms, doors, windows, stairs, balustrades and the odd jobs too.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan it. Build it. Finish it right.",
+    "steps": [
+      {
+        "title": "Send your project",
+        "body": "Use the form with a few photos, or call Adam."
+      },
+      {
+        "title": "Consultation & quote",
+        "body": "Your ideas turned into a plan and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Crafted with precision, on time."
+      },
+      {
+        "title": "Final finish",
+        "body": "Every detail checked with you before handover."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Manly locals call Rounce Carpentry.",
+    "themes": [
+      {
+        "title": "20 years",
+        "body": "A craftsman, not just a carpenter."
+      },
+      {
+        "title": "Licensed & insured",
+        "body": "Peace of mind on every job."
+      },
+      {
+        "title": "Custom work",
+        "body": "Furniture and joinery made to measure."
+      },
+      {
+        "title": "Council approvals",
+        "body": "Pergola paperwork handled for you."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just honest advice."
+  },
+  "faq": [
+    {
+      "q": "Do you handle council approval for pergolas?",
+      "a": "Yes. Pergola builds include a council approval service."
+    },
+    {
+      "q": "Can you build custom furniture?",
+      "a": "Yes. Tables, chairs, storage, entertainment units and built-ins, designed to suit your space."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. Door and window repairs, lock repairs and other odd jobs as well as full builds."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Rounce Carpentry is licensed and insured. Ask for the details when you request your quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Adam, you get a text and email confirmation, and Adam follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
