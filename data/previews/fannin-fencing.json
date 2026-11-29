@@ -1,0 +1,198 @@
+{
+  "_sources": {
+    "website": "https://fanninfence.wixsite.com/fanninfencing (checked 2026-11-29): free Wix site (©2018). 'Fannin Fencing is small family owned business located in the Kansas City, Kansas area ... from the most complex and large scale Fence projects to the smallest of repair jobs ... Call or email to schedule a FREE estimate today.' Fence styles: wood ('most cost-effective privacy fence type'), chain link (perimeter fences for dogs and cats), Montage ornamental ('look of wrought-iron fencing without the expensive maintenance'), vinyl (white vinyl). 'Hi my name is Sheldon ... all styles of fence from privacy, chain link, majestic montage'. Hours Mon 7-4, Tue-Fri 8-5, Sat 9-2. Coverage: Greater Kansas City, St Joseph, Weston, Platte City, Leavenworth, Lansing, Plattsburg, Cameron, Kearney, Excelsior Springs, Richmond, Liberty, Parkville, Independence, Blue Springs, Raytown and more. FanninFence@gmail.com, (816) 606-2304. Instagram @fanninfencing, Facebook page. Hero menu still reads the template's 'REMODELING SPACES FOR A BETTER LIVING'.",
+    "listing": "Google Maps (2026-11-29, user's Chrome): no listing for 'Fannin Fencing' by name or phone; a Kansas City search shows competitors with 41-153 reviews (Fence Repair Company 4.9/153, Sergio's 4.9/133, Perfect Fence 4.0/107). google = null, no reviews.",
+    "location": "Sheet says Kansas City Area, MO; the site says Kansas City, Kansas area while the phone is an 816 (Missouri) number and most listed towns are on the Missouri side. Page uses 'Kansas City' plus the site's coverage list.",
+    "brand": "From their own site: black top bar with yellow contact text, hero photo of a cedar privacy fence. primary = cedar brown #8f4f1f (white 6.4:1), dark = near-black #121212 (white 18.7:1), accent = yellow #f5c518 (11.5:1 on dark). Taken by eye from the site; confirm with the owner."
+  },
+  "gap": "No Google Business Profile at all, so Fannin doesn't appear when Kansas City homeowners search for a fence company, where competitors show 40 to 150 reviews; the 2018 Wix site still carries the template's 'Remodeling spaces for a better living' headline.",
+  "market": "US",
+  "company": {
+    "name": "Fannin Fencing",
+    "trade": "Fence installation and repair",
+    "city": "Kansas City, KS",
+    "serviceArea": [
+      "Kansas City",
+      "Liberty",
+      "Parkville",
+      "Platte City",
+      "Leavenworth",
+      "Independence",
+      "Blue Springs",
+      "Raytown",
+      "Kearney",
+      "St. Joseph"
+    ],
+    "phone": "(816) 606-2304"
+  },
+  "logo": {
+    "initials": "FF",
+    "tagline": "Fence Installation · Kansas City",
+    "svg": "/assets/logos/fannin-fencing.svg"
+  },
+  "brand": {
+    "primary": "#8f4f1f",
+    "dark": "#121212",
+    "accent": "#f5c518"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Fannin Fencing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned fence company, Kansas City",
+    "headline": "Fence installation and repair in Kansas City.",
+    "subhead": "Wood privacy, chain link, vinyl and Montage ornamental fences, plus repairs big and small. Send your yard details and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Family-owned",
+      "All fence styles",
+      "Big jobs and small repairs"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Fence type",
+    "options": [
+      "Wood privacy",
+      "Chain link",
+      "Vinyl or Montage ornamental",
+      "Repair or gate"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Fannin Fencing assistant. Thinking about a new fence or need one fixed? Tell me a bit about your yard and I'll help you get a free estimate.",
+  "about": {
+    "headline": "A family fence company that does it all.",
+    "body": "Fannin Fencing is a small, family-owned business serving the greater Kansas City area. Sheldon and the crew handle everything from large fence projects to the smallest repair, and go the extra mile to get it right.",
+    "cards": [
+      {
+        "title": "Privacy",
+        "body": "Wood and vinyl fences that close off the backyard."
+      },
+      {
+        "title": "Pets & kids",
+        "body": "Chain link perimeter fences that keep dogs and cats in."
+      },
+      {
+        "title": "Curb appeal",
+        "body": "Montage ornamental fencing with a wrought-iron look."
+      }
+    ],
+    "closing": "Send your yard details and Sheldon will take a look."
+  },
+  "problems": {
+    "headline": "Getting a fence put in shouldn't take all season.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Fence companies that never call back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A per-foot price that grows on install day."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Waiting months while the dog has nowhere to run."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Leaning posts and boards that don't line up."
+      }
+    ],
+    "bridge": "You need a fence crew that answers, quotes it clearly and builds it straight."
+  },
+  "solutions": {
+    "headline": "Every style of fence, built straight.",
+    "services": [
+      {
+        "title": "Wood privacy fences",
+        "body": "The most cost-effective privacy fence, built to stand straight for years.",
+        "photo": "fence"
+      },
+      {
+        "title": "Gates & fence repairs",
+        "body": "Leaning posts, broken boards, sagging gates and storm damage fixed.",
+        "photo": "gate"
+      },
+      {
+        "title": "Chain link, vinyl & Montage",
+        "body": "Chain link for pets, white vinyl and low-maintenance Montage ornamental fencing.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Measure. Estimate. Build it straight.",
+    "steps": [
+      {
+        "title": "Tell us about your yard",
+        "body": "Use the form, call or email Sheldon."
+      },
+      {
+        "title": "Free estimate",
+        "body": "We measure up and walk you through styles and price."
+      },
+      {
+        "title": "Install day",
+        "body": "Posts set, panels hung and gates fitted."
+      },
+      {
+        "title": "Final check",
+        "body": "Lines, gates and latches checked with you before we leave."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Kansas City homeowners call Fannin.",
+    "themes": [
+      {
+        "title": "Family-owned",
+        "body": "You deal with Sheldon, not a call center."
+      },
+      {
+        "title": "All styles",
+        "body": "Wood, chain link, vinyl and Montage ornamental."
+      },
+      {
+        "title": "Any size job",
+        "body": "From a full yard to a single broken post."
+      },
+      {
+        "title": "Wide coverage",
+        "body": "Greater Kansas City out to St. Joseph and Leavenworth."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new fence?",
+    "body": "Send your yard details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Greater Kansas City, including Liberty, Parkville, Platte City, Leavenworth, Independence, Blue Springs, Raytown, Kearney and St. Joseph."
+    },
+    {
+      "q": "Which fence is cheapest for privacy?",
+      "a": "Wood is usually the most cost-effective privacy fence. Vinyl costs more up front but needs less upkeep."
+    },
+    {
+      "q": "Do you do small repairs?",
+      "a": "Yes. From a few boards or a leaning post to a sagging gate."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Sheldon, you get a text and email confirmation, and he follows up to set up a time to measure."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
