@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://zaxconstruction.wixsite.com/carpentry (checked 2026-11-29): free Wix site (©2017). 'We work closely with our clients to customize the services ... work to a budget to achieve top quality results whether you're renovating to sell or stay ... punctual, reliable service that has our clients coming back.' 'Experience in both first (timber framing) and second fix (internal fit-out doors, skirting etc.) carpentry'. 'Founded by Zac Eyles (Director)'. Services: roof framing, carports, verandas, patios, decking, stairs, balustrade, second fix, doors, skirting, linings, cladding, wall framing, general carpentry, maintenance and repairs. Book Online: 'Free Measure and Quote' (1 hr, free consultation). Site testimonial from Kris Michaels (not Google, not quoted). Contact form, Perth WA 6000, zaxconstruction@outlook.com, 0447538511, Instagram and Facebook.",
+    "business": "Google search (2026-11-29): Facebook 'ZAX Carpentry and Construction | Perth WA', 125 followers, 5.0 from 4 recommendations (not used); Instagram 172 followers, 'a Perth based Carpentry service'; Tracxn: ZAX CARPENTRY AND CONSTRUCTION PTY LTD incorporated 29 Jan 2017, active; ABN 80 517 984 131 history from 30 Jan 2017; TradieBuzz lists Maida Vale WA 6057.",
+    "listing": "Google Maps search 'ZAX Carpentry and Construction Perth' (2026-11-29, user's Chrome) jumps to a different business (Galaxy Carpentry & Construction Perth); no listing with 0447 538 511. google = null, no reviews.",
+    "brand": "From their own site and logo: teal nav bar and a teal / blue-grey 'ZAX' roof logo with dark teal lettering. primary = deep teal #14707f (white 5.7:1), dark = teal-black #0f2a30 (white 15.1:1), accent = light teal #5fd0dc (8.3:1 on dark). Concept mark (Z with a staircase diagonal) is original and doesn't copy their roof-shaped ZAX logo."
+  },
+  "gap": "No Google Business Profile, so a Perth carpentry company trading since 2017 doesn't show up in local searches, and the free Wix site's only booking option is a generic 'Free Measure and Quote' slot with no photos of their work beside it.",
+  "market": "AU",
+  "company": {
+    "name": "ZAX Carpentry and Construction Pty Ltd",
+    "trade": "Carpentry and construction",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Perth"
+    ],
+    "phone": "0447 538 511"
+  },
+  "logo": {
+    "initials": "ZAX",
+    "tagline": "Carpentry & Construction · Perth",
+    "svg": "/assets/logos/zax-carpentry-and-construction-pty-ltd.svg"
+  },
+  "brand": {
+    "primary": "#14707f",
+    "dark": "#0f2a30",
+    "accent": "#5fd0dc"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "ZAX Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Perth carpenters since 2017",
+    "headline": "Carpentry and construction in Perth.",
+    "subhead": "Patios, verandas, carports, decks, stairs, framing and second fix, built to your budget whether you're renovating to sell or stay. Book a free measure and quote.",
+    "primaryCta": "Book a free measure & quote",
+    "trustLine": [
+      "First & second fix",
+      "Free measure & quote",
+      "Punctual and reliable"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Patio, veranda or carport",
+      "Deck, stairs or balustrade",
+      "Framing or cladding",
+      "Doors, skirting or repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the ZAX Carpentry assistant. Thinking about a patio, deck or reno? Tell me a bit about it and I'll help you book a free measure and quote.",
+  "about": {
+    "headline": "Top results, built to your budget.",
+    "body": "Founded by Zac Eyles in 2017, ZAX Carpentry and Construction handles first fix framing through to second fix fit-outs. We work closely with you to tailor each job, and we're punctual and reliable enough that clients keep coming back.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Patios, verandas, carports and decks."
+      },
+      {
+        "title": "Structure",
+        "body": "Roof and wall framing, cladding and linings."
+      },
+      {
+        "title": "Finishing",
+        "body": "Doors, skirting, stairs and balustrade."
+      }
+    ],
+    "closing": "Book a free measure and Zac will take a look."
+  },
+  "problems": {
+    "headline": "Getting a good chippy in Perth shouldn't be this hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing tradies for a price on your patio."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A budget that blows out halfway through."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tradies who don't turn up when they said."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Skirting and doors that don't sit right."
+      }
+    ],
+    "bridge": "You need a carpenter who works to your budget and turns up on time."
+  },
+  "solutions": {
+    "headline": "Outdoor builds, framing and fit-outs.",
+    "services": [
+      {
+        "title": "Patios, verandas & carports",
+        "body": "Outdoor structures framed and finished to suit your home.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Decks, stairs & balustrade",
+        "body": "Timber decking, stairs and balustrades built to last.",
+        "photo": "deck"
+      },
+      {
+        "title": "Framing & second fix",
+        "body": "Roof and wall framing, cladding, linings, doors and skirting.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Measure. Quote. Build it right.",
+    "steps": [
+      {
+        "title": "Book a measure",
+        "body": "Pick a time online, use the form or give Zac a call."
+      },
+      {
+        "title": "Free measure & quote",
+        "body": "We look at the job and price it to your budget."
+      },
+      {
+        "title": "The build",
+        "body": "Punctual, reliable and kept on track."
+      },
+      {
+        "title": "Finish & walk-through",
+        "body": "The details checked with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Perth homeowners call ZAX.",
+    "themes": [
+      {
+        "title": "Since 2017",
+        "body": "A Perth carpentry company built on repeat clients."
+      },
+      {
+        "title": "First & second fix",
+        "body": "Framing through to fit-out, one team."
+      },
+      {
+        "title": "Built to budget",
+        "body": "Renovating to sell or stay, we work to your number."
+      },
+      {
+        "title": "Punctual & reliable",
+        "body": "Turns up when we say we will."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few photos or book a time. You'll get a free measure and quote before any work is booked.",
+    "microcopy": "No pressure. Just good advice."
+  },
+  "faq": [
+    {
+      "q": "Is the measure and quote free?",
+      "a": "Yes. Book a free measure and quote online or give us a call."
+    },
+    {
+      "q": "Do you build patios and carports?",
+      "a": "Yes. Patios, verandas, carports and decks, plus the framing behind them."
+    },
+    {
+      "q": "Can you work to a budget?",
+      "a": "Yes. Tell us your budget and whether you're renovating to sell or stay, and we'll tailor the job."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Zac, you get a text and email confirmation, and Zac follows up to book your measure."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
