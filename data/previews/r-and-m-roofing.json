@@ -1,0 +1,195 @@
+{
+  "_sources": {
+    "website": "https://randmroofing1.wixsite.com/randm (checked 2026-11-29): free Wix site titled 'R&M Roofing | Roof Repairs & Re-Roofing in Wollongong & Illawarra'. 'R for Reliable. & M for Meticulous.' 'Family-owned business dedicated to delivering quality metal roofing services since 2019', residential and commercial. 'We offer free, no-obligation quotes'. Services: Gutter and Fascia (gutter replacements and clean, fascia, downpipes, repairs, flashing); New Roofs (Metal & Colorbond, residential, commercial, re-roof tiles to metal); Repairs and Maintenance (leaks, roof inspections). Before/after: tiles to Colorbond at Mount Ousley and West Wollongong, re-roof at Thirroul. Our Work: Tahmoor, Grenfell, Lake Heights, Thirroul, Kanahooka (commercial). Current projects: Dundas, Grenfell. Client Reviews page has site testimonials (Bryan C. Russell Vale, Leanne P. Dapto, Mal B. Wollongong, Liam H. Coledale, Michael R. Tahmoor) - not Google, not quoted. Contact: email-only form (first/last name, email, message), 0422 045 185, ricky89calderon@gmail.com. Logo tagline 'Qualified in Metal Roofing'.",
+    "social": "Instagram @randm.roofing (Google search 2026-11-29): 117 followers, 'Qualified in Metal Roofing Illawarra/Greater Sydney - Re-roof Tiles to Colourbond'.",
+    "listing": "Google Maps searches 'R&M Roofing Wollongong' and the phone number (2026-11-29, user's Chrome): no listing for this business (only R&M Sheetmetal, Rm Roof And Painting, RM Roofing Services, all different phones). google = null.",
+    "brand": "From their own logo: red-orange and charcoal roof-sheet shapes over black 'R&M ROOFING' lettering. primary = red-orange #c2391b (white 5.4:1), dark = charcoal #1c1c1e (white 17.0:1), accent = bright orange #ff6b3d (6.0:1 on dark). Concept mark (ribbed metal sheet profile) is original and doesn't copy their sloped-sheets logo."
+  },
+  "gap": "No Google Business Profile, so the glowing client reviews on their Wix site never show up when Illawarra homeowners search for a roofer, and the contact form only takes a name and email.",
+  "market": "AU",
+  "company": {
+    "name": "R&M Roofing",
+    "trade": "Metal roofing and roof repairs",
+    "city": "Wollongong, NSW",
+    "serviceArea": [
+      "Wollongong",
+      "Illawarra",
+      "Thirroul",
+      "Dapto",
+      "Russell Vale",
+      "Coledale",
+      "Greater Sydney"
+    ],
+    "phone": "0422 045 185"
+  },
+  "logo": {
+    "initials": "RM",
+    "tagline": "Metal Roofing · Wollongong & Illawarra",
+    "svg": "/assets/logos/r-and-m-roofing.svg"
+  },
+  "brand": {
+    "primary": "#c2391b",
+    "dark": "#1c1c1e",
+    "accent": "#ff6b3d"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "R&M Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned metal roofers, Illawarra",
+    "headline": "Metal roofing and roof repairs in Wollongong.",
+    "subhead": "Tile to Colorbond re-roofs, new metal roofs, gutters, fascia and leak repairs across Wollongong and the Illawarra. Free, no-obligation quotes.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Qualified in metal roofing",
+      "Family-owned since 2019",
+      "Free, no-obligation quotes"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair or inspection",
+      "Re-roof (tiles to Colorbond)",
+      "New metal roof",
+      "Gutters, fascia or downpipes"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the R&M Roofing assistant. Leaking roof, tired tiles or gutters that need replacing? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "R for Reliable. M for Meticulous.",
+    "body": "R&M Roofing is a family-owned metal roofing business that's been looking after Illawarra homes and businesses since 2019. Ricky and the crew keep you informed from the first look to the final sheet.",
+    "cards": [
+      {
+        "title": "Tired tile roofs",
+        "body": "Old tiles stripped and replaced with Colorbond."
+      },
+      {
+        "title": "Leaks & storm damage",
+        "body": "Repairs, flashings and roof inspections."
+      },
+      {
+        "title": "Gutters & fascia",
+        "body": "Replacements, cleans and new downpipes."
+      }
+    ],
+    "closing": "Send a few photos and we'll take a look."
+  },
+  "problems": {
+    "headline": "A leaking roof shouldn't mean a runaround.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak that waits while you chase roofers."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that appear once the tiles come off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Broken tiles and offcuts left in the yard."
+      }
+    ],
+    "bridge": "You need qualified metal roofers who quote it clearly and turn up on time."
+  },
+  "solutions": {
+    "headline": "Re-roofs, new roofs and repairs.",
+    "services": [
+      {
+        "title": "Re-roofs & new metal roofs",
+        "body": "Tiles to Colorbond and new metal roofs for homes and commercial buildings.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Repairs & inspections",
+        "body": "Leaks, flashings and roof inspections, with before and after photos.",
+        "photo": "tilemoss"
+      },
+      {
+        "title": "Gutters, fascia & downpipes",
+        "body": "Gutter replacements and cleans, fascia, downpipes and gutter mesh.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Roof it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form with a few photos, or call Ricky."
+      },
+      {
+        "title": "Free quote",
+        "body": "No-obligation options in plain English."
+      },
+      {
+        "title": "The job",
+        "body": "On time, with updates from start to finish."
+      },
+      {
+        "title": "Before & after",
+        "body": "Photos of the finished work and a clean site."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Illawarra homeowners call R&M.",
+    "themes": [
+      {
+        "title": "Metal roofing specialists",
+        "body": "Qualified in metal roofing, tiles to Colorbond."
+      },
+      {
+        "title": "Family-owned",
+        "body": "Looking after the Illawarra since 2019."
+      },
+      {
+        "title": "Kept in the loop",
+        "body": "Informed and involved from first look to finish."
+      },
+      {
+        "title": "Homes & businesses",
+        "body": "Residential and commercial roofs."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Need your roof looked at?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free, no-obligation quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "Can you replace my tile roof with Colorbond?",
+      "a": "Yes. Tile to Colorbond re-roofs are a big part of what we do, with the colour chart to choose from."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Wollongong and the Illawarra, plus Greater Sydney and jobs further out."
+    },
+    {
+      "q": "Do you fix leaks and gutters?",
+      "a": "Yes. Leak repairs, flashings, inspections, gutters, fascia and downpipes."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Ricky, you get a text and email confirmation, and Ricky follows up to book a look at your roof."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
