@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://millenium7.godaddysites.com/ (checked 2026-11-29): free GoDaddy site titled 'Millenium'. 'REVITALIZING KITCHENS & BATHROOMS. Honoring Tradition, Elevating the Future. GET A FREE ESTIMATE.' Mission 'Building the Future, Restoring the Past!'; kitchen and bath focus: 'modern designs, custom renovations, and high-end finishes that elevate homes and businesses'. Grew out of UTAS Construction ('a trusted name in demolition, renovation, and restoration'). 'Share Your Ideas, Then Let's Meet! ... send any inspiration photos ... prepare for your on-site consultation'. Form 'Send Us Your Project Details - FREE CONSULTATION' (name, email only). Address 1604 Snapper St, St. Cloud, FL 34771; phone +1 813-997-7554; rpinmillenium@gmail.com. Referral program ($400 or 25% off next project). Banner 'Get 20% off this month'. Legal name on the site: Millenium Development LLC.",
+    "listing": "Google Maps search 'Millenium Construction & Property St. Cloud FL' (2026-11-29, user's Chrome): the closest match is 'Millenium Construction & Property Management' (5.0, 3 reviews) but it sits in Tampa, lists a different phone (+1 656-217-8034) and no website, so it is NOT verified as this business. Not used: google = null, no reviews. Ask the owner which listing is theirs.",
+    "brand": "From their own site and logo: steel-blue logo tile #4682b4 with a white wordmark (theme-color #4682b4). primary darkened to #3a6d99 so white text passes (5.5:1); dark = navy #14283b (white 15.0:1); accent = light blue #9cc3e6 (8.1:1 on dark). Concept mark (lowercase m of two arches) is original and doesn't copy their house-and-M logo."
+  },
+  "gap": "The free GoDaddy site's only enquiry form asks for just a name and email (no phone, no project type), and no Google reviews link to the site, so a kitchen and bath remodeler gives homeowners nothing to compare and the office little to quote from.",
+  "market": "US",
+  "company": {
+    "name": "Millenium Construction & Property",
+    "trade": "Kitchen and bathroom remodeling",
+    "city": "St. Cloud, FL",
+    "serviceArea": [
+      "St. Cloud"
+    ],
+    "phone": "(813) 997-7554"
+  },
+  "logo": {
+    "initials": "M",
+    "tagline": "Kitchens & Baths · St. Cloud, FL",
+    "svg": "/assets/logos/millenium-construction-and-property.svg"
+  },
+  "brand": {
+    "primary": "#3a6d99",
+    "dark": "#14283b",
+    "accent": "#9cc3e6"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Millenium",
+  "google": null,
+  "hero": {
+    "eyebrow": "Kitchen and bath remodeler, St. Cloud, FL",
+    "headline": "Kitchen and bathroom remodeling in St. Cloud.",
+    "subhead": "Modern designs, custom renovations and high-end finishes for the two rooms that matter most. Share your ideas and photos, then meet us on site for a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Kitchen & bath specialists",
+      "Free on-site consultation",
+      "Backed by UTAS Construction"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Bathroom remodel",
+      "Kitchen and bath",
+      "Cabinets or other"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Millenium assistant. Dreaming up a new kitchen or bathroom? Tell me a little about your space and I'll help you book a free estimate.",
+  "about": {
+    "headline": "Building the future, restoring the past.",
+    "body": "Millenium grew out of UTAS Construction, a demolition, renovation and restoration crew, to focus on one thing: kitchens and bathrooms. Every remodel starts with your ideas and an on-site consultation.",
+    "cards": [
+      {
+        "title": "Kitchens",
+        "body": "Cabinets, counters and layouts redesigned around how your family lives."
+      },
+      {
+        "title": "Bathrooms",
+        "body": "Showers, tile and vanities with high-end, easy-care finishes."
+      },
+      {
+        "title": "Older homes",
+        "body": "Updated with care, keeping the character worth keeping."
+      }
+    ],
+    "closing": "Send your inspiration photos and let's meet."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't start with guesswork.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Weeks of waiting before anyone comes out."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A number that keeps climbing after demo."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "No working kitchen for months."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Crooked tile and cabinet doors that don't line up."
+      }
+    ],
+    "bridge": "You need a team that plans it properly before the first wall comes down."
+  },
+  "solutions": {
+    "headline": "Kitchens, bathrooms and the details in between.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "New layouts, cabinets, counters and finishes, from a refresh to a full rebuild.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom remodels",
+        "body": "Walk-in showers, tile, vanities and fixtures, built to last.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Tile & finishes",
+        "body": "Floors, backsplashes and high-end finishes set with precision.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Share it. Plan it. Build it.",
+    "steps": [
+      {
+        "title": "Share your ideas",
+        "body": "Tell us about your space and send inspiration photos."
+      },
+      {
+        "title": "On-site consultation",
+        "body": "We come out, measure up and bring options that fit your budget."
+      },
+      {
+        "title": "Clear estimate",
+        "body": "A written scope and price before anything is booked."
+      },
+      {
+        "title": "Build & reveal",
+        "body": "Your remodel built with precision and walked through with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why homeowners choose Millenium.",
+    "themes": [
+      {
+        "title": "Kitchen & bath focus",
+        "body": "Two rooms, done properly, every time."
+      },
+      {
+        "title": "Restoration roots",
+        "body": "Built on UTAS Construction's demolition and renovation experience."
+      },
+      {
+        "title": "Plan first",
+        "body": "Your ideas and an on-site consultation before any estimate."
+      },
+      {
+        "title": "Referral rewards",
+        "body": "Happy clients who refer a friend get rewarded."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a kitchen or bath you love?",
+    "body": "Send your ideas or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "microcopy": "No pressure. Just a good plan."
+  },
+  "faq": [
+    {
+      "q": "Do you only do kitchens and bathrooms?",
+      "a": "That's our focus. For bigger structural work we can draw on our UTAS Construction roots, so ask about your project."
+    },
+    {
+      "q": "Is the estimate free?",
+      "a": "Yes. Share your ideas and photos, and we'll set up a free on-site consultation and estimate."
+    },
+    {
+      "q": "Can I send inspiration photos?",
+      "a": "Please do. Photos of your space and ideas you like help us bring the right options to the consultation."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your project."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to our office, you get a text and email confirmation, and we follow up to book your consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
