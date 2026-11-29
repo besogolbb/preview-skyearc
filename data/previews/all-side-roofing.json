@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "website": "Sheet link https://all-sideroofing8.godaddysites.com/ (checked 2026-11-29): free GoDaddy site, 'Adelaide's local roofing contractor for roof restoration, painting, and repair services ... over 20 years of experience ... thorough on-site inspections and ... custom, obligation-free quotes ... unique 4-coat system that restores and protects cement tiles'. Services: roof restoration (ridge capping, leak repairs, high-pressure cleaning, gutter cleaning and repairs, roof painting), ridge capping, roof repairs (terracotta, metal, tile, cement), roof leak repairs (Dulux materials), solar panel cleaning, roof tile replacement. Phone 0404 755 577. It also advertises a 10-year guarantee (not repeated on the page: no guarantee claims).",
+    "main_site": "Their Google listing links https://allsideroofing.com.au/ (checked 2026-11-29): a WordPress/Elementor site, 'Trusted Adelaide Roofers', 'Adelaide Roofers with 20+ Years of Experience', 'Unlike national franchises, we don't employ salespeople. Instead, we focus on honest, upfront advice'. Hero buttons Call Us Now / Get a Quote; the first quote form sits about 4,300 px down a 6,800 px page. allsideroofing@gmail.com.",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'ALL-SIDE ROOFING - Roof Repairs & Roof Restoration Adelaide', 4.7 stars from 70 reviews, Roofing contractor, Franklin Ave, Mawson Lakes SA 5095, opens 8 AM Mon, phone +61 404 755 577 (matches). Review topics: roof restoration 21, ridge cap re-pointing 7, repointing 5, timely completion 5, detailed quote 3, on-site visit 3, reliable roofing team 2, terracotta 2, accommodating schedule 2, straightforward approach 2. Owner Michael named in reviews.",
+    "brand": "From their own logo and site: red roof-line logo with black lettering, black top bar, red buttons. primary = red #c8161d (white 5.9:1), dark = near-black #171717 (white 17.9:1), accent = bright coral red #ff5a4a (5.8:1 on dark). Concept mark (banded gable for the 4-coat system) is original and doesn't copy their logo.",
+    "reviews": "Google Reviews tab, same session: 3 complete 5-star reviews copied verbatim covering different jobs (Ant P: roof restoration quoted within 30 minutes, Mal: broken tiles and ridge capping repointing, Basil Bajwa: tile roof restoration)."
+  },
+  "gap": "4.7 stars from 70 Google reviews, but two websites compete (a free GoDaddy site still live beside allsideroofing.com.au), and on the main site the first quote form sits about 4,300 px down the page, below the fold on every screen.",
+  "market": "AU",
+  "company": {
+    "name": "All-Side Roofing",
+    "trade": "Roof restoration, painting and repairs",
+    "city": "Adelaide, SA",
+    "serviceArea": [
+      "Mawson Lakes",
+      "Northern Adelaide",
+      "Adelaide"
+    ],
+    "phone": "0404 755 577"
+  },
+  "logo": {
+    "initials": "AS",
+    "tagline": "Roof Restoration · Adelaide",
+    "svg": "/assets/logos/all-side-roofing.svg"
+  },
+  "brand": {
+    "primary": "#c8161d",
+    "dark": "#171717",
+    "accent": "#ff5a4a"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "All-Side Roofing",
+  "google": {
+    "rating": 4.7,
+    "reviewCount": 70,
+    "profileUrl": "https://www.google.com/maps/place/ALL-SIDE+ROOFING+-+Roof+Repairs+%26+Roof+Restoration+Adelaide/@-34.8018274,138.6121961,17z/data=!4m6!3m5!1s0x6ab0b739363b7133:0x8752d8ae6caef6e7!8m2!3d-34.8018274!4d138.6121961!16s%2Fg%2F11s7nmqkrm"
+  },
+  "hero": {
+    "eyebrow": "Roof restoration, Mawson Lakes & Adelaide",
+    "headline": "Roof restoration and repairs in Adelaide.",
+    "subhead": "Restorations, 4-coat roof painting, ridge capping and leak repairs on tile, terracotta and metal roofs, from roofers with 20+ years' experience. On-site inspection and an obligation-free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "20+ years experience",
+      "4-coat painting system",
+      "No salespeople"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Restoration & painting",
+      "Ridge capping or broken tiles",
+      "Gutters or solar panel clean"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the All-Side Roofing assistant. Tired roof, leaks or broken tiles? Tell me a bit about it and I'll help you book a free quote.",
+  "about": {
+    "headline": "Honest advice, no salespeople.",
+    "body": "All-Side Roofing is a local Adelaide roofing company with over 20 years in the trade. Unlike the national franchises there are no salespeople: Michael comes out, inspects the roof and gives you upfront advice.",
+    "cards": [
+      {
+        "title": "Tired roofs",
+        "body": "Cleaned, repaired and repainted with a 4-coat system."
+      },
+      {
+        "title": "Leaks",
+        "body": "Found and fixed before they turn into ceiling damage."
+      },
+      {
+        "title": "Ridge caps & tiles",
+        "body": "Re-pointed ridges and broken tiles matched and replaced."
+      }
+    ],
+    "closing": "Call and Michael can often come out the same day to quote."
+  },
+  "problems": {
+    "headline": "A roof job shouldn't start with a sales pitch.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting a week for someone to look at a leak."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A cheap quote that grows once they're on the roof."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Restorations that drag on for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Paint overspray and old mortar left behind."
+      }
+    ],
+    "bridge": "You need an experienced roofer who quotes it honestly and gets on with it."
+  },
+  "solutions": {
+    "headline": "Restoration, repairs and roof care.",
+    "services": [
+      {
+        "title": "Roof restoration & painting",
+        "body": "High-pressure clean, repairs and a 4-coat paint system for cement tiles.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Ridge capping & tile repairs",
+        "body": "Ridge caps re-pointed or replaced, broken tiles matched and swapped.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Leaks, gutters & solar cleaning",
+        "body": "Leak repairs, gutter cleaning and repairs, and solar panel cleaning.",
+        "photo": "tilemoss"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Restore.",
+    "steps": [
+      {
+        "title": "Call or send details",
+        "body": "Use the form or ring Michael directly."
+      },
+      {
+        "title": "On-site inspection",
+        "body": "A proper look at the roof and a detailed, obligation-free quote."
+      },
+      {
+        "title": "The work",
+        "body": "Done on time, with updates as it goes."
+      },
+      {
+        "title": "Final check",
+        "body": "Walk-through with you and the site cleaned up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "4.7 stars from 70 Google reviews.",
+    "themes": [
+      {
+        "title": "Roof restorations",
+        "body": "The most mentioned job in their reviews."
+      },
+      {
+        "title": "Ridge cap specialists",
+        "body": "Re-pointing comes up again and again."
+      },
+      {
+        "title": "Detailed quotes",
+        "body": "On-site visits and clear, upfront pricing."
+      },
+      {
+        "title": "On time",
+        "body": "Timely completion is a common thread."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Ant P",
+      "rating": 5,
+      "date": "2 months ago",
+      "text": "Gave All SIDE ROOFING a call - within 30 minutes Micheal was around to quote to restore my roof. Micheal was prompt and always letting me know what was going to happen. I would recommend Micheal (ALL SIDE ROOFING) with no hesitation. Thank you Micheal for the fantastic job. A happy customer."
+    },
+    {
+      "author": "Mal",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "After discovering a couple of broken tiles on my roof, I called All side roofing to quote for replacing these tiles. I also got a quote to repoint all the Ridge capping mortar. Michael did a quote which was very reasonable and undertook the work quickly and professionally. He kept me informed to what he was doing and completed the job with no fuss at all. I would recommend this company for your roofing repairs."
+    },
+    {
+      "author": "Basil Bajwa",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "We’re really pleased with our tile roof restoration. It looks brand new. Michael (ASR) provided an excellent and professional service, from start to finish. Very helpful and all our queries answered very quickly. Special thanks to tiler Sugi for his skilful and impressive work, to get this final result.\nWe would  happily  recommend ASR."
+    }
+  ],
+  "finalCta": {
+    "headline": "Is your roof due for some care?",
+    "body": "Send a few details or pick a time. You'll get an on-site inspection and an obligation-free quote before any work is booked.",
+    "microcopy": "No salespeople. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What is the 4-coat system?",
+      "a": "A four-coat roof paint process that restores and protects cement tiles from future damage."
+    },
+    {
+      "q": "Do I need a full restoration?",
+      "a": "Not always. Sometimes ridge capping or a few tiles is enough, and we'll tell you honestly after the inspection."
+    },
+    {
+      "q": "What roofs do you work on?",
+      "a": "Cement tile, terracotta and metal roofs across Adelaide."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Michael, you get a text and email confirmation, and he follows up to book the inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
