@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://coastalcarpentryandhomemainten.godaddysites.com/ (checked 2026-11-29): free GoDaddy one-pager (©2023). 'All aspects of carpentry & home maintenance', 'Get in contact today for a free quote!'. Services: Decks & Pergolas ('a nice entertaining area or simply somewhere to beat the sun'), Cladding & Eaves ('modernise your home and add value'), Bathroom & Laundry Renovations. 'Some of our works' gallery. Contact: 'We stay in constant communication with our customers until the job is done. To get a free quote ... drop us a Message.' 5 Spring Valley Avenue, Gorokan NSW 2263; PH 0431678318; coastcarpentrymaintenance@gmail.com; opens 6:30 am - 5:00 pm. Quote form at the bottom of the page.",
+    "listing": "Google Maps searches by name, phone and 'Gorokan' / 'Central Coast' (2026-11-29, user's Chrome): no listing with 0431 678 318; only similarly named competitors (Coastal Carpentry and Plastering Central Coast, Coastline Carpentry & Handyman Services). google = null, no reviews.",
+    "brand": "From their own logo: gold line art and lettering on black, with a coastal blue (#5ba2c7) used for site headings and buttons. primary = coastal blue darkened to #2b6f95 so white text passes (5.5:1), dark = near-black #121212 (white 18.7:1), accent = logo gold #d4a95f (8.6:1 on dark). Concept mark (zigzag water over deck boards) is original and doesn't copy their palm-and-hut logo."
+  },
+  "gap": "No Google Business Profile at all, so the business doesn't show up when Central Coast homeowners search for a carpenter, and the free GoDaddy one-pager puts the quote form at the very bottom below the gallery.",
+  "market": "AU",
+  "company": {
+    "name": "Coastal Carpentry & Home Maintenance",
+    "trade": "Carpentry and home maintenance",
+    "city": "Gorokan, NSW",
+    "serviceArea": [
+      "Gorokan",
+      "Central Coast"
+    ],
+    "phone": "0431 678 318"
+  },
+  "logo": {
+    "initials": "CC",
+    "tagline": "Carpentry & Maintenance · Gorokan",
+    "svg": "/assets/logos/coastal-carpentry-and-home-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#2b6f95",
+    "dark": "#121212",
+    "accent": "#d4a95f"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Coastal Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Carpenter on the Central Coast, Gorokan",
+    "headline": "Carpentry and home maintenance in Gorokan.",
+    "subhead": "Decks, pergolas, cladding, eaves and bathroom and laundry renos across the Central Coast. Send a few photos and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "All aspects of carpentry",
+      "Free quotes",
+      "Kept in the loop"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck or pergola",
+      "Cladding or eaves",
+      "Bathroom or laundry reno",
+      "Repairs or maintenance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Coastal Carpentry assistant. Got a deck, reno or repair in mind? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "All aspects of carpentry, done properly.",
+    "body": "Coastal Carpentry & Home Maintenance looks after homes around Gorokan and the Central Coast, from new outdoor areas to fresh bathrooms. We stay in touch the whole way until the job's done.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks and pergolas for entertaining or getting out of the sun."
+      },
+      {
+        "title": "Street appeal",
+        "body": "New cladding and eaves that modernise the place."
+      },
+      {
+        "title": "Wet areas",
+        "body": "Bathroom and laundry renos that clear the clutter."
+      }
+    ],
+    "closing": "Send a few photos and we'll take a look."
+  },
+  "problems": {
+    "headline": "Getting a good chippy on the Coast shouldn't be this hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing tradies for a price on your deck."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A budget that blows out halfway through."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Jobs that drag on for weeks."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Boards and cladding that don't line up."
+      }
+    ],
+    "bridge": "You need a carpenter who quotes it clearly and keeps you posted."
+  },
+  "solutions": {
+    "headline": "Decks, cladding and renos.",
+    "services": [
+      {
+        "title": "Decks & pergolas",
+        "body": "New decks and pergolas that bring the backyard to life.",
+        "photo": "deck"
+      },
+      {
+        "title": "Cladding & eaves",
+        "body": "Cladding and eaves installed or replaced to modernise your home.",
+        "photo": "siding"
+      },
+      {
+        "title": "Bathroom & laundry renos",
+        "body": "Fresh, functional bathrooms and laundries with room for everything.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Quote it. Build it. Keep you posted.",
+    "steps": [
+      {
+        "title": "Send your job",
+        "body": "Use the form with a few photos, or give us a call."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price with no guesswork."
+      },
+      {
+        "title": "The build",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Checked with you and the site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Central Coast locals call Coastal.",
+    "themes": [
+      {
+        "title": "All aspects",
+        "body": "Decks to bathrooms, one carpenter."
+      },
+      {
+        "title": "Communication",
+        "body": "In touch until the job is done."
+      },
+      {
+        "title": "Adds value",
+        "body": "Work that modernises your home."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Gorokan, working the Central Coast."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to get started?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Just good advice."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Gorokan and the Central Coast."
+    },
+    {
+      "q": "Do you build pergolas as well as decks?",
+      "a": "Yes. Decks, pergolas and outdoor entertaining areas."
+    },
+    {
+      "q": "Do you do bathroom renos?",
+      "a": "Yes. Bathroom and laundry renovations, from layout to finish."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to us, you get a text and email confirmation, and we follow up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
