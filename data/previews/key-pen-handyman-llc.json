@@ -1,0 +1,218 @@
+{
+  "_sources": {
+    "website": "https://sites.google.com/keypenhandyman.com/keypenhandyman/home (keypenhandyman.com redirects here; checked 2026-11-29): Google Sites page. 'Your Home, Our Expertise. At Key Pen Handyman, we are veteran owned ... reliable and professional handyman services ... homes and businesses ... high-quality craftsmanship, exceptional customer service'. 'WA GC License# KEYPEPH773Q1'. Phone 206.659.6393, team@keypenhandyman.com / keypenhandyman@gmail.com, Yelp link. Services page: General Contractor, Kitchen Remodels, Bathroom Remodels, Appliance Replacement and Removal, Furniture Assemble and Repair, Interior and Exterior Painting, Drywall Install and Repair, Deck Building, Window and Door Install and Repair, Closet System Installation. Contact Us page is blank (heading only, no form).",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'Key Pen Handyman', 5.0 stars from 13 reviews, Handyman, opens 8 AM Mon, website keypenhandyman.com, phone +1 206-659-6393 (matches). Drawn service area: Key Peninsula, Gig Harbor, Port Orchard, Fox Island, Tacoma, University Place, Lakewood, Steilacoom. Review topics: timeliness 8, politeness 4, value 4, fair pricing 3, workmanship 3, fairness 3, fence building 2, patch-work 2, beautiful work 2, quality work 2. Owner Aaron named in reviews.",
+    "brand": "Site uses bright green headings and a dark logo; listing cover photo is a new cedar deck and stairs among evergreens. primary = evergreen #2f6b3e (white 6.4:1), dark = charcoal #1f272b sampled from the listing photo (white 15.2:1), accent = cedar #d9a774 (7.0:1 on dark). Sampled from their listing photo and site, not an official brand; confirm with the owner.",
+    "reviews": "Google Reviews tab, same session: 3 complete 5-star reviews copied verbatim covering different jobs (Kacey Abernethy: drywall/texture and skylight framing, William Franks: front deck, Cathy Kemmerer: washer and dryer install)."
+  },
+  "gap": "13 five-star Google reviews, but keypenhandyman.com redirects to a Google Sites page whose Contact Us page is blank: there is no quote form anywhere, so homeowners who click through from Google have to copy down a phone number.",
+  "market": "US",
+  "company": {
+    "name": "Key Pen Handyman LLC",
+    "trade": "Handyman and home improvement",
+    "city": "Gig Harbor, WA",
+    "serviceArea": [
+      "Key Peninsula",
+      "Gig Harbor",
+      "Port Orchard",
+      "Fox Island",
+      "Tacoma",
+      "University Place",
+      "Lakewood"
+    ],
+    "phone": "206-659-6393",
+    "credential": "Veteran owned · WA GC License #KEYPEPH773Q1"
+  },
+  "logo": {
+    "initials": "KP",
+    "tagline": "Handyman · Key Peninsula & Gig Harbor",
+    "svg": "/assets/logos/key-pen-handyman-llc.svg"
+  },
+  "brand": {
+    "primary": "#2f6b3e",
+    "dark": "#1f272b",
+    "accent": "#d9a774"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Key Pen Handyman",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 13,
+    "profileUrl": "https://www.google.com/maps/place/Key+Pen+Handyman/@47.36177,-122.6179347,10z/data=!3m1!4b1!4m6!3m5!1s0x4ceeb74c74fc92bb:0x27dfab2145d010b7!8m2!3d47.36177!4d-122.6179347!16s%2Fg%2F11vm16kpm8"
+  },
+  "hero": {
+    "eyebrow": "Veteran-owned handyman, Gig Harbor, WA",
+    "headline": "Handyman and home improvement in Gig Harbor.",
+    "subhead": "Decks, drywall, painting, doors, windows and kitchen and bath remodels across the Key Peninsula and Gig Harbor. Veteran owned and licensed, and on time.",
+    "trustLine": [
+      "Veteran owned",
+      "WA licensed contractor",
+      "On time, every time"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repair or drywall",
+      "Deck or fence",
+      "Kitchen or bath remodel",
+      "Install (doors, windows, appliances)"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Key Pen Handyman assistant. Got a repair, a deck or a remodel in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Your home, our expertise.",
+    "body": "Key Pen Handyman is veteran owned and run by Aaron, who takes pride in solving problems and maintaining homes with integrity. Clients say he's on time, fair and easy to have in the house.",
+    "cards": [
+      {
+        "title": "Repairs",
+        "body": "Water-damaged drywall, texture and patches you'd never spot."
+      },
+      {
+        "title": "Outdoors",
+        "body": "Decks and fences built to your exact specs."
+      },
+      {
+        "title": "Remodels & installs",
+        "body": "Kitchens, baths, doors, windows and appliances."
+      }
+    ],
+    "closing": "Send your project and Aaron will take a look."
+  },
+  "problems": {
+    "headline": "Getting a good handyman shouldn't be luck.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody gets back to you about a small job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A bill that's more than you were told."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Contractors who don't show up when they said."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Patches you can see from across the room."
+      }
+    ],
+    "bridge": "You need a licensed pro who shows up on time and does it right."
+  },
+  "solutions": {
+    "headline": "Repairs, decks and remodels.",
+    "services": [
+      {
+        "title": "Decks & fences",
+        "body": "New decks and fences built to your specs, with updates along the way.",
+        "photo": "deck"
+      },
+      {
+        "title": "Drywall, painting & repairs",
+        "body": "Drywall and texture, interior and exterior painting, doors and windows.",
+        "photo": "door"
+      },
+      {
+        "title": "Kitchen & bath remodels",
+        "body": "Remodels, appliance swaps and closet systems, as a licensed general contractor.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Plan. Done right.",
+    "steps": [
+      {
+        "title": "Send your project",
+        "body": "Use the form with a few photos, or call Aaron."
+      },
+      {
+        "title": "Ideas & quote",
+        "body": "Honest recommendations and a fair, clear price."
+      },
+      {
+        "title": "The work",
+        "body": "On time, with updates as it goes."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Careful with your floors and walls, and tidy when done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "5.0 stars from 13 Google reviews.",
+    "themes": [
+      {
+        "title": "Timeliness",
+        "body": "The most mentioned topic in their reviews."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "Value and fairness come up again and again."
+      },
+      {
+        "title": "Workmanship",
+        "body": "Repairs that look like the damage never happened."
+      },
+      {
+        "title": "Veteran owned",
+        "body": "Licensed in Washington, GC #KEYPEPH773Q1."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kacey Abernethy",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "As a stay-at-home mom with a baby, it is so important for me to feel comfortable with any contractors coming into our home. Aaron put me at ease immediately. He is so kind and down-to-earth, it felt like having a beloved uncle in our home. Beyond that, the work he did was professional and also beautiful! His drywall and texturing work made it look like no water damage ever happened, and his vision for framing out the skylight created a  charming focal point to our living room. He was always on time, and completed the work quickly and efficiently. We would highly recommend Key Pen Handyman."
+    },
+    {
+      "author": "William Franks",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Aaron did an impressive job building a deck in the front of my house.  He was very professional  and was always patient in answering all my questions and concerns.  He gave great recommendations and solutions to the project and constructed the deck to my exact specifications.  He always kept in communication with me, kept me updated on the project, and always showed up on time.  Also, his pricing seemed very fair.  I would definitely recommend Aaron to anyone needing his services."
+    },
+    {
+      "author": "Cathy Kemmerer",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Aaron came out the same day I called to install my washer and dryer (I was very lucky he had time available that day). He was very courteous and careful not to damage the flooring or walls when moving the appliances. He even came out the next day when the dryer didn't work, and determined that there was no power to the outlet at no extra charge. I'll definitely call him again when I need help with a project!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a project on the list?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just honest advice."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "The Key Peninsula, Gig Harbor, Port Orchard, Fox Island, Tacoma, University Place and Lakewood."
+    },
+    {
+      "q": "Do you build decks and fences?",
+      "a": "Yes. New decks and fences built to your specs, plus repairs."
+    },
+    {
+      "q": "Can you fix water-damaged drywall?",
+      "a": "Yes. Drywall replacement, texture matching and paint, so the damage disappears."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Key Pen Handyman is a Washington licensed general contractor, #KEYPEPH773Q1."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Aaron, you get a text and email confirmation, and he follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
