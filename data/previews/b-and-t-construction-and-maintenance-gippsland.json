@@ -1,0 +1,193 @@
+{
+  "_sources": {
+    "website": "https://btconstructionandm.wixsite.com/3850 (checked 2026-11-29): free Wix site (©2021). 'We are a family owned and operated construction and home maintenance company based in Sale Victoria. With over 10+ years experience we offer all and any home renovations or maintenance you may need. Pergolas, decking, concreting, fences, sheds, animal runs and much more! We also offer pensioner discounts and free quotes.' Quote 'Pleasure in the job puts perfection in the work' - Beau McLachlan. Contact: Sale VIC 3850, btconstructionandmaintenance@outlook.com, 0467 697 883, contact form. Template leftovers: Book Online page lists six 'Service Name - 1 hr - USD 19.99' slots; Get a Quote page still reads 'This is your Price Quote section paragraph'; Skills page is template carpenter copy ('Launched in 2000').",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'B&T construction and maintenance Gippsland', 5.0 from 1 review (Geordie Massey, 4 years ago, rating only, no text), Construction company, website btconstructionandm.wixsite.com, phone +61 467 697 883 (matches the site; the sheet had no phone). Listing photo: weatherboard wall opened up to old timber studs during a repair.",
+    "brand": "No logo or brand colours online. Sampled by eye from their listing photo (aged timber studs, cream weatherboards, a yellow spirit level); the sampler's suggested blue missed the photo. primary = timber brown #7a5236 (white 6.8:1), dark = charcoal #2c2627 sampled from the photo (white 14.9:1), accent = level yellow #e9c94a (9.1:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner."
+  },
+  "gap": "The free Wix site still shows template placeholders: the Book Online page lists six 'Service Name - USD 19.99' slots and the Get a Quote page reads 'This is your Price Quote section paragraph', so a homeowner trying to book or get a price hits dummy text.",
+  "market": "AU",
+  "company": {
+    "name": "B&T Construction and Maintenance Gippsland",
+    "trade": "Construction and home maintenance",
+    "city": "Sale, VIC",
+    "serviceArea": [
+      "Sale",
+      "Gippsland"
+    ],
+    "phone": "0467 697 883"
+  },
+  "logo": {
+    "initials": "B&T",
+    "tagline": "Construction & Maintenance · Gippsland",
+    "svg": "/assets/logos/b-and-t-construction-and-maintenance-gippsland.svg"
+  },
+  "brand": {
+    "primary": "#7a5236",
+    "dark": "#2c2627",
+    "accent": "#e9c94a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "B&T",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/B%26T+construction+and+maintenance+Gippsland/@-37.8747688,147.5429744,8z/data=!3m1!4b1!4m6!3m5!1s0x6b2f2f9ce7fbbb25:0x9c646a8a81206162!8m2!3d-37.8747688!4d147.5429744!16s%2Fg%2F11rfn6kyf9"
+  },
+  "hero": {
+    "eyebrow": "Family-owned builders in Sale, Gippsland",
+    "headline": "Construction and home maintenance in Sale.",
+    "subhead": "Pergolas, decks, concreting, fences, sheds, animal runs, renos and repairs across Gippsland. Family owned, 10+ years in the trade, with free quotes and pensioner discounts.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "10+ years experience",
+      "Family owned",
+      "Pensioner discounts"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pergola or deck",
+      "Concreting",
+      "Fence, shed or animal run",
+      "Reno or maintenance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the B&T assistant. Got a deck, fence, shed or repair in mind? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Pleasure in the job puts perfection in the work.",
+    "body": "B&T is a family owned and operated construction and home maintenance company based in Sale. Beau and the team bring 10+ years' experience to any reno or maintenance job you need done.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Pergolas and decks for the backyard."
+      },
+      {
+        "title": "Around the property",
+        "body": "Concreting, fences, sheds and animal runs."
+      },
+      {
+        "title": "Home upkeep",
+        "body": "Renovations, repairs and weatherboard fixes."
+      }
+    ],
+    "closing": "Send a few photos and Beau will take a look."
+  },
+  "problems": {
+    "headline": "Getting a tradie out to Gippsland shouldn't be this hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Tradies who never call back about country jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that blows out halfway through."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Waiting weeks for someone to turn up."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Posts that lean and boards that don't line up."
+      }
+    ],
+    "bridge": "You need a local builder who quotes it free and does it properly."
+  },
+  "solutions": {
+    "headline": "Builds, concreting and maintenance.",
+    "services": [
+      {
+        "title": "Pergolas & decking",
+        "body": "Outdoor areas built to suit your home and your block.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Concreting",
+        "body": "Slabs, paths and driveways formed up and poured.",
+        "photo": "driveway"
+      },
+      {
+        "title": "Fences, sheds & animal runs",
+        "body": "Fencing, sheds and secure runs for the animals.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Quote it. Build it. Done right.",
+    "steps": [
+      {
+        "title": "Send your job",
+        "body": "Use the form with a few photos, or give Beau a call."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price, with pensioner discounts available."
+      },
+      {
+        "title": "The build",
+        "body": "Done with care by a family team."
+      },
+      {
+        "title": "Finish & walk-through",
+        "body": "Checked with you and the site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Gippsland locals call B&T.",
+    "themes": [
+      {
+        "title": "Family owned",
+        "body": "You deal with the people doing the work."
+      },
+      {
+        "title": "10+ years",
+        "body": "Experience across renos and maintenance."
+      },
+      {
+        "title": "Does it all",
+        "body": "Pergolas to concreting to animal runs."
+      },
+      {
+        "title": "Pensioner discounts",
+        "body": "Fair pricing for older locals."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job around the place?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Pensioner discounts available."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Sale and the surrounding Gippsland area."
+    },
+    {
+      "q": "Do you offer pensioner discounts?",
+      "a": "Yes. Let us know when you request your quote."
+    },
+    {
+      "q": "Do you do concreting as well as carpentry?",
+      "a": "Yes. Concreting, pergolas, decks, fences, sheds and animal runs."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Beau, you get a text and email confirmation, and Beau follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
