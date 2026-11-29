@@ -1,0 +1,217 @@
+{
+  "_sources": {
+    "website": "https://biltit.wixsite.com/biltit (checked 2026-11-29): free Wix site (©2023), title 'BILTIT composite decking, deck building, deck repair'. 'Where your outdoor dreams take shape.' 'Our dedicated carpentry business based in Sydney's eastern suburbs. We specialize in all aspects of deck construction and maintenance ... deck repair, deck longevity solutions, and deck building with a focus on composite decking materials and aluminum subframes. Our journey began with the experience of repairing numerous deteriorating timber decks ... timber decking remains at the core of our work'. 'Call now for a free quote'. Pages: Aluminium Subframe Solutions (durability, low maintenance, pest resistance, fire safety), Why Choose Composite Decking. FAQ headings without answers ('What are the best materials for a deck in Sydney's climate?', 'How much does it cost to build a deck in Sydney?'). biltit@outlook.com, 0478723258, Instagram @bilt.it. No enquiry form.",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'BILTIT', 5.0 stars from 29 reviews, Deck builder, opens 7 AM Mon, website biltit.wixsite.com, phone +61 478 723 258 (matches). Drawn service area: greater Sydney from the Hills and Northern Beaches to Cronulla and Campbelltown. Review topics: composite decking 8, friendly staff 5, attention to detail 5, pergola construction 3, Ekodeck 2, reasonable quote 2, proposed design 2, hardwood timber decking 2, respectful team 2, structure 2. Owner Stephen named in reviews.",
+    "brand": "No logo colours found. Sampled from their own listing cover photo (charcoal aluminium frame, glass balustrade, greenery, sky): primary = olive charcoal #4c4c3c (white 8.7:1), dark = near-black #101412 (white 18.6:1), accent = glass blue #aec4ca (10.2:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner.",
+    "reviews": "Google Reviews tab, same session: 3 complete 5-star reviews copied verbatim covering different jobs (Amanda J Scott: Millboard composite deck in Alexandria; Paul Ewart: Ekodeck over a Colorbond roof in Bondi with aluminium subframe and glass balustrades; PAUL CHAPPELL: deck delivered on time at a fair price)."
+  },
+  "gap": "5.0 stars from 29 Google reviews, but the free Wix site has no enquiry form at all and its FAQ lists questions like 'How much does it cost to build a deck in Sydney?' with no answers, so homeowners leave without a way to ask for a quote.",
+  "market": "AU",
+  "company": {
+    "name": "BILTIT Decking & Carpentry",
+    "trade": "Decking and carpentry",
+    "city": "Sydney, NSW",
+    "serviceArea": [
+      "Eastern Suburbs",
+      "Bondi",
+      "Alexandria",
+      "Inner West",
+      "Northern Beaches",
+      "Greater Sydney"
+    ],
+    "phone": "0478 723 258"
+  },
+  "logo": {
+    "initials": "B",
+    "tagline": "Decking Specialists · Sydney",
+    "svg": "/assets/logos/biltit-decking-and-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#4c4c3c",
+    "dark": "#101412",
+    "accent": "#aec4ca"
+  },
+  "assistantName": "BILTIT",
+  "assetFolder": "carpentry",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 29,
+    "profileUrl": "https://www.google.com/maps/place/BILTIT/@-33.8482439,150.9319747,10z/data=!3m1!4b1!4m6!3m5!1s0x81d77b2b7a9dfee7:0x54f11818cda2caac!8m2!3d-33.8482439!4d150.9319747!16s%2Fg%2F11t5xt9wwx"
+  },
+  "hero": {
+    "eyebrow": "Deck specialists, Sydney's eastern suburbs",
+    "headline": "Composite and timber decking in Sydney.",
+    "subhead": "New decks on aluminium subframes, composite and hardwood decking, deck repairs and pergolas, built with an eye for detail. Call now for a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Composite deck specialists",
+      "Aluminium subframes",
+      "5.0 from 29 reviews"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New composite deck",
+      "Timber or hardwood deck",
+      "Deck repair or rebuild",
+      "Pergola or balustrade"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the BILTIT assistant. Thinking about a new deck or fixing an old one? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Where your outdoor dreams take shape.",
+    "body": "BILTIT started out repairing deteriorating timber decks across Sydney's eastern suburbs. Today Stephen and the team build composite and timber decks on aluminium subframes that are made to last in Sydney's climate.",
+    "cards": [
+      {
+        "title": "New decks",
+        "body": "Composite decking like Ekodeck and Millboard, with hidden fixings."
+      },
+      {
+        "title": "Tricky spaces",
+        "body": "Decks over roofs and balconies, with glass balustrades."
+      },
+      {
+        "title": "Tired decks",
+        "body": "Rotting timber decks repaired or rebuilt to last."
+      }
+    ],
+    "closing": "Send a few photos and Stephen will take a look."
+  },
+  "problems": {
+    "headline": "Your deck shouldn't rot out in five years.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing deck builders for a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Rot found under the boards blows out the budget."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built deck for weeks."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Screw heads everywhere and boards that don't line up."
+      }
+    ],
+    "bridge": "You need a deck specialist who builds it right underneath and beautiful on top."
+  },
+  "solutions": {
+    "headline": "Decks built to last.",
+    "services": [
+      {
+        "title": "Composite decking",
+        "body": "Ekodeck, Millboard and other composites, fixed so you can't see a nail.",
+        "photo": "deck"
+      },
+      {
+        "title": "Aluminium subframes & repairs",
+        "body": "Pest-resistant aluminium subframes and rotten timber decks rebuilt.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Pergolas & balustrades",
+        "body": "Pergolas, glass balustrades and the finishing touches for outdoor living.",
+        "photo": "pergola"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Quote. Build.",
+    "steps": [
+      {
+        "title": "Send your space",
+        "body": "Use the form with a few photos, or call Stephen."
+      },
+      {
+        "title": "Design & free quote",
+        "body": "A proposed design and a reasonable, clear quote."
+      },
+      {
+        "title": "The build",
+        "body": "Delivered on time by a friendly, respectful team."
+      },
+      {
+        "title": "Finished deck",
+        "body": "Every board checked with you before handover."
+      }
+    ]
+  },
+  "why": {
+    "headline": "5.0 stars from 29 Google reviews.",
+    "themes": [
+      {
+        "title": "Composite specialists",
+        "body": "The most mentioned topic in their reviews."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "Hidden fixings and clean lines."
+      },
+      {
+        "title": "Friendly team",
+        "body": "Easy to work with, reviewers say."
+      },
+      {
+        "title": "Clever solutions",
+        "body": "Decks over roofs without touching the flashings."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Amanda J Scott",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "text": "Amazing, I am so happy with my new Millboard decking installed by Stephen and his team at Biltit.\nThe finished result is absolutely incredible and the quality of their work is exceptional.  You can't see any nails, giving it such a beautiful highend look.\nWhat makes a difference too for me is how easy Stephen and his team were to work with, they are friendly and professional.\nI highly recommend them if you are considering any decking.\nMy millboard composite decking I absolutely love it has totally transformed my outside area.\nThank you\nAmanda\nAlexandria NSW"
+    },
+    {
+      "author": "Paul Ewart",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "text": "⭐⭐⭐⭐⭐\n\nStephen and his team at BILTIT Decking Specialist did an outstanding job transforming my outdoor area in Bondi, Sydney.\n\nThe project was particularly challenging as the new deck needed to be built over an existing Colorbond roof. Stephen came up with a clever solution using an aluminium subframe and glass balustrades, all without penetrating or compromising the existing roofing structure or flashings.\n\nThe finished Ekodeck composite decking looks fantastic, and the attention to detail and quality of workmanship were excellent throughout.\n\nI couldn’t be happier with the result and would highly recommend Stephen and the BILTIT team to anyone looking for a professional decking specialist.\n\nPaul – Bondi, Sydney"
+    },
+    {
+      "author": "PAUL CHAPPELL",
+      "rating": 5,
+      "date": "2 months ago",
+      "text": "Our job was delivered on time and at a fair price. Stephen and his crew obviously enjoy their work and take pride in doing it well . We are very happy with the finished deck and wouldn't hesitate to have Stephen back again."
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for your dream deck?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Just honest advice."
+  },
+  "faq": [
+    {
+      "q": "Composite or hardwood: which is better for Sydney?",
+      "a": "Composite lasts longer, resists rot and needs little upkeep. Hardwood has a classic look but needs regular oiling. We build both and can talk you through it."
+    },
+    {
+      "q": "Why an aluminium subframe?",
+      "a": "Aluminium won't rot, warp or get eaten by termites, and it keeps the deck straight for years."
+    },
+    {
+      "q": "Can you build a deck over a roof or balcony?",
+      "a": "Often, yes. We've built decks over Colorbond roofs without penetrating the roofing or flashings."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Stephen, you get a text and email confirmation, and he follows up to talk through the deck."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
