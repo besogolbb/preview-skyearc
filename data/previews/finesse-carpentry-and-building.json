@@ -1,0 +1,221 @@
+{
+  "_sources": {
+    "website": "https://finessebuilding.wixsite.com/finessebuilding (checked 2026-11-29): free Wix site. 'Finesse Carpentry and Building, ABN 52 441 882 032, BLD 292234'. 'A family run business owned and operated by fully qualified tradesmen ... design, construct and deliver ... more than 12 years experience in the building industry'. 'Give us a call for advice or a free quote. 0421 787 909'. 'Fully Licenced and Isured [sic], Friendly and Prompt service'. 'As a general builder our services dont stop at carpentry ... wide network of qualified and highly skilled tradespeople'. Services: property development, commercial fitouts, domestic alterations and renovations, property maintenance and repairs, bathrooms and laundries, walls and ceilings, general landscaping and alfresco ('We build decks and pergolas with finesse'), maintenance (sagging ceilings, cracked plaster, water damage), complete home renovations. finessebuilding@gmail.com, Facebook and Instagram.",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'Finesse Carpentry and Building', 5.0 stars from 8 reviews, Home builder, opens 7 AM Mon, website finessebuilding.wixsite.com, phone +61 421 787 909 (matches). Drawn service area: southern Adelaide from Glenelg, Marion and Blackwood down to Aldinga, Willunga and Sellicks Beach (incl. Hallett Cove, Morphett Vale, Aberfoyle Park, Seaford, McLaren Vale). Owner Alex named in reviews.",
+    "brand": "No logo colours found; site is a plain Wix template. Sampled from their own listing cover photo (timber deck subframe, hi-vis): primary = timber brown #8a5b3c (white 5.8:1), dark = deep brown #2c1d17 (white 16.2:1), accent = warm timber #e9a964 (8.0:1 on dark). Sampled from their listing photo, not an official brand; confirm with the owner.",
+    "reviews": "Google Reviews tab, same session: 3 complete 5-star reviews copied verbatim covering different jobs (Amanda Tulloch: ceilings, wall repairs and a breakfast bar; Vicki Jones: family room remodel; svetlana loukianova: barges)."
+  },
+  "gap": "5.0 stars from 8 Google reviews and a published builder's licence, but the free Wix site has no quote form near the top and spelling slips ('Isured', 'Renovatoins'), so it undersells a licensed builder with 12+ years' experience.",
+  "market": "AU",
+  "company": {
+    "name": "Finesse Carpentry and Building",
+    "trade": "Carpentry and building",
+    "city": "Adelaide, SA",
+    "serviceArea": [
+      "Southern Adelaide",
+      "Marion",
+      "Glenelg",
+      "Hallett Cove",
+      "Morphett Vale",
+      "Aberfoyle Park",
+      "Seaford",
+      "McLaren Vale",
+      "Aldinga"
+    ],
+    "phone": "0421 787 909",
+    "credential": "Licensed builder · BLD 292234"
+  },
+  "logo": {
+    "initials": "F",
+    "tagline": "Carpentry & Building · Adelaide",
+    "svg": "/assets/logos/finesse-carpentry-and-building.svg"
+  },
+  "brand": {
+    "primary": "#8a5b3c",
+    "dark": "#2c1d17",
+    "accent": "#e9a964"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Finesse",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 8,
+    "profileUrl": "https://www.google.com/maps/place/Finesse+Carpentry+and+Building/@-35.1402703,138.5777437,11z/data=!3m1!4b1!4m6!3m5!1s0x6ab0d8e2d16d214b:0x6623113900dcc1eb!8m2!3d-35.1402703!4d138.5777437!16s%2Fg%2F11ck2rdl46"
+  },
+  "hero": {
+    "eyebrow": "Licensed builder, southern Adelaide",
+    "headline": "Carpentry and renovations in Adelaide.",
+    "subhead": "Decks, pergolas, bathrooms, laundries, alterations and repairs across southern Adelaide, from a licensed builder with 12+ years in the trade. Give us a call for a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Licensed builder BLD 292234",
+      "12+ years experience",
+      "Family run"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck, pergola or alfresco",
+      "Bathroom or laundry",
+      "Alterations or full reno",
+      "Ceilings, walls or repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Finesse assistant. Got a deck, reno or repair in mind? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Design, construct and deliver.",
+    "body": "Finesse is a family-run business owned and operated by fully qualified tradesmen with more than 12 years in the building industry. As general builders, Alex and the team handle far more than carpentry, with a network of skilled trades for the rest.",
+    "cards": [
+      {
+        "title": "Alfresco living",
+        "body": "Decks and pergolas designed around how you use the backyard."
+      },
+      {
+        "title": "Renovations",
+        "body": "Walls opened up, kitchens updated, homes freshened up to sell."
+      },
+      {
+        "title": "Repairs",
+        "body": "Sagging ceilings, cracked plaster and water damage fixed."
+      }
+    ],
+    "closing": "Not sure if we can fix it? Call and ask."
+  },
+  "problems": {
+    "headline": "A reno shouldn't cost you your sanity.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing builders who never get back to you."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that blows out once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Jobs that drag on past the date you were given."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and offcuts left behind every evening."
+      }
+    ],
+    "bridge": "You need a licensed builder who sticks to the quote, turns up and cleans up."
+  },
+  "solutions": {
+    "headline": "Building work, done with finesse.",
+    "services": [
+      {
+        "title": "Decks, pergolas & alfresco",
+        "body": "Outdoor areas designed to suit you and built without exceeding your budget.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Bathrooms & laundries",
+        "body": "Complete renovations from start to finish, with no corners cut.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Alterations & repairs",
+        "body": "Walls removed, kitchens updated, ceilings, plaster and water damage fixed.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Construct. Deliver.",
+    "steps": [
+      {
+        "title": "Give us a call",
+        "body": "Use the form with a few photos, or ring Alex for advice."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price designed around your budget."
+      },
+      {
+        "title": "The build",
+        "body": "On time every day, with trades coordinated for you."
+      },
+      {
+        "title": "Clean handover",
+        "body": "Tidied up daily and walked through with you at the end."
+      }
+    ]
+  },
+  "why": {
+    "headline": "5.0 stars from 8 Google reviews.",
+    "themes": [
+      {
+        "title": "Licensed builder",
+        "body": "BLD 292234, fully qualified tradesmen."
+      },
+      {
+        "title": "Sticks to the quote",
+        "body": "Reasonable prices, reviewers say."
+      },
+      {
+        "title": "On time & tidy",
+        "body": "Cleaned up at the end of every day."
+      },
+      {
+        "title": "More than carpentry",
+        "body": "A general builder with a network of trades."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Amanda Tulloch",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Alex and his team did a brilliant job on our ceilings and wall repairs, and installed a beautiful breakfast bar in our kitchen. They were always professional, stuck to their quote, were on time every day and cleaned up after themselves daily. We will be using them again next year to renovate our bathroom and recommend them to anyone looking for carpentry and home renovation services."
+    },
+    {
+      "author": "Vicki Jones",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Alex helped us remodel our family room. He built new walls, installed windows and a new ceiling, added insulation and layed new flooring. He coordinated the electrician and did all work within the timeframe he said it would be done. He has a positive attitude and is great ideas about how to fix problems. He leaves everything clean and tidy at the end of every day and his workmanship and attention to detail is excellent. I can 100% recommend Alex for any of your carpentry needs."
+    },
+    {
+      "author": "svetlana loukianova",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Alex and his team did a wonderful job of our barges, reasonably priced, professional and had clear communication throughout the process. Would happily recommend and work with again."
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to get your project started?",
+    "body": "Send a few photos or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "microcopy": "No pressure. Just good advice."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Southern Adelaide, from Glenelg and Marion down to Hallett Cove, Morphett Vale, Seaford, McLaren Vale and Aldinga."
+    },
+    {
+      "q": "Do you only do carpentry?",
+      "a": "No. As general builders we handle renovations, bathrooms, ceilings and more, with a network of qualified trades."
+    },
+    {
+      "q": "Can you fix sagging ceilings and cracked plaster?",
+      "a": "Yes. Ceilings, walls, plaster and water damage repairs are part of what we do."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Finesse Carpentry and Building is a licensed builder, BLD 292234, and fully insured."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Alex, you get a text and email confirmation, and he follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
