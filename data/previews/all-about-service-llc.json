@@ -1,0 +1,210 @@
+{
+  "_sources": {
+    "website": "https://allaboutservicellc.godaddysites.com/ (checked 2026-11-29): free GoDaddy one-pager. 'Residential remodeling, commercial construction services. Denver, Boulder & surrounding areas. Bathroom, Kitchen, Flooring, Tile, Sprinklers, Interior Paint & Finishing.' 'Family-owned & operated for 35+ years ... approachable and dependable.' '~Licensed & Insured~'. FAQ services: additions, renovations and remodeling, home repairs, basement/bathroom/kitchen remodeling, commercial, decks, porches, exterior and interior structural repairs, fans, water/plumbing fixtures, flooring, interior finishing, painting, irrigation and sprinklers, tile, TV mounting, waterproofing. Areas: Boulder/Denver metro incl. Louisville, Broomfield, Thornton, Westminster, Englewood, Highlands Ranch, Fort Collins, Northglenn, Brighton, Lakewood, Golden, Littleton, Aurora, Superior. 'To get a free quote ... email, call or text to arrange a visit & free quote!' Call or text (720) 755-6656, AllAboutServiceColorado@gmail.com.",
+    "listing": "Google Business Profile, read in the user's own Chrome via Claude in Chrome (2026-11-29): 'ALL ABOUT SERVICE LLC', 5.0 stars from 1 review, 'General contractor', phone +1 720-755-6656 (matches). Listing website is allaboutservicellc.com, which does not resolve (DNS failure, checked with curl 2026-11-29).",
+    "brand": "From their own logo and site: cobalt blue #0047AB (theme-color, headings, buttons) and an orange badge in the logo. primary = cobalt #0047ab (white 8.4:1), dark = deep navy #0b1a33 (white 17.4:1), accent = orange #f47a2a (6.3:1 on dark). Concept mark (A-frame ladder 'A') is original and doesn't copy their circular tool badge.",
+    "reviews": "Google Reviews tab, same session: the only review, Linda Green, 5 stars, a year ago, copied verbatim. Owner named Richard."
+  },
+  "gap": "The website link on their Google listing (allaboutservicellc.com) doesn't load at all, so anyone who finds them on Google hits a dead page; the working site is a free GoDaddy one-pager whose FAQ answers are hidden behind clicks.",
+  "market": "US",
+  "company": {
+    "name": "ALL ABOUT SERVICE LLC",
+    "trade": "Home remodeling and repairs",
+    "city": "Denver, CO",
+    "serviceArea": [
+      "Denver",
+      "Boulder",
+      "Louisville",
+      "Broomfield",
+      "Westminster",
+      "Thornton",
+      "Lakewood",
+      "Littleton",
+      "Aurora",
+      "Golden"
+    ],
+    "phone": "(720) 755-6656",
+    "credential": "Licensed and insured"
+  },
+  "logo": {
+    "initials": "AAS",
+    "tagline": "Remodeling & Repairs · Denver & Boulder",
+    "svg": "/assets/logos/all-about-service-llc.svg"
+  },
+  "brand": {
+    "primary": "#0047ab",
+    "dark": "#0b1a33",
+    "accent": "#f47a2a"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "All About Service",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/ALL+ABOUT+SERVICE+LLC/@38.9979465,-105.550863,7z/data=!4m6!3m5!1s0x81c0cad9fea2d9f5:0x6d6bdb9ad4267c18!8m2!3d38.9979464!4d-105.550863!16s%2Fg%2F11lw385ds8"
+  },
+  "hero": {
+    "eyebrow": "Remodeling contractor, Denver & Boulder",
+    "headline": "Kitchen, bath and home remodeling in Denver.",
+    "subhead": "Kitchens, bathrooms, basements, flooring, tile and decks across Denver, Boulder and the metro. Family-owned for 35+ years, licensed and insured, with a free on-site quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Family-owned 35+ years",
+      "Licensed & insured",
+      "Denver & Boulder metro"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen or bathroom",
+      "Basement or addition",
+      "Flooring, tile or paint",
+      "Deck, porch or repairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the All About Service assistant. Planning a remodel or need something fixed? Tell me a bit about it and I'll help you set up a free quote.",
+  "about": {
+    "headline": "Dependable remodeling with a personal touch.",
+    "body": "All About Service is a family-owned general contractor with over 35 years in residential and commercial construction. Richard and the team are approachable, reliable and easy to work with, from a small repair to a whole-kitchen remodel.",
+    "cards": [
+      {
+        "title": "Kitchens & baths",
+        "body": "Remodels, shower replacements, tile and new fixtures."
+      },
+      {
+        "title": "More space",
+        "body": "Basements, additions, porches and decks."
+      },
+      {
+        "title": "Finishing & repairs",
+        "body": "Flooring, paint, sprinklers, fans and structural fixes."
+      }
+    ],
+    "closing": "Call, text or send your project and we'll arrange a visit."
+  },
+  "problems": {
+    "headline": "Remodeling shouldn't be a headache.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Contractors who never call back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that grows once work begins."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Projects that drag on for months."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Tile, trim and floors that don't line up."
+      }
+    ],
+    "bridge": "You need an experienced contractor who's reliable, fair and easy to deal with."
+  },
+  "solutions": {
+    "headline": "Remodels, finishes and repairs, all under one roof.",
+    "services": [
+      {
+        "title": "Kitchen & bathroom remodels",
+        "body": "Full kitchen remodels, bathrooms and shower replacements, done start to finish.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Flooring & tile",
+        "body": "Hardwood, tile and flooring installed or replaced, plus interior painting.",
+        "photo": "tile"
+      },
+      {
+        "title": "Decks, basements & repairs",
+        "body": "Decks, porches, basements, additions and interior or exterior structural repairs.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Visit. Quote. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us the project",
+        "body": "Use the form with photos, or call or text Richard."
+      },
+      {
+        "title": "Visit & free quote",
+        "body": "We come out, look at the space and give you a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Dependable crew, on schedule, with a personal touch."
+      },
+      {
+        "title": "Walk-through",
+        "body": "We check every detail with you before we call it done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Denver and Boulder homeowners call us.",
+    "themes": [
+      {
+        "title": "35+ years",
+        "body": "Residential and commercial construction experience."
+      },
+      {
+        "title": "Family-owned",
+        "body": "Approachable people who answer the phone."
+      },
+      {
+        "title": "Licensed & insured",
+        "body": "Compliant work that protects you and your home."
+      },
+      {
+        "title": "One contractor",
+        "body": "Kitchens to sprinklers, without juggling trades."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Linda Green",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Richard is extremely reliable, fair and experienced. I am extremely impressed with his professionalism, integrity and ease to be around. I highly recommend this company and look forward to working with them on several more projects including a whole kitchen remodel, hardwood floors, and shower replacement."
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. We'll arrange a visit and a free quote before any work is booked.",
+    "microcopy": "No pressure. Just honest advice."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Denver, Boulder and the metro, including Louisville, Broomfield, Westminster, Thornton, Lakewood, Littleton, Aurora, Golden and Fort Collins."
+    },
+    {
+      "q": "Do you take on small repairs?",
+      "a": "Yes. From fixture swaps, fans and TV mounting to full remodels."
+    },
+    {
+      "q": "Do you do commercial work?",
+      "a": "Yes. We handle residential and commercial remodeling and construction."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. All About Service is licensed and insured."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Richard, you get a text and email confirmation, and he follows up to arrange a visit."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
