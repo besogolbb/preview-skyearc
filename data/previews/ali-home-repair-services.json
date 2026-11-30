@@ -1,0 +1,201 @@
+{
+  "_sources": {
+    "website": "https://alihomerepair.wixsite.com/home-repair-services (checked 2026-11-30): free Wix site titled 'Home Renovation Services Melbourne | Ali Home Repair Services', purple house logo, bronze #a26028 accent. 'Ali Home Repair Services - Home Remodeling & Renovations / Get A Free Estimate / Expert Home Renovation Services in Melbourne ... specialising in home improvement projects in Melbourne. We bring expertise in decking services, crafting extraordinary outdoor living spaces ... robust and elegant fencing solutions ... Our carpentry services deliver high-quality work'. Template placeholders still live: 'I'm a paragraph. Click here to add your own text.' x4, 'I'm a testimonial...' x3 (Dave Reddington, Amelia Banks, Kenny Stutes), footer social icons link to Wix's own Facebook/Twitter/YouTube, '(c) 2035'. Services pages Kitchens / Bathrooms / Interiors (template). 'Fill out the form, or call us to set up a free in-home consultation.' Service areas: Melbourne, Noble Park; 47 Noble St, Noble Park VIC 3174; mosounali123@gmail.com; +61 479 123 532. Also links to alihomerepairservices.com.au (not opened).",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Ali Home Repair Services', category 'Construction company', 5.0 from 2 reviews, 47 Noble St, Noble Park VIC 3174, +61 479 123 532 (matches), website alihomerepairservices.com.au, opens 7 AM. Reviews: Joby Joseph 5 stars (used); 'Rohingya in Australia' 5 stars, text 'Thanks for review.' (not used). https://www.google.com/maps/place/Ali+Home+Repair+Services/@-37.9679192,145.1691957,17z/data=!4m8!3m7!1s0x6ad6159d211f095b:0x86eb745a9b006136!8m2!3d-37.9679192!4d145.1691957!9m1!1b1!16s%2Fg%2F11lp7jjgch . Sheet Location 'Melbourne, VIC'; verified base Noble Park.",
+    "brand": "From their own logo and site: purple house logo (~#4b2bb5), bronze #a26028 accent text/buttons, charcoal #1e1e1e. primary = purple #4b2bb5 (white 9.1:1), dark = deep plum #1a1530 (white 17.6:1), accent = light bronze #e0a06a (7.9:1 on dark)."
+  },
+  "gap": "The Wix site still shows template filler ('I'm a paragraph. Click here to add your own text.' and three 'I'm a testimonial' quotes from made-up names), and its social icons link to Wix's own pages, which undercuts the real 5.0 Google rating.",
+  "market": "AU",
+  "company": {
+    "name": "Ali Home Repair Services",
+    "trade": "Carpentry, decking and renovations",
+    "city": "Noble Park, VIC",
+    "serviceArea": [
+      "Noble Park",
+      "Melbourne"
+    ],
+    "phone": "0479 123 532"
+  },
+  "logo": {
+    "initials": "AH",
+    "tagline": "Home Repairs · Noble Park",
+    "svg": "/assets/logos/ali-home-repair-services.svg"
+  },
+  "brand": {
+    "primary": "#4b2bb5",
+    "dark": "#1a1530",
+    "accent": "#e0a06a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Ali Home Repair",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Ali+Home+Repair+Services/@-37.9679192,145.1691957,17z/data=!4m8!3m7!1s0x6ad6159d211f095b:0x86eb745a9b006136!8m2!3d-37.9679192!4d145.1691957!9m1!1b1!16s%2Fg%2F11lp7jjgch"
+  },
+  "hero": {
+    "eyebrow": "Home remodeling & repairs, Melbourne",
+    "headline": "Decks, fences and carpentry in Noble Park.",
+    "subhead": "Decking, fencing, carpentry and home renovations across Noble Park and Melbourne. Tell us about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "5.0 on Google",
+      "Free in-home consultation",
+      "Local to Noble Park"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Decking",
+      "Fencing",
+      "Carpentry",
+      "Renovation or repair"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Ali Home Repair Services assistant. Planning a deck, fence or a renovation? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Home improvement, done properly.",
+    "body": "Ali Home Repair Services takes on home improvement projects across Melbourne from Noble Park: decks that make the most of your outdoor space, fences built to suit the property, and carpentry that stands the test of time.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks that lift your backyard."
+      },
+      {
+        "title": "Boundaries",
+        "body": "Strong, tidy fencing for any property."
+      },
+      {
+        "title": "Inside the home",
+        "body": "Carpentry, repairs and renovations."
+      }
+    ],
+    "closing": "Fill out the form or call to set up a free in-home consultation."
+  },
+  "problems": {
+    "headline": "Home repairs shouldn't drag on.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Tradies who never get back with a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that appear halfway through."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a tradie who doesn't turn up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and dust left behind."
+      }
+    ],
+    "bridge": "You need a punctual, responsible tradie whose price is worth the job."
+  },
+  "solutions": {
+    "headline": "Decks, fences and carpentry.",
+    "services": [
+      {
+        "title": "Decking",
+        "body": "Outdoor living spaces built to improve your home's appeal.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fencing",
+        "body": "Robust, good-looking fencing to suit any property.",
+        "photo": "gate"
+      },
+      {
+        "title": "Carpentry & renovations",
+        "body": "Quality carpentry, repairs and home remodelling that stands the test of time.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Visit. Estimate. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0479 123 532."
+      },
+      {
+        "title": "Free in-home consultation",
+        "body": "We look at the job and give you a clear estimate."
+      },
+      {
+        "title": "The work",
+        "body": "On time, with care for your home."
+      },
+      {
+        "title": "Final check",
+        "body": "A walk-through with you once it's done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Noble Park homeowners call Ali Home Repair.",
+    "themes": [
+      {
+        "title": "Punctual",
+        "body": "On time, as customers point out."
+      },
+      {
+        "title": "Responsible",
+        "body": "Careful work in your home."
+      },
+      {
+        "title": "Worth the price",
+        "body": "Fair costs for the job done."
+      },
+      {
+        "title": "Local",
+        "body": "Based on Noble St, Noble Park."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Joby Joseph",
+      "rating": 5,
+      "text": "Good work. Very punctual and responsible. The cost is really worth for the job.",
+      "date": "2 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Free in-home consultation."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Noble Park and across Melbourne."
+    },
+    {
+      "q": "Is the estimate free?",
+      "a": "Yes. We offer a free estimate and a free in-home consultation."
+    },
+    {
+      "q": "Do you build decks and fences?",
+      "a": "Yes. Decking and fencing are core services, along with carpentry and renovations."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Ali Home Repair Services, you get a text and email confirmation, and we follow up to book your consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
