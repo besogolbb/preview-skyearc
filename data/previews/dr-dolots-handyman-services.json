@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://drdolotshandymanservices.godaddysites.com/ (checked 2026-11-30): GoDaddy site (c)2023; name spelled both 'Dr. DooLot's' (header, contact) and 'Dr. DoLot's' (title, story). 'Home Remodel, Repair & Maintenance Services / Keeping your home in top condition all year round.' Services list: drywall repairs, interior painting, cabinet refinishing/installation, kitchen/bath hardware upgrades, deck repair, interior/exterior door installation, house cleaning, picture hanging, trim repairs/install, light fixture installation, appliance installation. 'No job too small, just give us a call or drop us an email!' Story: 'providing high-quality home repair services for our friends and family for over 20 years. I myself have been providing my service for the manufacturing world. Now my wife and I have settled back into our home state and want to provide our Alabama family with outstanding home repairs and services.' Services blurb also names plumbing, sheet rock, renovation. Process: 'transparent and open communication ... From the initial consultation to the final walk-through, we keep you informed every step of the way.' 'We will add reviews as we earn them.' Contact: 'Get a Free Quote!' form; Mount Hope, AL; 636-791-3651, 636-466-3303; drdoallhandyman@gmail.com; 'License# 020156'; hours Mon, Wed-Fri 10am-9pm, Tue closed, Sat 7am-7pm, Sun by appointment.",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search returned other handymen (Handy Dudes, Birmingham); web search finds only the site, Yelp ('Dr. DooLot's Handyman', Mount Hope, AL 35651; painters, drywall, home cleaning; no reviews) and MapQuest. google = null.",
+    "brand": "From their own GoDaddy site: slate blue #647e9e / #5f7896 (hero and accents) and charcoal #333 header. primary = deeper slate #4f6888 (white 5.7:1), dark = charcoal #2b2f36 (white 13.4:1), accent = light slate #a9bfdb (7.1:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so Mount Hope homeowners searching 'handyman near me' never find Dr. DoLot's, and the site spells the business two different ways ('DoLot's' and 'DooLot's'), which splits it across Yelp and search.",
+  "market": "US",
+  "company": {
+    "name": "Dr. DoLot's Handyman Services",
+    "trade": "Handyman and home repair",
+    "city": "Mount Hope, AL",
+    "serviceArea": [
+      "Mount Hope",
+      "Lawrence County",
+      "North Alabama"
+    ],
+    "phone": "636-791-3651",
+    "credential": "License #020156"
+  },
+  "logo": {
+    "initials": "DL",
+    "tagline": "Handyman Services · Mount Hope",
+    "svg": "/assets/logos/dr-dolots-handyman-services.svg"
+  },
+  "brand": {
+    "primary": "#4f6888",
+    "dark": "#2b2f36",
+    "accent": "#a9bfdb"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Dr. DoLot's",
+  "google": null,
+  "hero": {
+    "eyebrow": "No job too small · Mount Hope, AL",
+    "headline": "Handyman and home repairs in Mount Hope.",
+    "subhead": "Deck repairs, doors, drywall, painting, cabinets and fixtures, keeping your home in top condition all year round. Tell us what needs doing and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "License #020156",
+      "No job too small",
+      "Free quotes"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck repair",
+      "Door or trim install",
+      "Drywall or painting",
+      "Cabinets, fixtures or appliances"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Dr. DoLot's Handyman assistant. Got a deck, door or a list of repairs? Tell me a little about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Keeping your home in top condition all year round.",
+    "body": "Dr. DoLot's has been doing quality home repairs for friends and family for over 20 years, alongside a career in the manufacturing world. Now the family has settled back home in Alabama to look after their neighbors' homes.",
+    "cards": [
+      {
+        "title": "The repair list",
+        "body": "Drywall, trim, fixtures and the small jobs."
+      },
+      {
+        "title": "Outdoor fixes",
+        "body": "Deck repairs and exterior doors."
+      },
+      {
+        "title": "Small upgrades",
+        "body": "Cabinets, hardware, lights and appliances."
+      }
+    ],
+    "closing": "No job too small: call or send a few details."
+  },
+  "problems": {
+    "headline": "Small repairs shouldn't sit on the list for months.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about a small job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never comes."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Patched drywall you can still see."
+      }
+    ],
+    "bridge": "You need one reliable handyman who keeps you informed and does it right."
+  },
+  "solutions": {
+    "headline": "Repairs, installs and upgrades.",
+    "services": [
+      {
+        "title": "Deck repair",
+        "body": "Loose boards, rails and steps repaired so the deck is safe to use again.",
+        "photo": "deck"
+      },
+      {
+        "title": "Doors, trim & drywall",
+        "body": "Interior and exterior door installs, trim repairs, drywall repairs and interior painting.",
+        "photo": "door"
+      },
+      {
+        "title": "Cabinets, fixtures & appliances",
+        "body": "Cabinet refinishing and installs, kitchen and bath hardware, light fixtures and appliance installs.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Quote. Fix it right.",
+    "steps": [
+      {
+        "title": "Tell us what needs doing",
+        "body": "Use the form or call 636-791-3651."
+      },
+      {
+        "title": "Consultation & free quote",
+        "body": "We look at the job and give you a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Kept informed every step of the way."
+      },
+      {
+        "title": "Final walk-through",
+        "body": "We check it over with you before we leave."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Mount Hope homeowners call Dr. DoLot's.",
+    "themes": [
+      {
+        "title": "No job too small",
+        "body": "Picture hanging to deck repairs."
+      },
+      {
+        "title": "Licensed",
+        "body": "License #020156."
+      },
+      {
+        "title": "Open communication",
+        "body": "From consultation to final walk-through."
+      },
+      {
+        "title": "Evenings & Saturdays",
+        "body": "Open late weekdays and Saturday mornings."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to clear the repair list?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No job too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Mount Hope and the surrounding communities in North Alabama."
+    },
+    {
+      "q": "Is any job too small?",
+      "a": "No. From hanging pictures to swapping a light fixture, just give us a call."
+    },
+    {
+      "q": "Can you install appliances and light fixtures?",
+      "a": "Yes. Appliance installs, light fixtures, and kitchen and bath hardware upgrades."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Dr. DoLot's Handyman Services holds License #020156."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Dr. DoLot's, you get a text and email confirmation, and we follow up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
