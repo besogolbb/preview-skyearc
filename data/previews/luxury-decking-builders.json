@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://luxdecks.wixsite.com/luxurydecks (checked 2026-11-30): free Wix site 'Luxury Decking Builders', black theme with a merbau pool-deck hero. 'Welcome to Luxury Decks, Your Trusted Decking Builders. Our focus is on deck building only. LUXURY DECKS(R) is a leading contractor for the bayside areas of Melbourne, the City of Stonnington and immediate surrounding areas ... deck building for residential / commercial; pool-side, verandas, pergolas, gazeboes and Bali-huts.' Timber price list per square metre: treated pine $85, jarrah $100, blackbutt $120, spotted gum $125, merbau $175, stringybark $115, ironbark $185. Services: Patio Construction, Deck Staining, Custom Deck Design. Quality: 'reliable foundation works, select seasoned timber / composite product, stainless steel fixtures / fasteners and superior sealing coat applications.' 'Monday - Saturday 7am - 5pm. 0410 324 437 or luxdecks@gmail.com.' 'With over 30 years experience, LUXURY DECKS is a locally owned and operated business ... domestic and commercial clientele ... completed within the agreed time frame ... We have no sales department'. Contact form; Prahran VIC 3181; Facebook, Instagram @luxurydecks. Site testimonials (Quinn Davis, Sandy Williams, Casey Johnson) are not Google reviews: not used. 'fully-certified professionals' and 'no hidden agendas or costs' NOT used.",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search by name and phone only matches the suburb 'Prahran'; web search finds only the Wix site. google = null.",
+    "brand": "No logo. Site is black/white with a navy overlay (rgba 15,36,83). Colours of their own work (merbau pool deck in the site hero): primary = merbau #a64f24 (white 5.6:1), dark = navy-black #0b1630 (white 17.9:1), accent = light timber #e9a26b (8.4:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a search for 'deck builder Prahran' never shows Luxury Decks, and the Wix site sells timber 'per square metre' through a shop cart instead of a simple quote request.",
+  "market": "AU",
+  "company": {
+    "name": "Luxury Decking Builders",
+    "trade": "Deck building",
+    "city": "Prahran, VIC",
+    "serviceArea": [
+      "Prahran",
+      "City of Stonnington",
+      "Bayside Melbourne"
+    ],
+    "phone": "0410 324 437"
+  },
+  "logo": {
+    "initials": "LD",
+    "tagline": "Deck Builders · Prahran",
+    "svg": "/assets/logos/luxury-decking-builders.svg"
+  },
+  "brand": {
+    "primary": "#a64f24",
+    "dark": "#0b1630",
+    "accent": "#e9a26b"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Luxury Decks",
+  "google": null,
+  "hero": {
+    "eyebrow": "Deck building only · 30+ years",
+    "headline": "Decks and pool decking in Prahran.",
+    "subhead": "Pool-side decks, verandas, pergolas, gazebos and Bali huts across Stonnington and bayside Melbourne. Tell us about your space and get a quote.",
+    "trustLine": [
+      "30+ years' experience",
+      "Locally owned & operated",
+      "Mon–Sat, 7am–5pm"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pool-side deck",
+      "Deck or veranda",
+      "Pergola, gazebo or Bali hut",
+      "Deck staining or repair"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Luxury Decks assistant. Planning a pool deck, veranda or pergola? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Our focus is on deck building only.",
+    "body": "Luxury Decks is a locally owned and operated decking business with over 30 years' experience, building for homes and businesses across bayside Melbourne and the City of Stonnington. No sales department, no favoured suppliers: the work speaks for itself.",
+    "cards": [
+      {
+        "title": "Pool-side decks",
+        "body": "Timber decking around pools and spas."
+      },
+      {
+        "title": "Outdoor living",
+        "body": "Verandas, pergolas, gazebos and Bali huts."
+      },
+      {
+        "title": "Commercial",
+        "body": "Decks for businesses, big or small."
+      }
+    ],
+    "closing": "Call or email to book a consultation."
+  },
+  "problems": {
+    "headline": "A deck should look this good for years.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Builders who never come back with a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Not knowing what each timber really costs."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built deck through summer."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rusting screws and boards that cup and split."
+      }
+    ],
+    "bridge": "You need deck specialists who use quality materials and finish on time."
+  },
+  "solutions": {
+    "headline": "Decks, pergolas and finishes.",
+    "services": [
+      {
+        "title": "Custom deck design & build",
+        "body": "Pool-side decks and verandas on reliable foundations, with seasoned timber or composite and stainless fixings.",
+        "photo": "deck"
+      },
+      {
+        "title": "Pergolas, gazebos & Bali huts",
+        "body": "Outdoor structures that turn a deck into somewhere you'll actually use.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Patios & deck staining",
+        "body": "Patio construction and staining, customised to your preferences.",
+        "photo": "stairs"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Quote. Build it to last.",
+    "steps": [
+      {
+        "title": "Tell us about your space",
+        "body": "Use the form, call or email."
+      },
+      {
+        "title": "Consultation & quote",
+        "body": "We go over designs and timbers and give you a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Completed within the agreed time frame."
+      },
+      {
+        "title": "The finish",
+        "body": "A quality sealing coat and a final walk-through."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why bayside Melbourne calls Luxury Decks.",
+    "themes": [
+      {
+        "title": "Decks only",
+        "body": "Deck building is all we do."
+      },
+      {
+        "title": "30+ years' experience",
+        "body": "Domestic and commercial projects."
+      },
+      {
+        "title": "Quality materials",
+        "body": "Seasoned timber, stainless fixings, proper sealing."
+      },
+      {
+        "title": "Upfront timber prices",
+        "body": "Per-square-metre rates published for each timber."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new deck?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No sales department. Just straight advice."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Prahran, the City of Stonnington and the bayside areas of Melbourne."
+    },
+    {
+      "q": "What does decking cost per square metre?",
+      "a": "Our published rates start at $85/m² for treated pine, up to $175 for merbau and $185 for ironbark. Your quote depends on the design and site."
+    },
+    {
+      "q": "Which timbers can I choose from?",
+      "a": "Treated pine, jarrah, blackbutt, spotted gum, merbau, stringybark, ironbark, or composite."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Luxury Decks, you get a text and email confirmation, and we follow up to book a consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
