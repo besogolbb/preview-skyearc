@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://totalkitchens.wixsite.com/renovations (checked 2026-11-30): free Wix site (tab title truncated to 'Home | Total Kitchen Renova'), 'Total Kitchens' wordmark, periwinkle #acbdda, steel blue #40667c, cream #fffaf1, dark #303430. 'Crafted for the way you live. Your kitchen, bathroom, and laundry renovations begin here with our expert cabinetry solutions. Contact us now for a free quote and consultation.' Buttons: Call us / Email us (no form). Offerings: Kitchens, Bathrooms ('elegant cabinetry that maximizes space'), Laundry, Mini Makeovers ('revitalize your existing spaces through thoughtful cabinetry enhancements'), Complete Builds. 'Affordable Luxury'. 'With over 40 years of dedicated craftsmanship on the Sunshine Coast ... kitchen, bathroom, and laundry renovations'. 'Hi, I'm Terry Hiotis, the owner of Total Kitchens. I've been in the kitchen and cabinetry industry for over 40 years ... Taking the time to listen, understand how you live ... As a local on the Sunshine Coast ... honest, affordable pricing without ever compromising on quality'. Footer: 0439 555 096, totalkitchens@outlook.com, Sunshine Coast QLD.",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search returns other kitchen companies (Regen Kitchens, Coastal Kitchens, Suncoast Kitchens). Web: LocalSearch profile 'TOTAL KITCHEN RENOVATIONS, 5 Maud St, Caloundra QLD', 5.0 from 9 LocalSearch reviews (not Google: not used). google = null. Sheet Location 'Sunshine Coast, QLD'; verified base Caloundra.",
+    "brand": "From their own site: steel blue #40667c, periwinkle #acbdda, cream #fffaf1, dark green-grey #303430. primary = steel blue #40667c (white 6.2:1), dark = #272b28 (white 14.4:1), accent = periwinkle #acbdda (7.6:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so 'kitchen renovation Sunshine Coast' searches show Regen, Coastal and Suncoast Kitchens instead, and the Wix site only offers 'Call us' or 'Email us' buttons, with no way to send kitchen details or photos.",
+  "market": "AU",
+  "company": {
+    "name": "Total Kitchen Renovations",
+    "trade": "Kitchen, bathroom and laundry renovations",
+    "city": "Caloundra, QLD",
+    "serviceArea": [
+      "Caloundra",
+      "Sunshine Coast"
+    ],
+    "phone": "0439 555 096"
+  },
+  "logo": {
+    "initials": "TK",
+    "tagline": "Kitchens & Cabinetry · Sunshine Coast",
+    "svg": "/assets/logos/total-kitchen-renovations.svg"
+  },
+  "brand": {
+    "primary": "#40667c",
+    "dark": "#272b28",
+    "accent": "#acbdda"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Total Kitchens",
+  "google": null,
+  "hero": {
+    "eyebrow": "40+ years in cabinetry · Sunshine Coast",
+    "headline": "Kitchen renovations in Caloundra.",
+    "subhead": "Kitchens, bathrooms and laundries built around expert custom cabinetry, from mini makeovers to complete builds. Tell us about your space and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "40+ years' experience",
+      "Owner designs every job",
+      "Free quote & consultation"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen renovation",
+      "Bathroom cabinetry",
+      "Laundry",
+      "Mini makeover"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Total Kitchens assistant. Planning a new kitchen, bathroom or laundry? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Crafted for the way you live.",
+    "body": "Total Kitchens is run by Terry Hiotis, a Sunshine Coast local with over 40 years in the kitchen and cabinetry industry. Terry takes the time to listen and understand how you live, then designs custom cabinetry that's beautiful, practical and built to last, at honest, affordable prices.",
+    "cards": [
+      {
+        "title": "Kitchens",
+        "body": "Designed around your style and how you cook."
+      },
+      {
+        "title": "Bathrooms & laundries",
+        "body": "Cabinetry that makes the most of the space."
+      },
+      {
+        "title": "Mini makeovers",
+        "body": "A fresh look without starting from scratch."
+      }
+    ],
+    "closing": "Call Terry or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A new kitchen should feel like yours.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Showrooms that never call back with a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Quotes that grow once you choose finishes."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Weeks without a working kitchen."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Doors that don't line up and gaps at the edges."
+      }
+    ],
+    "bridge": "You need a cabinetmaker who listens first and builds it properly."
+  },
+  "solutions": {
+    "headline": "Kitchens, bathrooms and laundries.",
+    "services": [
+      {
+        "title": "Kitchens & complete builds",
+        "body": "Kitchens designed and crafted to your style, from refits to complete kitchen builds.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom cabinetry",
+        "body": "Elegant vanities and storage that maximise space and turn the bathroom into a retreat.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Laundries & mini makeovers",
+        "body": "Organised laundries and cabinetry refreshes that revitalise the spaces you already have.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Listen. Design. Build it to last.",
+    "steps": [
+      {
+        "title": "Tell us about your space",
+        "body": "Use the form or call 0439 555 096."
+      },
+      {
+        "title": "Free consultation & quote",
+        "body": "Terry listens, measures and gives you a clear price."
+      },
+      {
+        "title": "Design & build",
+        "body": "Custom cabinetry made with care and built for longevity."
+      },
+      {
+        "title": "Installation",
+        "body": "Fitted, checked and handed over ready to use."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sunshine Coast homeowners call Total Kitchens.",
+    "themes": [
+      {
+        "title": "40+ years in cabinetry",
+        "body": "A trusted name on the Sunshine Coast."
+      },
+      {
+        "title": "Listens first",
+        "body": "Designs built around how you live."
+      },
+      {
+        "title": "Affordable luxury",
+        "body": "Honest pricing without cutting corners."
+      },
+      {
+        "title": "Local",
+        "body": "Proud to work with the Sunshine Coast community."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a kitchen you love?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote and consultation before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just honest advice from Terry."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Caloundra and across the Sunshine Coast."
+    },
+    {
+      "q": "Do you do smaller jobs than a full kitchen?",
+      "a": "Yes. Mini makeovers refresh your existing kitchen, bathroom or laundry with cabinetry updates."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Contact us for a free quote and consultation."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Terry, you get a text and email confirmation, and he follows up to arrange a consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
