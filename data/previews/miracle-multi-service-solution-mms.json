@@ -1,0 +1,201 @@
+{
+  "_sources": {
+    "website": "https://miraclemultiservic.wixsite.com/miraclemultiservic (checked 2026-11-30): free Wix site titled 'Miracle Multi-Service Solutions | REMODELING | Lee County, FL'. Logo: gold 'MMS / Miracle Multi-Service Solutions' with a house outline on navy; tagline 'Making your house feel like a home'. About: 'passionate about providing top-quality maintenance, repair, cleaning, pressure washing, and painting services to both residential and commercial clients ... We are a Hispanic family-owned and operated business based in Southwest Florida ... From the smallest repair to the most extensive construction or renovation project'; values 'honesty, integrity'. Service pages: Pressure & Soft Wash, Interior and Exterior Painting, Floor Installation, Deep Cleaning, Miscellaneous Maintenance and Repair, Kitchen Remodeling, Bathroom Remodeling ('commercial and residential bathroom remodeling ... work with you every step of the way ... schedule a consultation'). Contact: 239-851-9615, miraclemultiservicesolution@gmail.com, 817 Wolverine St E, Lehigh Acres, FL; form (first/last name, email, subject, message); 'Our licensed experts' (no licence detail, not used as a credential).",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Miracle Multi-Service Solutions', category 'General contractor', 5.0 from 1 review (Kelvin Feliz, 5 stars, 'So professional'), 817 Wolverine St E, Lehigh Acres, FL 33974, +1 239-851-9615 (matches), website linked, opens 9 AM. https://www.google.com/maps/place/Miracle+Multi-Service+Solutions/@26.5642151,-81.6023337,17z/data=!4m8!3m7!1s0x48eec3f1a7eb5b35:0x5922fd67032316da!8m2!3d26.5642151!4d-81.6023337!9m1!1b1!16s%2Fg%2F11x762n0ft",
+    "brand": "From their own logo and site: gold #f2c318 (logo), navy #0d1741 (header), light gold #f8e7a1 (text on navy). primary = gold #f2c318 with ink #0d1741 (10.4:1), dark = navy #0d1741 (white 17.3:1), accent = light gold #f8e7a1 (13.9:1 on dark)."
+  },
+  "gap": "The service pages are set up as Wix bookings ('5 hr, per sq. ft') with no price or way to describe the job, and the general contact form only asks for a subject and message, so a homeowner wanting a bathroom remodel estimate has no clear first step.",
+  "market": "US",
+  "company": {
+    "name": "Miracle Multi Service Solution (MMS)",
+    "trade": "Remodeling and home services",
+    "city": "Lehigh Acres, FL",
+    "serviceArea": [
+      "Lehigh Acres",
+      "Lee County",
+      "Southwest Florida"
+    ],
+    "phone": "239-851-9615"
+  },
+  "logo": {
+    "initials": "MMS",
+    "tagline": "Remodeling & Home Services · Lehigh Acres",
+    "svg": "/assets/logos/miracle-multi-service-solution-mms.svg"
+  },
+  "brand": {
+    "primary": "#f2c318",
+    "dark": "#0d1741",
+    "accent": "#f8e7a1",
+    "primaryInk": "#0d1741"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "MMS",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/Miracle+Multi-Service+Solutions/@26.5642151,-81.6023337,17z/data=!4m8!3m7!1s0x48eec3f1a7eb5b35:0x5922fd67032316da!8m2!3d26.5642151!4d-81.6023337!9m1!1b1!16s%2Fg%2F11x762n0ft"
+  },
+  "hero": {
+    "eyebrow": "Family-owned remodeling, Southwest Florida",
+    "headline": "Bathroom remodeling and home services in Lehigh Acres.",
+    "subhead": "Bathroom and kitchen remodels, flooring, painting, pressure washing and repairs for homes and businesses. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Hispanic family owned",
+      "Homes & commercial",
+      "Remodels to repairs"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom remodel",
+      "Kitchen remodel",
+      "Flooring or painting",
+      "Pressure washing or repairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the MMS assistant. Planning a bathroom remodel or need some work done around the house? Tell me a little about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Making your house feel like a home.",
+    "body": "Miracle Multi-Service Solutions is a Hispanic family-owned and operated business based in Southwest Florida. We handle remodeling, maintenance, repair, cleaning, pressure washing and painting for residential and commercial clients, from the smallest repair to a full renovation.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Bathrooms, kitchens and floors made new."
+      },
+      {
+        "title": "Rental owners",
+        "body": "Painting, deep cleaning and repairs between tenants."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial remodels, painting and upkeep."
+      }
+    ],
+    "closing": "Call or send a few details to schedule a consultation."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't feel like a gamble.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting days to hear back about your project."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the old tile is out."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A bathroom out of action for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Uneven tile and grout lines you notice every day."
+      }
+    ],
+    "bridge": "You need one team that works with you every step of the way and finishes it right."
+  },
+  "solutions": {
+    "headline": "Remodels, refreshes and repairs.",
+    "services": [
+      {
+        "title": "Bathroom remodeling",
+        "body": "Modern or classic, residential or commercial, from design to the last tile.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Kitchens, flooring & painting",
+        "body": "Kitchen remodels, floor installation, and interior and exterior painting.",
+        "photo": "tile"
+      },
+      {
+        "title": "Pressure washing, cleaning & repairs",
+        "body": "Pressure and soft washing, deep cleaning, and maintenance and repair jobs.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan. Estimate. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call 239-851-9615."
+      },
+      {
+        "title": "Consultation & estimate",
+        "body": "We go over the space, the style and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "We work with you every step of the way."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "A final check with you and a clean space."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Lehigh Acres homeowners call MMS.",
+    "themes": [
+      {
+        "title": "Family owned",
+        "body": "A Hispanic family-owned business in Southwest Florida."
+      },
+      {
+        "title": "One team for it all",
+        "body": "Remodels, painting, flooring, cleaning and repairs."
+      },
+      {
+        "title": "Honesty & integrity",
+        "body": "Straight answers on price and timing."
+      },
+      {
+        "title": "Homes & businesses",
+        "body": "Residential and commercial clients."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kelvin Feliz",
+      "rating": 5,
+      "text": "So professional",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start your remodel?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer on your project."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Lehigh Acres and across Lee County and Southwest Florida."
+    },
+    {
+      "q": "How is a bathroom remodel priced?",
+      "a": "It depends on the size and finishes. We'll look at the space and give you a clear estimate first."
+    },
+    {
+      "q": "Do you work on rental and commercial properties?",
+      "a": "Yes. We work with residential and commercial clients on remodels, painting, cleaning and repairs."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to MMS, you get a text and email confirmation, and we follow up to schedule a consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
