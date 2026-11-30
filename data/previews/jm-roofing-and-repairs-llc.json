@@ -1,0 +1,186 @@
+{
+  "_sources": {
+    "website": "https://jmroofingandrepairsllc.godaddysites.com/ (checked 2026-11-30): GoDaddy site (c)2021. Banner 'Get a Free Quote!', hero 'Trust Us With Your Next Project / Free Inspections! / Book Now'. Home cards: installs, upgrades for roofing and gutters, upkeep & repair ('Start with a free inspection today!'). Services page: 'specialists in residential and commercial roofing services ... Whether you have a new construction project or it is time for repairs'; 'full consultation to explain your available options ... we'll be in contact through the whole project'. About: Our Team - Julio M, Owner; Elizabeth M, Business Manager; Claries V, Office Assistant; 'Reviews coming soon!'. Contact: 'Get a Free Quote' form (email, phone, address only); 'We stay in constant communication with our customers until the job is done'; Office 682-414-9433, Cell 682-414-9180, JMRoofing06@Gmail.Com; Mon-Fri 8am-6pm. 'Satisfaction Guaranteed' and 'six different types of roofing composition' read as GoDaddy template text: NOT used.",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search by name returned other companies (JM Roofing & Construction, J&M Roofing and Construction, M & J's Roofing) and a search by 682-414-9180 found nothing. Yelp ('JM Roofing & Repairs', White Settlement, TX, (682) 414-9180, website linked) and Yahoo Local ('Roofing Contractor', White Settlement) list them. google = null. Sheet Location 'Fort Worth Area, TX'; verified town White Settlement (Fort Worth area).",
+    "brand": "No brand colours: the GoDaddy theme is plain greys (#9799a1) with black buttons and a grey shingle stock photo, no logo. brand omitted, defaults apply."
+  },
+  "gap": "There's no Google Business Profile at all, so 'roofer near me' searches in White Settlement and Fort Worth never show JM, and the free-quote form on the 2021 GoDaddy site only asks for email, phone and address, with nothing about the roof.",
+  "market": "US",
+  "company": {
+    "name": "JM Roofing & Repairs, LLC",
+    "trade": "Roofing and roof repairs",
+    "city": "White Settlement, TX",
+    "serviceArea": [
+      "White Settlement",
+      "Fort Worth",
+      "Tarrant County"
+    ],
+    "phone": "682-414-9180"
+  },
+  "logo": {
+    "initials": "JM",
+    "tagline": "Roofing & Repairs · Fort Worth",
+    "svg": "/assets/logos/jm-roofing-and-repairs-llc.svg"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "JM Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Free inspections · Fort Worth area",
+    "headline": "Roofing and roof repairs in White Settlement.",
+    "subhead": "Roof installs, upgrades, gutters and repairs for homes and businesses across White Settlement and Fort Worth. Tell us about your roof and book a free inspection.",
+    "primaryCta": "Book a free inspection",
+    "trustLine": [
+      "Free inspections",
+      "Homes & commercial",
+      "In touch until it's done"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Roof replacement",
+      "Gutters",
+      "Inspection"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the JM Roofing & Repairs assistant. Leak, storm damage or time for a new roof? Tell me a little about it and I'll help you book a free inspection.",
+  "about": {
+    "headline": "Trust us with your next project.",
+    "body": "JM Roofing & Repairs is a roofing company in White Settlement, led by owner Julio M., with a business manager and office assistant keeping jobs on track. We handle residential and commercial roofing, from new construction to repairs, and stay in contact with you through the whole project.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Leaks fixed and worn roofs replaced."
+      },
+      {
+        "title": "New construction",
+        "body": "Complete roof installs for new builds."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial roofing and repairs."
+      }
+    ],
+    "closing": "Call or send a few details to book a free inspection."
+  },
+  "problems": {
+    "headline": "A roof problem shouldn't turn into a headache.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting on a roofer while the leak gets worse."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the old roof is off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A tarp on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and old shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a roofer who explains your options and stays in touch until the job is done."
+  },
+  "solutions": {
+    "headline": "Installs, upgrades and repairs.",
+    "services": [
+      {
+        "title": "Roof installation",
+        "body": "We walk you through the options that fit your home, then handle the complete installation.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Roof & gutter upgrades",
+        "body": "Update or upgrade your roofing and gutters, with a free consultation to go over the options.",
+        "photo": "siding"
+      },
+      {
+        "title": "Repairs & upkeep",
+        "body": "Age and weather take a toll. Catch problems early with a free inspection.",
+        "photo": "rooftiles"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Explain. Roof it right.",
+    "steps": [
+      {
+        "title": "Book a free inspection",
+        "body": "Use the form or call 682-414-9180."
+      },
+      {
+        "title": "Your options, explained",
+        "body": "A full consultation and a clear quote."
+      },
+      {
+        "title": "The work",
+        "body": "In contact with you through the whole project."
+      },
+      {
+        "title": "Final check",
+        "body": "We don't leave until the job is finished."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why White Settlement homeowners call JM.",
+    "themes": [
+      {
+        "title": "Free inspections",
+        "body": "Know what your roof needs before you spend."
+      },
+      {
+        "title": "Options, explained",
+        "body": "A full consultation so you choose the right plan."
+      },
+      {
+        "title": "Always in touch",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Homes & commercial",
+        "body": "New construction, upgrades and repairs."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to get your roof checked?",
+    "body": "Send a few details or pick a time to talk it through. We'll inspect the roof and give you a clear quote before any work is booked.",
+    "cta": "Book a free inspection",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "White Settlement, Fort Worth and nearby communities in Tarrant County."
+    },
+    {
+      "q": "Is the inspection free?",
+      "a": "Yes. Book a free inspection and we'll tell you what your roof needs."
+    },
+    {
+      "q": "Do you do gutters too?",
+      "a": "Yes. We install and upgrade gutters along with roofing work."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you book your inspection and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to JM Roofing & Repairs, you get a text and email confirmation, and we follow up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
