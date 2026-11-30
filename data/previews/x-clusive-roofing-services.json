@@ -1,0 +1,219 @@
+{
+  "_sources": {
+    "website": "https://x-clusiveroofingservices.godaddysites.com/ (checked 2026-11-30): GoDaddy site, teal square logo with a tiled roof, charcoal header. 'CONTRACTOR LICENCE NO.: 218317C / PHONE NO.: 0410 022 764'. 'Roof Repairs | Roof Maintenance | Roof Inspections | Whirlybird Installs. We have 25+ years industry experience'. 'GET A FREE QUOTE'. About: '25+ years experience in roof tiling, roof repairs and roof maintenance. I have worked with some of the roofing industry's leading brands, as well as reputable builders.' Services: ridging repairs, roof leaks, cracked tile replacement, gutter cleans, roof inspections & reports, whirlybird installation, re-points. 'We can come out to your house and recommend solutions ... We provide free onsite quotes and service most areas across Sydney including, Blacktown, Penrith, Hills Shire, Hawkesbury and Cumberland council regions. The best way to get in contact with us is to send us an email or call us.' Email link xclvroofing@gmail.com; Facebook.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'X-clusive Roofing Services', Roofing contractor, 5.0 from 6 reviews, +61 410 022 764 (matches), website xclvroofing.com.au (not opened: domain not permitted in this browser session), service area drawn across Greater Western Sydney, opens 9 AM. Topic chips: whirlybird installation, leakage, clear explanations, thoroughness, tiles, roof repair (2 each). All reviews 5 stars. https://www.google.com/maps/place/X-clusive+Roofing+Services/@-33.5928411,150.886732,9z/data=!4m8!3m7!1s0x65d0fe31eb850633:0x86b2c403cbe79ce1!8m2!3d-33.5928411!4d150.886732!9m1!1b1!16s%2Fg%2F11vhsd3vpq",
+    "owner": "Wayne (named in reviews).",
+    "brand": "From their own logo and site: teal tile (~#2bbfc1), charcoal #333 / #393635 header, warm grey #d8ccc8. primary = teal #2bbfc1 with ink #1e1c1b (7.5:1), dark = charcoal #2a2827 (white 14.7:1), accent = bright teal #4fd3d4 (8.1:1 on dark)."
+  },
+  "gap": "The GoDaddy site says 'the best way to get in contact with us is to send us an email or call us', with no quote form, so homeowners with a leak after hours can only email and wait, even with a 5.0 Google rating behind them.",
+  "market": "AU",
+  "company": {
+    "name": "X-clusive Roofing Services",
+    "trade": "Roof repairs and maintenance",
+    "city": "Colebee, NSW",
+    "serviceArea": [
+      "Blacktown",
+      "Penrith",
+      "The Hills",
+      "Hawkesbury",
+      "Cumberland"
+    ],
+    "phone": "0410 022 764",
+    "credential": "NSW Contractor Licence 218317C"
+  },
+  "logo": {
+    "initials": "XR",
+    "tagline": "Roof Repairs · Western Sydney",
+    "svg": "/assets/logos/x-clusive-roofing-services.svg"
+  },
+  "brand": {
+    "primary": "#2bbfc1",
+    "dark": "#2a2827",
+    "accent": "#4fd3d4",
+    "primaryInk": "#1e1c1b"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "X-clusive Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 6,
+    "profileUrl": "https://www.google.com/maps/place/X-clusive+Roofing+Services/@-33.5928411,150.886732,9z/data=!4m8!3m7!1s0x65d0fe31eb850633:0x86b2c403cbe79ce1!8m2!3d-33.5928411!4d150.886732!9m1!1b1!16s%2Fg%2F11vhsd3vpq"
+  },
+  "hero": {
+    "eyebrow": "Roof tilers & repairers, Western Sydney",
+    "headline": "Roof repairs and maintenance in Colebee.",
+    "subhead": "Leaks, cracked tiles, re-points, ridging, gutter cleans and whirlybirds across Blacktown, Penrith, the Hills and Hawkesbury. Tell us about your roof and get a free onsite quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Licence 218317C",
+      "25+ years on roofs",
+      "Free onsite quotes"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Cracked tiles or re-point",
+      "Whirlybird install",
+      "Inspection or gutter clean"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the X-clusive Roofing assistant. Got a leak, cracked tiles or need a whirlybird? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "High-quality roofing, done properly.",
+    "body": "X-clusive Roofing Services is run by Wayne, with 25+ years in roof tiling, roof repairs and maintenance, working with some of the industry's leading brands and reputable builders. We come out, look at the roof and recommend what it actually needs.",
+    "cards": [
+      {
+        "title": "Leaks",
+        "body": "Found, fixed and checked after the next rain."
+      },
+      {
+        "title": "Tired tile roofs",
+        "body": "Cracked tiles, ridging and re-points."
+      },
+      {
+        "title": "Hot roof cavities",
+        "body": "Whirlybirds to pull the heat out."
+      }
+    ],
+    "closing": "Call or send a few details for a free onsite quote."
+  },
+  "problems": {
+    "headline": "A leaking roof shouldn't keep you up at night.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting days while the leak gets worse."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Quotes that don't explain what's actually wrong."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "A tarp on the roof and no tradie in sight."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Broken tiles and mortar left in the yard."
+      }
+    ],
+    "bridge": "You need a roofer who explains it clearly, turns up on time and fixes it properly."
+  },
+  "solutions": {
+    "headline": "Repairs, maintenance and whirlybirds.",
+    "services": [
+      {
+        "title": "Roof leaks & cracked tiles",
+        "body": "Leaks traced and fixed, cracked tiles replaced before they cause bigger damage.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Ridging, re-points & valleys",
+        "body": "Ridging repairs and re-pointing to keep a tile roof sealed and solid.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Whirlybirds, gutters & inspections",
+        "body": "Whirlybird installs, gutter cleans, and roof inspections with reports.",
+        "photo": "tilemoss"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Explain. Fix it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form, call or email."
+      },
+      {
+        "title": "Free onsite quote",
+        "body": "We come out, look at it and explain what it needs."
+      },
+      {
+        "title": "The repair",
+        "body": "On time, done properly, with quality materials."
+      },
+      {
+        "title": "Clean finish",
+        "body": "The whole roof checked and the site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Western Sydney calls X-clusive Roofing.",
+    "themes": [
+      {
+        "title": "25+ years on roofs",
+        "body": "Roof tiling, repairs and maintenance."
+      },
+      {
+        "title": "Clear explanations",
+        "body": "Customers say Wayne explains everything."
+      },
+      {
+        "title": "Thorough",
+        "body": "The whole roof checked, not just the obvious."
+      },
+      {
+        "title": "Licensed",
+        "body": "NSW contractor licence 218317C."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Alan Tsang",
+      "rating": 5,
+      "text": "Wayne installed 2 whirlybirds at our property. During the installation process, he found out there are broken tiles on the roof, which can potentially cause water leakage. He replaced the broken tile and inspected the whole roof for any other potential issues that can cause water leakage. His attention to details and work ethics is exceptional. If you are looking for roof services, look no further. I would definitely give Wayne a call.",
+      "date": "2 years ago"
+    },
+    {
+      "author": "Rose Marquez",
+      "rating": 5,
+      "text": "Prompt response to initial inquiry. Provided a comprehensive quote and detailed explanation of necessary roof repairs. Demonstrated exceptional expertise and professionalism. Successfully repaired the roof and replaced the whirly bird. Highly recommended.",
+      "date": "a year ago"
+    },
+    {
+      "author": "Tash Hamilton",
+      "rating": 5,
+      "text": "Advise provided until he could arrive (next morning) come on time, fixed quickly, polite, professional. Job done! And reasonably priced! Highly recommend! .",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to get your roof sorted?",
+    "body": "Send a few details or pick a time to talk it through. We'll come out for a free onsite quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Most of Sydney, including Blacktown, Penrith, the Hills Shire, Hawkesbury and Cumberland council areas."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. We come out to your house, look at the roof and give you a free onsite quote."
+    },
+    {
+      "q": "Why install a whirlybird?",
+      "a": "Whirlybirds pull hot air out of the roof cavity in summer and help cut moisture and dampness in winter."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. X-clusive Roofing Services holds NSW contractor licence 218317C."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Wayne, you get a text and email confirmation, and he follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
