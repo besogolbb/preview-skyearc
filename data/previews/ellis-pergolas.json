@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://ellispergolas.wixsite.com/rohan (checked 2026-11-30): free Wix site titled 'Ellis Pergolas | Langwarrin | Pergolas & Decks', black header with a white roof-line logo. 'ELLIS PERGOLAS / Home pergolas & carports / Over 30 years' experience / Friendly & Professional Service. Quality Workmanship. Competitive Pricing. Free Quotations.' 'Hi, I'm Rohan ... We operate a small humble business based in Frankston South, providing timber design pergolas, carports and the occasional deck for households all over south east Melbourne. We also provide handyman services for odd jobs around the home. I'm independent, affordable and have over 30 years experience in the construction business.' Pergolas: 'pitched or flat ... I specialise in timber design framework with colorbond and polycarbonate roof sheets. We will also sort out plumbing options ... quality materials that stand up to the Australian climate.' Decking: 'treated pine timber and stylish merbau decking boards.' Contact form (name, email, phone, 'Tell me about what you need'); roeyellis@gmail.com; 0424 644 451; Facebook.",
+    "listing": "No current Google Business Profile for Ellis Pergolas (2026-11-30, user's Chrome): Maps search jumps to 'South Arm Pergolas' (Clarence/Hobart, TAS), same phone +61 424 644 451, 4.7 from 3 reviews, PERMANENTLY CLOSED. Web: ABN 82 428 962 661, trading name 'Ellis Pergolas' since 31 May 2001 (ABR); Facebook page (63 followers, 5.0 from 5 recommendations); a Facebook group post dated 28 Aug 2026 advertises Ellis Pergolas again ('new entertaining area, replace an old pergola, add a deck or carport'); Whereis lists Ellis Pergolas in Langwarrin VIC 3910. Location follows the site (Frankston South). Confirm where Rohan is working now before sending a DM. google = null.",
+    "brand": "From their own site: near-black #181818 header with white logo, coral #fe6161 accent. Site is otherwise black and white, so coral carries the colour. primary = coral #fe6161 with ink #1a1a1a (5.9:1), dark = #1a1a1a (white 17.4:1), accent = light coral #ff8f84 (7.9:1 on dark)."
+  },
+  "gap": "The only Google listing tied to Rohan's number is 'South Arm Pergolas' in Tasmania, marked permanently closed, so south-east Melbourne homeowners searching for Ellis Pergolas find nothing current, and the site shows no reviews.",
+  "market": "AU",
+  "company": {
+    "name": "Ellis Pergolas",
+    "trade": "Pergolas, decks and carports",
+    "city": "Frankston South, VIC",
+    "serviceArea": [
+      "Frankston South",
+      "Langwarrin",
+      "South-east Melbourne"
+    ],
+    "phone": "0424 644 451"
+  },
+  "logo": {
+    "initials": "EP",
+    "tagline": "Pergolas & Carports · Frankston South",
+    "svg": "/assets/logos/ellis-pergolas.svg"
+  },
+  "brand": {
+    "primary": "#fe6161",
+    "dark": "#1a1a1a",
+    "accent": "#ff8f84",
+    "primaryInk": "#1a1a1a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Ellis Pergolas",
+  "google": null,
+  "hero": {
+    "eyebrow": "Over 30 years' experience · Free quotes",
+    "headline": "Pergolas and decks in Frankston South.",
+    "subhead": "Timber pergolas and carports, pitched or flat, plus decks and handyman jobs for homes across south-east Melbourne. Tell Rohan about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "30+ years' experience",
+      "Owner builds every job",
+      "Free quotes"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pergola",
+      "Carport",
+      "Deck",
+      "Handyman job"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Ellis Pergolas assistant. Thinking about a pergola, carport or deck? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "A small, humble business with 30 years behind it.",
+    "body": "Ellis Pergolas is Rohan's business, based in Frankston South. He builds timber pergolas, carports and the occasional deck for households all over south-east Melbourne, and takes on handyman jobs around the home. Independent, affordable, with over 30 years in construction.",
+    "cards": [
+      {
+        "title": "Entertaining areas",
+        "body": "Pergolas that define your outdoor space."
+      },
+      {
+        "title": "Covered parking",
+        "body": "Timber carports, pitched or flat."
+      },
+      {
+        "title": "Odd jobs",
+        "body": "Handyman help around the home."
+      }
+    ],
+    "closing": "Call Rohan or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A pergola should stand up to the weather and the years.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Builders who never get back to you."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that appear once the posts go in."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built pergola all summer."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Leaky roof sheets and rough timber joins."
+      }
+    ],
+    "bridge": "You need a builder who quotes it clearly and builds with materials made for our climate."
+  },
+  "solutions": {
+    "headline": "Pergolas, carports and decks.",
+    "services": [
+      {
+        "title": "Timber pergolas",
+        "body": "Pitched or flat, timber framework with Colorbond or polycarbonate roof sheets, and plumbing options sorted.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Carports",
+        "body": "Timber carports for sun and wind protection, built from quality materials.",
+        "photo": "framing"
+      },
+      {
+        "title": "Decks",
+        "body": "Treated pine and merbau decking that lifts your outdoor space off the ground.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Quote. Design. Build it to last.",
+    "steps": [
+      {
+        "title": "Tell Rohan what you need",
+        "body": "Use the form or call 0424 644 451."
+      },
+      {
+        "title": "Free quote",
+        "body": "A look at the space and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Rohan builds it himself, with quality materials."
+      },
+      {
+        "title": "Final check",
+        "body": "A walk around it with you once it's done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why south-east Melbourne calls Ellis Pergolas.",
+    "themes": [
+      {
+        "title": "30+ years' experience",
+        "body": "A lifetime in the construction business."
+      },
+      {
+        "title": "Owner-built",
+        "body": "You deal with Rohan from quote to finish."
+      },
+      {
+        "title": "Built for our climate",
+        "body": "Colorbond, polycarbonate, treated pine and merbau."
+      },
+      {
+        "title": "Competitive pricing",
+        "body": "Independent, affordable and upfront."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new pergola or deck?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on your project."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Frankston South, Langwarrin and households across south-east Melbourne."
+    },
+    {
+      "q": "Pitched or flat roof?",
+      "a": "Both. We'll talk through what suits your home, with Colorbond or polycarbonate sheets."
+    },
+    {
+      "q": "Can you sort out the plumbing for the pergola?",
+      "a": "Yes. We'll sort out plumbing options that suit your needs as part of the job."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Rohan, you get a text and email confirmation, and he follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
