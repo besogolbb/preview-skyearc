@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://grazettidecksandfences.godaddysites.com/ (checked 2026-11-30): GoDaddy site (c)2020. Banner 'Contact us for a FREE quote! NOW OFFERING VIRTUAL QUOTES & ESTIMATES'. Home: 'Quality Craftsmanship. Exemplary Service. Over 15 Years Experience.' Book Online; WhatsApp link; 'Grazetti Carpentry - Decks & Fences, Office based in Little Elm, Texas', (214) 471-4352, grazetticarpentry@gmail.com, hours 9am-8pm. About: 'PROFESSIONAL. AFFORDABLE. RELIABLE.' 'I am Brian Grazetti - master carpenter, with over 15 years of experience ... by the year 2006, I was the proud co-owner of B&G Carpentry with my father, Brian L. Grazetti. I now am running my own business in our name since his passing in 2015.' Basic repair & maintenance ('honey-dos'), full consultation, 'basic repairs, fencing, decking & porches to your more complex home additions & custom-designed projects'. Services: 'Specializing in Custom-Built Decks & Fences', 'Maintenance, Repair & Home Improvement Contracting', bookable 'Free Virtual Quotes & Estimates' and 'Free Quote & Estimate' (1 hr, free). '1 Year Labor Warranty ... on any custom-built or general maintenance and fabrication jobs quoted to be over $500.00 in labor.' Socials: facebook.com/briangrazetticarpentry, instagram @briangrazetti, LinkedIn.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): listed as 'Brian Grazetti Carpentry', category 'Carpenter', no reviews, +1 214-471-4352 (matches), no website linked; appears below fence companies with 100+ reviews in a 'Grazetti Decks & Fences Little Elm' search. google = null (no rating).",
+    "brand": "No logo. From their own site: cedar-brown gradient background (their stained cedar fence hero), beige #d3cfc1 / #e2ddcd, near-black #161616 header. primary = cedar #8a4b2f (white 6.7:1), dark = #1c1512 (white 18.0:1), accent = beige #e2ddcd (13.3:1 on dark)."
+  },
+  "gap": "Google lists the business as 'Brian Grazetti Carpentry' with no reviews and no website linked, so a 'Grazetti Decks & Fences' search shows bigger fence companies first, and the site's free virtual quotes sit behind a GoDaddy booking page.",
+  "market": "US",
+  "company": {
+    "name": "Grazetti Decks & Fences",
+    "trade": "Decks, fences and carpentry",
+    "city": "Little Elm, TX",
+    "serviceArea": [
+      "Little Elm",
+      "Denton County"
+    ],
+    "phone": "(214) 471-4352"
+  },
+  "logo": {
+    "initials": "G",
+    "tagline": "Decks & Fences · Little Elm",
+    "svg": "/assets/logos/grazetti-decks-and-fences.svg"
+  },
+  "brand": {
+    "primary": "#8a4b2f",
+    "dark": "#1c1512",
+    "accent": "#e2ddcd"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Grazetti",
+  "google": null,
+  "hero": {
+    "eyebrow": "Master carpenter · Free virtual quotes",
+    "headline": "Custom decks and fences in Little Elm.",
+    "subhead": "Custom-built decks, fences, porches and home repairs from a master carpenter with over 15 years of experience. Send a few details or photos and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "15+ years experience",
+      "Free virtual quotes",
+      "1-year labor warranty*"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New fence",
+      "New deck or porch",
+      "Fence or deck repair",
+      "Home repairs or addition"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Grazetti Decks & Fences assistant. Planning a new fence or deck, or need a repair? Tell me a little about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Professional. Affordable. Reliable.",
+    "body": "Brian Grazetti is a master carpenter with over 15 years of experience. By 2006 he co-owned B&G Carpentry with his father, Brian L. Grazetti, and since his father's passing in 2015 he has carried on the family name with the same craftsmanship and genuine customer service.",
+    "cards": [
+      {
+        "title": "Fences",
+        "body": "Custom wood fences and gates built to last."
+      },
+      {
+        "title": "Decks & porches",
+        "body": "Custom-built decks and porches for your yard."
+      },
+      {
+        "title": "Honey-do lists",
+        "body": "Repairs, maintenance and home improvements."
+      }
+    ],
+    "closing": "Send photos for a free virtual quote, or book a visit."
+  },
+  "problems": {
+    "headline": "A fence or deck should be built right the first time.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting a week for someone to come measure."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the posts are in."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built fence and a dog in the yard."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and old pickets left behind."
+      }
+    ],
+    "bridge": "You need a carpenter who explains your options and gets it right the first time."
+  },
+  "solutions": {
+    "headline": "Decks, fences and home improvements.",
+    "services": [
+      {
+        "title": "Custom-built fences",
+        "body": "Wood privacy fences and gates, designed and built for your yard.",
+        "photo": "fence"
+      },
+      {
+        "title": "Custom decks & porches",
+        "body": "Decks and porches designed around your home, yard and budget.",
+        "photo": "deck"
+      },
+      {
+        "title": "Repairs, maintenance & additions",
+        "body": "Basic repairs and maintenance through to home additions and custom projects.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Quote. Design. Build it right.",
+    "steps": [
+      {
+        "title": "Send a few details",
+        "body": "Use the form, call or WhatsApp (214) 471-4352."
+      },
+      {
+        "title": "Free quote, in person or virtual",
+        "body": "A full consultation on your options and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Done right the first time, by a master carpenter."
+      },
+      {
+        "title": "Final check",
+        "body": "A walkthrough with you once it's finished."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Little Elm homeowners call Grazetti.",
+    "themes": [
+      {
+        "title": "Master carpenter",
+        "body": "Over 15 years, trained by his father."
+      },
+      {
+        "title": "Free virtual quotes",
+        "body": "Send photos and get a price without a visit."
+      },
+      {
+        "title": "1-year labor warranty",
+        "body": "On jobs quoted over $500 in labor."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Options to fit your home, yard and wallet."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new fence or deck?",
+    "body": "Send a few details or photos, or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "*Labor warranty on jobs quoted over $500 in labor."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Little Elm and nearby communities in Denton County."
+    },
+    {
+      "q": "Can I get a quote without a visit?",
+      "a": "Yes. We offer free virtual quotes and estimates from your photos and measurements."
+    },
+    {
+      "q": "Is there a warranty?",
+      "a": "Yes. Custom builds and maintenance jobs quoted over $500 in labor come with a 1-year labor warranty."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Grazetti, you get a text and email confirmation, and we follow up with your quote or a time to visit."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
