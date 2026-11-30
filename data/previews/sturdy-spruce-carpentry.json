@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://sturdyspruce.wixsite.com/carpentry (checked 2026-11-30): free Wix site (c)2016. Header: Israel Ledezma, Owner; PO Box 612, Peshastin, WA 98847; (509) 630-1710; sturdyspruceCarpentry@gmail.com; 'LIC #STURDSC845BK'; logo = olive spruce tree. Home: 'With over 15 years of experience in construction ... No project is too small. Whether you need a custom walk in closet or someone to build your dream home ... craftsman woodworking project.' Services: custom home construction, internal and external custom carpentry, handmade furniture, remodels, finish work and trim, shelving & storage, laminate and wood flooring, loft and garage conversion. 'Specializing in custom carpentry and offering owner onsite ... We consider carpentry an art ... true craftsman finish.' About: 'family run and owned. The owner, Israel, and his wife Amanda are both long time local residents of the Leavenworth area ... Israel is a skilled carpenter with over 15 years of experience in all fields of general construction. He plays an active role in every part of the construction process and prioritizes frequent and personal communication with every customer.' 'We are fully licensed, bonded, and insured.' Site also says 'Satisfaction Guaranteed' / 'we will fix it until you do': NOT used (no guarantees on previews). 'Call for an estimate.'",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search returned O'Terrys Woodworking (another Peshastin business). Web: WA L&I verify page 'STURDY SPRUCE CARPENTRY, PO Box 612, Peshastin, WA 98847, 509-630-1710, Chelan County' (registered since 2016 per Subser); BuildZoom listing; Facebook page (81 followers, 5.0 from 1 recommendation, 'family owned and operated custom carpentry business specializing in remodels, finish work, new...'); Alison Miller Architect project 'Ash Garage and ADU', Leavenworth, WA, builder Israel Ledezma, Sturdy Spruce Carpentry (May 2025). google = null.",
+    "brand": "From their own Wix site and spruce logo: olive #727947 (header/logo), sage #c4d7a0 (text on olive), mint #d0e5de background. primary = deeper olive #5f6638 (white 6.1:1), dark = forest #272a1b (white 14.7:1), accent = sage #c4d7a0 (9.5:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so Leavenworth-area homeowners searching for a carpenter find another Peshastin woodworker instead, and the 2016 Wix site only offers 'Call for an estimate', with no way to send a project request after hours.",
+  "market": "US",
+  "company": {
+    "name": "Sturdy Spruce Carpentry",
+    "trade": "Custom carpentry",
+    "city": "Peshastin, WA",
+    "serviceArea": [
+      "Peshastin",
+      "Leavenworth",
+      "Chelan County"
+    ],
+    "phone": "(509) 630-1710",
+    "credential": "Licensed, bonded & insured (WA #STURDSC845BK)"
+  },
+  "logo": {
+    "initials": "SS",
+    "tagline": "Custom Carpentry · Peshastin",
+    "svg": "/assets/logos/sturdy-spruce-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#5f6638",
+    "dark": "#272a1b",
+    "accent": "#c4d7a0"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Sturdy Spruce",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned carpentry, Leavenworth area",
+    "headline": "Custom carpentry in Peshastin and Leavenworth.",
+    "subhead": "Custom homes, remodels, finish work, built-ins and garage conversions with a true craftsman finish. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Licensed, bonded & insured",
+      "15+ years in construction",
+      "Owner on site"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Remodel",
+      "Finish work & trim",
+      "Built-ins, shelving or closet",
+      "New home, loft or garage conversion"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Sturdy Spruce Carpentry assistant. Planning a remodel, built-in or something bigger? Tell me a little about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Carpentry is an art.",
+    "body": "Sturdy Spruce is family run and owned by Israel and Amanda, long-time residents of the Leavenworth area. Israel has over 15 years of experience in all fields of general construction and is on site for every part of the job, with frequent, personal communication along the way.",
+    "cards": [
+      {
+        "title": "Remodels",
+        "body": "Kitchens, baths and living spaces reworked."
+      },
+      {
+        "title": "Custom built-ins",
+        "body": "Walk-in closets, shelving, storage and furniture."
+      },
+      {
+        "title": "New builds",
+        "body": "Custom homes, garages, ADUs and loft conversions."
+      }
+    ],
+    "closing": "No project is too small. Call or send a few details."
+  },
+  "problems": {
+    "headline": "Good carpentry is all in the details.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting weeks for a carpenter to call back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A budget that grows once the work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-finished room you can't use."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gaps in trim and uneven joints."
+      }
+    ],
+    "bridge": "You need a carpenter who's on site, keeps in touch and sweats the finish."
+  },
+  "solutions": {
+    "headline": "Custom carpentry, start to finish.",
+    "services": [
+      {
+        "title": "Custom homes & conversions",
+        "body": "Custom home construction, loft and garage conversions, garages and ADUs.",
+        "photo": "framing"
+      },
+      {
+        "title": "Remodels & flooring",
+        "body": "Remodels, laminate and wood flooring, and internal and external custom carpentry.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Finish work & built-ins",
+        "body": "Trim, shelving and storage, custom walk-in closets and handmade furniture.",
+        "photo": "stairs"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan. Estimate. Build it sturdy.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call (509) 630-1710."
+      },
+      {
+        "title": "Design & estimate",
+        "body": "We talk through your design and give you a clear estimate."
+      },
+      {
+        "title": "The build",
+        "body": "The owner on site, with frequent updates."
+      },
+      {
+        "title": "The finish",
+        "body": "Every detail checked with you before we're done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Leavenworth homeowners call Sturdy Spruce.",
+    "themes": [
+      {
+        "title": "Owner on site",
+        "body": "Israel is part of every stage of the build."
+      },
+      {
+        "title": "Craftsman finish",
+        "body": "Functional, eye-catching and detailed."
+      },
+      {
+        "title": "Licensed, bonded & insured",
+        "body": "Registered with WA L&I, #STURDSC845BK."
+      },
+      {
+        "title": "Local family business",
+        "body": "Long-time residents of the Leavenworth area."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No project too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Peshastin, Leavenworth and the surrounding Chelan County area."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No project is too small, from a custom closet to a full home."
+    },
+    {
+      "q": "Can you build furniture and built-ins?",
+      "a": "Yes. Handmade furniture, shelving, storage and custom walk-in closets."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Sturdy Spruce is licensed, bonded and insured in Washington, #STURDSC845BK."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Sturdy Spruce, you get a text and email confirmation, and we follow up to talk through your project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
