@@ -36,8 +36,8 @@
   "hero": {
     "eyebrow": "Home remodeling & repairs, Melbourne",
     "headline": "Decks, fences and carpentry in Noble Park.",
-    "subhead": "Decking, fencing, carpentry and home renovations across Noble Park and Melbourne. Tell us about your project and get a free estimate.",
-    "primaryCta": "Get a free estimate",
+    "subhead": "Decking, fencing, carpentry and home renovations across Noble Park and Melbourne. Tell us about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
     "trustLine": [
       "5.0 on Google",
       "Free in-home consultation",
@@ -54,7 +54,7 @@
       "Renovation or repair"
     ]
   },
-  "skyeGreeting": "G'day, I'm the Ali Home Repair Services assistant. Planning a deck, fence or a renovation? Tell me a bit about it and I'll help you get a free estimate.",
+  "skyeGreeting": "G'day, I'm the Ali Home Repair Services assistant. Planning a deck, fence or a renovation? Tell me a bit about it and I'll help you get a free quote.",
   "about": {
     "headline": "Home improvement, done properly.",
     "body": "Ali Home Repair Services takes on home improvement projects across Melbourne from Noble Park: decks that make the most of your outdoor space, fences built to suit the property, and carpentry that stands the test of time.",
@@ -117,7 +117,7 @@
     ]
   },
   "process": {
-    "headline": "Visit. Estimate. Build it right.",
+    "headline": "Visit. Quote. Build it right.",
     "steps": [
       {
         "title": "Tell us about the job",
@@ -125,7 +125,7 @@
       },
       {
         "title": "Free in-home consultation",
-        "body": "We look at the job and give you a clear estimate."
+        "body": "We look at the job and give you a clear quote."
       },
       {
         "title": "The work",
@@ -168,8 +168,8 @@
   ],
   "finalCta": {
     "headline": "Ready to start your project?",
-    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
-    "cta": "Get a free estimate",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
     "microcopy": "No pressure. Free in-home consultation."
   },
   "faq": [
@@ -178,8 +178,8 @@
       "a": "Noble Park and across Melbourne."
     },
     {
-      "q": "Is the estimate free?",
-      "a": "Yes. We offer a free estimate and a free in-home consultation."
+      "q": "Is the quote free?",
+      "a": "Yes. We offer a free quote and a free in-home consultation."
     },
     {
       "q": "Do you build decks and fences?",
@@ -187,7 +187,7 @@
     },
     {
       "q": "Are you licensed and insured?",
-      "a": "Ask when you request your estimate and we'll send the details for your job."
+      "a": "Ask when you request your quote and we'll send the details for your job."
     },
     {
       "q": "What happens after I send a request?",
