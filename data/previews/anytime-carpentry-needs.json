@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://anytimecarpentryne.wixsite.com/anytimecarpentryneed (checked 2026-11-30): free Wix one-page site (c)2016, logo red 'ACN' with a saw blade and 'Anytime Carpentry Needs'. 'Experience That Shows'. 'Since 2011 I have owned and operated ACN. I have over 15 years experience as a carpenter, welder and rural contractor ... I go the extra mile whenever and wherever it's needed. Contact me today for a free quote.' 'I'm Richard and I own Anytime Carpentry Needs. I am available where you need me when you need me. Since 2011 ... serving clients in the ACT, Queanbeyan and surrounds'. Areas of service: ACT, Queanbeyan & Surrounds. Services: Carpentry (Home Maintenance), Rural Contracting (Expert Service), Welding (Attention to Detail). 'CONTACT ME FOR A FREE QUOTE' form. Queanbeyan NSW 2620; anytimecarpentryneeds@gmail.com; 0488 039 882; Facebook page.",
+    "listing": "No Google Business Profile found (2026-11-30, user's Chrome): Maps search for 'Anytime Carpentry Needs Queanbeyan' lists other carpenters and joiners (Endeavour Joinery, Braced Carpentry, Kings Joinery, Twin Built). Web: CreditorWatch/ABR shows 'Anytime Carpentry Needs' as a current business name of R Kwiatkowski & S.L O'Ryan (ABN 21 789 690 266). google = null.",
+    "brand": "From their own logo: red 'ACN' with black/charcoal; site text charcoal #393f44. primary = red #c8232a (white 5.6:1), dark = charcoal #24282c (white 14.8:1), accent = light red #f2777a (5.4:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so people searching for a carpenter in Queanbeyan see four other joiners and carpenters first, and the 2016 Wix site's quote form doesn't ask what kind of job it is (carpentry, rural or welding).",
+  "market": "AU",
+  "company": {
+    "name": "Anytime Carpentry Needs",
+    "trade": "Carpentry, welding and rural contracting",
+    "city": "Queanbeyan, NSW",
+    "serviceArea": [
+      "Queanbeyan",
+      "Canberra & the ACT",
+      "Surrounding rural areas"
+    ],
+    "phone": "0488 039 882"
+  },
+  "logo": {
+    "initials": "ACN",
+    "tagline": "Carpentry & Welding · Queanbeyan",
+    "svg": "/assets/logos/anytime-carpentry-needs.svg"
+  },
+  "brand": {
+    "primary": "#c8232a",
+    "dark": "#24282c",
+    "accent": "#f2777a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Anytime Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Carpenter, welder & rural contractor since 2011",
+    "headline": "Carpentry and welding in Queanbeyan.",
+    "subhead": "Home maintenance, carpentry, welding and rural contracting across Queanbeyan, the ACT and surrounds. Tell me about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Owner-operated since 2011",
+      "15+ years on the tools",
+      "ACT & Queanbeyan"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Carpentry",
+      "Home maintenance",
+      "Rural contracting",
+      "Welding"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Anytime Carpentry Needs assistant. Got a carpentry, welding or rural job? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Experience that shows.",
+    "body": "Richard has owned and run Anytime Carpentry Needs since 2011, with over 15 years' experience as a carpenter, welder and rural contractor. He's available where you need him, when you need him, across the ACT, Queanbeyan and surrounds.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Carpentry and maintenance around the house."
+      },
+      {
+        "title": "Rural properties",
+        "body": "Rural maintenance and contracting on the land."
+      },
+      {
+        "title": "Welding jobs",
+        "body": "Welding work with attention to detail."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Finding one tradie for every job shouldn't be hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Tradies who don't call back about smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that doesn't match the bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed work you end up fixing yourself."
+      }
+    ],
+    "bridge": "You need one reliable tradie who goes the extra mile, wherever the job is."
+  },
+  "solutions": {
+    "headline": "Carpentry, rural work and welding.",
+    "services": [
+      {
+        "title": "Carpentry",
+        "body": "Quality carpentry for homes and properties across Queanbeyan and the ACT.",
+        "photo": "framing"
+      },
+      {
+        "title": "Home maintenance",
+        "body": "Repairs and maintenance to keep your place in good nick.",
+        "photo": "door"
+      },
+      {
+        "title": "Rural contracting & welding",
+        "body": "Rural maintenance and contracting, plus welding with attention to detail.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Get it done.",
+    "steps": [
+      {
+        "title": "Tell me about the job",
+        "body": "Use the form or call 0488 039 882."
+      },
+      {
+        "title": "Free quote",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done by Richard, with care in every job."
+      },
+      {
+        "title": "Final check",
+        "body": "We go over it together before I pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Queanbeyan locals call Anytime Carpentry Needs.",
+    "themes": [
+      {
+        "title": "Owner on every job",
+        "body": "Richard has run ACN since 2011."
+      },
+      {
+        "title": "Three trades in one",
+        "body": "Carpenter, welder and rural contractor."
+      },
+      {
+        "title": "Goes the extra mile",
+        "body": "Whenever and wherever it's needed."
+      },
+      {
+        "title": "Local to the region",
+        "body": "Queanbeyan, the ACT and surrounds."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on the job."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Queanbeyan, Canberra and the ACT, and the surrounding rural areas."
+    },
+    {
+      "q": "Do you take on rural jobs?",
+      "a": "Yes. Rural contracting and maintenance is part of what I do, along with carpentry and welding."
+    },
+    {
+      "q": "Can you handle small jobs?",
+      "a": "Yes. Home maintenance and smaller repairs are welcome. Just give me a call."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and I'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Richard, you get a text and email confirmation, and he follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
