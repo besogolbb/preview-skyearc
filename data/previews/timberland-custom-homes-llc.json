@@ -1,0 +1,211 @@
+{
+  "_sources": {
+    "website": "https://timberlandcustomhomesllc.godaddysites.com/ (checked 2026-11-30): GoDaddy site. 'Better Business Bureau Accredited'. Mission: 'high-quality residential building services ... strong focus on safety and environmental consciousness'. Services: 'residential construction, log homes, custom/craftsman style homes, remodeling, and renovation ... projects of any size and complexity'. 'With over 25 years of experience, Timberland Custom Homes LLC has established itself as a reliable and trusted residential building contractor ... new construction, remodeling, and renovation.' 'We stay in constant communication with our customers until the job is done. To get a free quote ... give us a call today! 828-734-4051'. 620 Red Maple Drive, Waynesville, NC 28785; jfkerslake5@gmail.com; hours 7 AM - 5 PM; Facebook and Instagram @timberland_custom_homes. Site review widget shows '0 Reviews coming soon!'.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Timberland Custom Homes LLC', category 'Home builder', 5.0 from 2 reviews, 620 Red Maple Dr, Waynesville, NC 28785, +1 828-734-4051 (matches site), website godaddysites.com, opens 8 AM. Both reviews 5 stars (overall 5.0 / 2). https://www.google.com/maps/place/Timberland+Custom+Homes+LLC/@35.5733472,-83.0427962,17z/data=!4m8!3m7!1s0x8074f263f11c2ac1:0x39fe69648aeed933!8m2!3d35.5733472!4d-83.0427962!9m1!1b1!16s%2Fg%2F11vz6q4t19",
+    "owner": "Jason Kerslake named in a Google review; email jfkerslake5@. Not used on the page.",
+    "brand": "From their own site: amber/gold #ba780a (top banner, circle badge, cookie panel) and #a66903 text. primary = amber #ba780a with ink #1f1710 (4.9:1; white only 3.6:1), dark = timber brown #2a2018 (white 15.9:1), accent = light gold #e3a849 (7.6:1 on dark)."
+  },
+  "gap": "The site's review section says '0 Reviews coming soon!' while Google shows 5.0 stars, and the only way to ask for a quote is a phone number or an email link, with no form, so after-hours visitors have nothing to fill in.",
+  "market": "US",
+  "company": {
+    "name": "Timberland Custom Homes LLC",
+    "trade": "Custom home building and remodeling",
+    "city": "Waynesville, NC",
+    "serviceArea": [
+      "Waynesville",
+      "Haywood County",
+      "Western North Carolina"
+    ],
+    "phone": "828-734-4051",
+    "credential": "BBB accredited"
+  },
+  "logo": {
+    "initials": "TC",
+    "tagline": "Custom Homes · Waynesville",
+    "svg": "/assets/logos/timberland-custom-homes-llc.svg"
+  },
+  "brand": {
+    "primary": "#ba780a",
+    "dark": "#2a2018",
+    "accent": "#e3a849",
+    "primaryInk": "#1f1710"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Timberland",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Timberland+Custom+Homes+LLC/@35.5733472,-83.0427962,17z/data=!4m8!3m7!1s0x8074f263f11c2ac1:0x39fe69648aeed933!8m2!3d35.5733472!4d-83.0427962!9m1!1b1!16s%2Fg%2F11vz6q4t19"
+  },
+  "hero": {
+    "eyebrow": "Residential builder, Waynesville NC",
+    "headline": "Custom homes and remodels in Waynesville.",
+    "subhead": "Custom and craftsman-style homes, log homes, remodeling and renovation, from blueprint to reality. Tell us about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "BBB accredited",
+      "25+ years experience",
+      "Log & craftsman homes"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New custom home",
+      "Log home",
+      "Remodel or renovation",
+      "Addition"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Timberland Custom Homes assistant. Planning a new home or a remodel? Tell me a little about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Transforming spaces with precision.",
+    "body": "Timberland Custom Homes is a residential building contractor in Waynesville with over 25 years of experience. The team builds new homes, log homes and craftsman-style homes and takes on remodeling and renovation, with a strong focus on safety and the environment.",
+    "cards": [
+      {
+        "title": "New custom homes",
+        "body": "Craftsman-style homes built to your plans."
+      },
+      {
+        "title": "Log homes",
+        "body": "Timber homes made for the mountains."
+      },
+      {
+        "title": "Remodels & renovations",
+        "body": "Updating the home you already have."
+      }
+    ],
+    "closing": "Call or send a few details to talk through your project."
+  },
+  "problems": {
+    "headline": "Building a home shouldn't feel out of your hands.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting weeks to hear back from a builder."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Change orders nobody explained up front."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A move-in date that keeps slipping."
+      },
+      {
+        "title": "Poor communication",
+        "body": "Not knowing what happened on site this week."
+      }
+    ],
+    "bridge": "You need a builder who stays in touch until the job is done."
+  },
+  "solutions": {
+    "headline": "From blueprint to reality.",
+    "services": [
+      {
+        "title": "Custom & craftsman homes",
+        "body": "New residential construction, built to your plans, for projects of any size and complexity.",
+        "photo": "framing"
+      },
+      {
+        "title": "Log homes",
+        "body": "Log and timber homes built with skilled, experienced crews.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Remodeling & renovation",
+        "body": "Kitchens, living spaces and whole-home renovations for the home you already have.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan. Quote. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call 828-734-4051."
+      },
+      {
+        "title": "Plans & free quote",
+        "body": "We go over your plans and give you a clear quote."
+      },
+      {
+        "title": "The build",
+        "body": "Constant communication with you until the job is done."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "A final walkthrough before we hand over the keys."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Waynesville families build with Timberland.",
+    "themes": [
+      {
+        "title": "25+ years building",
+        "body": "A reliable, trusted residential contractor."
+      },
+      {
+        "title": "BBB accredited",
+        "body": "Accredited with the Better Business Bureau."
+      },
+      {
+        "title": "Constant communication",
+        "body": "In touch with you until the job is done."
+      },
+      {
+        "title": "Safety first",
+        "body": "Careful sites and an eye on the environment."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Steven Segesman",
+      "rating": 5,
+      "text": "We have been fortunate to have Jason Kerslake and Timberland Custom Homes complete work for us. The work is always among the best available and Jason and his team are fantastic to work with. We highly recommend them!",
+      "date": "a year ago"
+    },
+    {
+      "author": "Stout owl Media",
+      "rating": 5,
+      "text": "Jason is a phenomenal builder who is extremely professional, punctual and talented. His custom builds are second to none.",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start building?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight conversation about your project."
+  },
+  "faq": [
+    {
+      "q": "What areas do you build in?",
+      "a": "Waynesville and the surrounding mountain communities of Western North Carolina."
+    },
+    {
+      "q": "Do you build log homes?",
+      "a": "Yes. Log homes, custom craftsman-style homes and new residential construction."
+    },
+    {
+      "q": "Can you remodel an existing home?",
+      "a": "Yes. We handle remodeling and renovation projects of any size and complexity."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Timberland is BBB accredited. Ask when you request your quote and we'll send the details for your project."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Timberland, you get a text and email confirmation, and we follow up to talk through your project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
