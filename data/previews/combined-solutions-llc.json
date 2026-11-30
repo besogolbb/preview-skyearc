@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "website": "https://kmapp0.wixsite.com/combinedsolutions (checked 2026-11-30): free Wix site (c)2017. 'Combined Solutions, LLC. Contractor · Home · Roofing Service'. 'A responsible general contractor company at your service'. What We Offer: Home Remodeling and Roofing Services; Carpet Cleaning and Treatment; Pressure Washing. 'Schedule a FREE inspection'. Serves Apartment Complex / Commercial Properties / Residential Properties. kellenmapp14@gmail.com; 832-806-1560 and 832-776-4823 for Espanol; 4011 Brook Shadow Lane, Kingwood TX 77345; Facebook page. The 'since 2000 / fully-certified professionals' paragraph reads as Wix template text and is NOT used.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Combined Solutions LLC. Roofing and General Contracting', category 'General contractor', 5.0 from 13 reviews, +1 832-806-1560 (matches site), opens 8 AM, service area drawn around greater Houston; no website linked. Topic chips: fair pricing, thoroughness, craftsmanship, roof repair, punctuality (2 each). Reviews used are all 5 stars. https://www.google.com/maps/place/Combined+Solutions+LLC.+Roofing+and+General+Contracting/@29.9682021,-95.46119,9z/data=!4m8!3m7!1s0x9c359037d408e73:0xaac0bb87e345dd7c!8m2!3d29.9682021!4d-95.46119!9m1!1b1!16s%2Fg%2F11rsh2m7wc",
+    "owner": "Kellen (named in reviews, Kellen Mapp per email). Not used on the page.",
+    "brand": "From their own Wix site/logo: blue #435494 (links, buttons, logo), near-black #181818. primary = #435494 (white 7.2:1), dark = deep navy-black #181c2b (white 16.9:1), accent = light periwinkle #9fb2ec (8.1:1 on dark)."
+  },
+  "gap": "The Google listing (5.0 from 13 reviews) has no website linked, and the free 2017 Wix site hides the contact form at the bottom with no field for what the job is, so a homeowner with a leak can't quickly ask for the free inspection.",
+  "market": "US",
+  "company": {
+    "name": "Combined Solutions, LLC",
+    "trade": "Roofing and general contracting",
+    "city": "Kingwood, TX",
+    "serviceArea": [
+      "Kingwood",
+      "Humble",
+      "Greater Houston"
+    ],
+    "phone": "832-806-1560"
+  },
+  "logo": {
+    "initials": "CS",
+    "tagline": "Roofing & Contracting · Kingwood",
+    "svg": "/assets/logos/combined-solutions-llc.svg"
+  },
+  "brand": {
+    "primary": "#435494",
+    "dark": "#181c2b",
+    "accent": "#9fb2ec"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Combined Solutions",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 13,
+    "profileUrl": "https://www.google.com/maps/place/Combined+Solutions+LLC.+Roofing+and+General+Contracting/@29.9682021,-95.46119,9z/data=!4m8!3m7!1s0x9c359037d408e73:0xaac0bb87e345dd7c!8m2!3d29.9682021!4d-95.46119!9m1!1b1!16s%2Fg%2F11rsh2m7wc"
+  },
+  "hero": {
+    "eyebrow": "Roofing & general contracting, Kingwood",
+    "headline": "Roofing and remodeling in Kingwood.",
+    "subhead": "Roof repairs, remodeling, doors, painting and home repairs for houses, apartments and commercial properties. Tell us what needs fixing and schedule a free inspection.",
+    "primaryCta": "Schedule a free inspection",
+    "trustLine": [
+      "5.0 on Google",
+      "Fair, clear pricing",
+      "Se habla español"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Roof repair or leak",
+      "Remodel",
+      "Repairs, doors or painting",
+      "Pressure washing"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Combined Solutions assistant. Roof leak, remodel or a list of repairs? Tell me a little about it and I'll help you set up a free inspection.",
+  "about": {
+    "headline": "A responsible general contractor at your service.",
+    "body": "Combined Solutions is a Kingwood roofing and general contracting company that takes on everything from roof repairs and remodels to the small jobs around the house. Homeowners say they show up on time, explain things in simple terms and keep you updated.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Roofs, remodels and the repair list."
+      },
+      {
+        "title": "Apartment complexes",
+        "body": "Repairs, painting and pressure washing between tenants."
+      },
+      {
+        "title": "Commercial properties",
+        "body": "Roofing and upkeep for business owners."
+      }
+    ],
+    "closing": "Call in English or Spanish, or send a few details."
+  },
+  "problems": {
+    "headline": "Getting your house fixed shouldn't be a hassle.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting days to hear back about a leak."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Prices that climb once the work starts."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Taking time off for a crew that never arrives."
+      },
+      {
+        "title": "Poor communication",
+        "body": "No idea what's being done or why."
+      }
+    ],
+    "bridge": "You need a contractor who shows up, explains the job and prices it fairly."
+  },
+  "solutions": {
+    "headline": "Roofs, remodels and repairs.",
+    "services": [
+      {
+        "title": "Roofing & roof repair",
+        "body": "Leak and roof repairs and roofing work for homes, apartments and commercial buildings.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Home remodeling",
+        "body": "Bathroom updates, wood repair, painting and remodeling for homes and rental units.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Doors, repairs & pressure washing",
+        "body": "Sliding door installs, fixture swaps, pressure washing, and carpet cleaning and treatment.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Explain. Fix it right.",
+    "steps": [
+      {
+        "title": "Tell us what's wrong",
+        "body": "Use the form or call, in English or Spanish."
+      },
+      {
+        "title": "Free inspection",
+        "body": "We look at the job and explain it in simple terms."
+      },
+      {
+        "title": "The work",
+        "body": "On time, with updates as it goes."
+      },
+      {
+        "title": "Final check",
+        "body": "A walkthrough with you once it's done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Kingwood homeowners call Combined Solutions.",
+    "themes": [
+      {
+        "title": "Fair pricing",
+        "body": "Customers call our pricing fair and reasonable."
+      },
+      {
+        "title": "On time",
+        "body": "We show up when we say and keep you updated."
+      },
+      {
+        "title": "Craftsmanship",
+        "body": "Careful work, from roofs to door installs."
+      },
+      {
+        "title": "Flexible",
+        "body": "Add jobs along the way and work around your schedule."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Toni Terry",
+      "rating": 5,
+      "text": "I contacted Combined Soultions regarding my roof..Kellen and his team were professional from start to finish. They arrived on time, explained everything in simple terms, and kept me updated throughout the job. The craftsmanship was excellent and exceeded my expectations. The COST was FAR more reasonable than others, they didn't come close. Kellen is a fair person not greedy. He clearly knows the business, and I fully trust his expertise. I highly recommend this company",
+      "date": "a year ago"
+    },
+    {
+      "author": "Kristal Cobb",
+      "rating": 5,
+      "text": "Pleased with the services provided by Combined Solutions! Kellen provided wonderful customer service and completed several projects for me, including wood repair, painting, and the removal and installation of a new garbage disposal. He was also very flexible when I added on a few additional projects along the way. His pricing was fair and affordable, and the quality of his work was excellent. I will definitely be using his services again and have already reached out to him for a roofing project I need done. Highly recommend!",
+      "date": "a year ago"
+    },
+    {
+      "author": "Babba Yagaa",
+      "rating": 5,
+      "text": "Extremely professional and excellent craftsmanship. I first came to his company to install double sliding doors and since then I have hired him for other projects on my house and does an excellent job every single time. 10/10 recommend for any job you need on your house.",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to get it fixed?",
+    "body": "Send a few details or pick a time to talk it through. We'll set up a free inspection and give you a clear price before any work starts.",
+    "cta": "Schedule a free inspection",
+    "microcopy": "No pressure. Just a straight answer on the job."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Kingwood and the greater Houston area, for homes, apartment complexes and commercial properties."
+    },
+    {
+      "q": "Is the inspection really free?",
+      "a": "Yes. Schedule a free inspection and we'll look at the job and explain what it needs."
+    },
+    {
+      "q": "Do you speak Spanish?",
+      "a": "Yes. Call 832-776-4823 for Spanish or 832-806-1560 for English."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you schedule your inspection and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Combined Solutions, you get a text and email confirmation, and we follow up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
