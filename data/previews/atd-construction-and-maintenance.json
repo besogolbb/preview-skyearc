@@ -1,0 +1,200 @@
+{
+  "_sources": {
+    "website": "https://kelsonatd.wixsite.com/atdconstructionmaint (checked 2026-11-30): free Wix site, black/white theme, tab title misspelt 'ATD Construction & Maintainence', tagline 'Making Your House Feel More like a Home'. 'Your home deserves nothing but the highest quality carpentry ... reliable & showroom quality finish from a QBCC licensed Residential & Commercial Carpenter.' Who we are: 'Dedication. Reliability. Value. ATD Construction & Maintenance service both Residential and Commercial sectors on the Sunshine Coast. Owned and operated by licensed carpenter, Kelson Walsh. We stand behind the name ATD (Attention To Detail) ... making your next project run smoothly and hassle free. For photos of our work, check out our socials on Instagram or Facebook.' Services: Painting (accent walls to complete internal/external house restoration), Carpentry (QBCC licensed, residential and commercial, renovations, extensions, door installs, design and layout advice), Plastering (complete ceiling and wall installations to patching holes), Handyman Services (hanging a door to hanging a picture, odd jobs), Home Renovations. 'satisfaction is guaranteed' / 'you are guaranteed' lines NOT used. Contact via Wix chat, kelson.atd@gmail.com, Instagram @_atdconstruction_, Facebook. No QBCC number published.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'ATD Construction & Maintenance', category 'Carpenter', 5.0 from 1 review (Olivia Banks, 5 stars), Atkinson Rd, Bli Bli QLD 4560, +61 406 538 857, website kelsonatd.wixsite.com, opens 8 AM; cover photo is their white patio roof. https://www.google.com/maps/place/ATD+Construction+%26+Maintenance/@-26.6076493,153.0053646,17z/data=!4m8!3m7!1s0x6b9379c814139311:0x5435b584107d40f8!8m2!3d-26.6076493!4d153.0053646!9m1!1b1!16s%2Fg%2F11vw_rncth . Sheet Location 'Sunshine Coast, QLD'; verified base Bli Bli.",
+    "brand": "Site is black and white with a black 'ATD' logo badge. Colours of their own work (the white patio roof under deep blue sky in their site hero and listing cover), picked by eye (sample-brand.mjs needs a Maps crop): primary = sky blue #2f6fb8 (white 5.1:1), dark = near-black #121820 (white 17.8:1), accent = light sky #8cc0f2 (9.3:1 on dark). Sampled from their own photo, not an official brand; confirm with the owner."
+  },
+  "gap": "There's no quote form on the site: just a Wix chat bubble, an email link, and the phone number as plain text with no tap-to-call, so a homeowner on their phone has to copy the number to ring Kelson.",
+  "market": "AU",
+  "company": {
+    "name": "ATD Construction & Maintenance",
+    "trade": "Carpentry and maintenance",
+    "city": "Bli Bli, QLD",
+    "serviceArea": [
+      "Bli Bli",
+      "Sunshine Coast"
+    ],
+    "phone": "0406 538 857",
+    "credential": "QBCC licensed carpenter"
+  },
+  "logo": {
+    "initials": "ATD",
+    "tagline": "Carpentry & Maintenance · Sunshine Coast",
+    "svg": "/assets/logos/atd-construction-and-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#2f6fb8",
+    "dark": "#121820",
+    "accent": "#8cc0f2"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "ATD",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/ATD+Construction+%26+Maintenance/@-26.6076493,153.0053646,17z/data=!4m8!3m7!1s0x6b9379c814139311:0x5435b584107d40f8!8m2!3d-26.6076493!4d153.0053646!9m1!1b1!16s%2Fg%2F11vw_rncth"
+  },
+  "hero": {
+    "eyebrow": "Attention To Detail · Sunshine Coast",
+    "headline": "Carpentry and maintenance in Bli Bli.",
+    "subhead": "Carpentry, renovations, plastering, painting and handyman jobs for homes and businesses across the Sunshine Coast. Tell us about your project and get a quote.",
+    "trustLine": [
+      "QBCC licensed carpenter",
+      "Homes & commercial",
+      "No job too small"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Carpentry or renovation",
+      "Plastering",
+      "Painting",
+      "Handyman job"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the ATD Construction & Maintenance assistant. Got a carpentry, plastering or painting job? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Dedication. Reliability. Value.",
+    "body": "ATD Construction & Maintenance is owned and operated by licensed carpenter Kelson Walsh, working across residential and commercial jobs on the Sunshine Coast. ATD stands for Attention To Detail: Kelson only does work he'd be happy to have in his own home.",
+    "cards": [
+      {
+        "title": "Renovations",
+        "body": "Extensions, renovations and design advice."
+      },
+      {
+        "title": "Walls & ceilings",
+        "body": "Plastering and painting, inside and out."
+      },
+      {
+        "title": "The to-do list",
+        "body": "Doors, pictures and odd jobs."
+      }
+    ],
+    "closing": "No project too big or too small. Send a few details."
+  },
+  "problems": {
+    "headline": "Good work is all in the details.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Tradies who never get back about smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that doesn't match the final bill."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A renovation that drags on for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Patched plaster and paint lines you can see."
+      }
+    ],
+    "bridge": "You need a licensed carpenter who sweats the details and keeps the job hassle-free."
+  },
+  "solutions": {
+    "headline": "Carpentry, plastering and painting.",
+    "services": [
+      {
+        "title": "Carpentry & renovations",
+        "body": "QBCC-licensed carpentry for renovations, extensions and door installs, with design and layout advice.",
+        "photo": "framing"
+      },
+      {
+        "title": "Plastering & painting",
+        "body": "Complete ceiling and wall installs, patching, accent walls and full internal or external repaints.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Handyman services",
+        "body": "From hanging a door to hanging a picture, the odd jobs on your to-do list.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan. Quote. Finish it right.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0406 538 857."
+      },
+      {
+        "title": "Ideas & quote",
+        "body": "Kelson talks through design options and gives a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done with attention to detail, start to finish."
+      },
+      {
+        "title": "Showroom finish",
+        "body": "A final check with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sunshine Coast homeowners call ATD.",
+    "themes": [
+      {
+        "title": "QBCC licensed",
+        "body": "Residential and commercial carpentry."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "It's what ATD stands for."
+      },
+      {
+        "title": "Neat, clean, good communication",
+        "body": "What customers say about Kelson."
+      },
+      {
+        "title": "One team for it all",
+        "body": "Carpentry, plaster, paint and odd jobs."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Olivia Banks",
+      "rating": 5,
+      "text": "Used Kelson to fix a badly installed sheeting for our shed.  Highly recommend using Kelson - neat clean and great communication and work",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to tick it off the list?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No job too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Bli Bli and across the Sunshine Coast, for homes and businesses."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. From hanging a door to patching a hole in the wall, no job is too small."
+    },
+    {
+      "q": "Can you help with design and layout?",
+      "a": "Yes. Kelson can share ideas on design and layout to suit how you use the space."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Kelson Walsh is a QBCC licensed residential and commercial carpenter."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Kelson, you get a text and email confirmation, and he follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
