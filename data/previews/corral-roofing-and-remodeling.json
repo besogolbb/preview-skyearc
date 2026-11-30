@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://corralroofing.wixsite.com/corral (checked 2026-11-30): free Wix site, bilingual English/Spanish. 'Started in 2015 by Marco Corral, Corral Roofing and Remodeling is a family owned construction and remodeling business in Amarillo, Texas. We specialize in all your roofing needs and expand into other remodeling needs ... This company is licensed and bonded, working legally through the Amarillo City Codes. We speak both English and Spanish. This company uses a Sub Contractor for any plumbing or electrical needs.' Services: Interior Remodeling (painting, tile, trim, taping, sheetrock, dropped ceilings, baseboards); Exterior Roofing & Remodeling (roofing, framing, new additions wood and metal, trim, siding, painting, fascia, window and door installation, mobile home skirting, stucco, decks, fences and porches of wood or metal); Special Projects. Commercial and residential. Office 1205 N Fairfield St, Amarillo, TX 79107; CorralRoofingAndRemodeling@gmail.com; Tel 720-360-8147 (Spanish), 720-966-9764 (English); weekdays 8-5. 'All Invoices and Estimates are without compromise.' Site stats '2015 / 100+ projects completed' noted, not used as a headline claim.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Corral roofing and remodeling', category 'Roofing contractor', phone +1 720-360-8147 (matches site), opens 8 AM, service area drawn around Amarillo; no reviews, no photos, no website linked. https://www.google.com/maps/place/Corral+roofing+and+remodeling/@35.1944831,-101.8086264,12z/data=!3m1!4b1!4m6!3m5!1s0x870149200a13d39d:0x1b44c2a67cea8b8d!8m2!3d35.194483!4d-101.8086264!16s%2Fg%2F11rb9bn0q6 . google = null (no rating yet).",
+    "brand": "From their own Wix site: header gold #edcd1f, navy #1e2d3b (nav bar / text), orange sunset hero art. primary = gold #edcd1f with ink #1e2d3b (8.9:1), dark = navy #1e2d3b (white 14.1:1), accent = sunset orange #f39a2b (6.3:1 on dark)."
+  },
+  "gap": "The Google listing has no website link, photos or reviews, and the free Wix site (tab title 'Mysite') puts the only enquiry form at the very bottom of a long page, so a homeowner who finds them on Maps has nowhere quick to ask for an estimate.",
+  "market": "US",
+  "company": {
+    "name": "Corral Roofing And Remodeling",
+    "trade": "Roofing and remodeling",
+    "city": "Amarillo, TX",
+    "serviceArea": [
+      "Amarillo",
+      "Texas Panhandle"
+    ],
+    "phone": "(720) 966-9764",
+    "credential": "Licensed & bonded"
+  },
+  "logo": {
+    "initials": "CR",
+    "tagline": "Roofing & Remodeling · Amarillo",
+    "svg": "/assets/logos/corral-roofing-and-remodeling.svg"
+  },
+  "brand": {
+    "primary": "#edcd1f",
+    "dark": "#1e2d3b",
+    "accent": "#f39a2b",
+    "primaryInk": "#1e2d3b"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Corral Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned since 2015 · English & Spanish",
+    "headline": "Roofing and remodeling in Amarillo.",
+    "subhead": "Roofs, siding, additions, decks and interior remodels for homes and businesses across Amarillo. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Licensed & bonded",
+      "Family owned since 2015",
+      "Hablamos español"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Roof repair or replacement",
+      "Siding, fascia or windows",
+      "Addition, deck or porch",
+      "Interior remodel"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Corral Roofing And Remodeling assistant. Need a roof, siding or a remodel looked at? Tell me a little about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Building better futures for friends, families and homes.",
+    "body": "Marco Corral started Corral Roofing and Remodeling in Amarillo in 2015. The family business specializes in roofing and handles the remodeling around it, inside and out, working through Amarillo city codes. Licensed plumbers and electricians are brought in where a job needs them.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Roofs, siding, trim and interior updates."
+      },
+      {
+        "title": "Growing families",
+        "body": "New additions, porches and decks in wood or metal."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial roofing, ceilings and remodels."
+      }
+    ],
+    "closing": "Call in English or Spanish, or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "A roof or remodel shouldn't be a guessing game.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Waiting days to hear back about a leak."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up halfway through the job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-finished roof with storms on the way."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and old shingles left in the yard."
+      }
+    ],
+    "bridge": "You need one local crew that explains the work clearly and gets it done right."
+  },
+  "solutions": {
+    "headline": "Roofs, exteriors and interiors.",
+    "services": [
+      {
+        "title": "Roofing & exterior",
+        "body": "Roofing, framing, siding, fascia, stucco, trim, exterior painting, and window and door installation.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Additions, decks & porches",
+        "body": "New additions in wood or metal, decks, porches, fences and mobile home skirting.",
+        "photo": "deck"
+      },
+      {
+        "title": "Interior remodeling",
+        "body": "Painting, tile, trim, taping, sheetrock, dropped ceilings and baseboards.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Look. Estimate. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call in English or Spanish."
+      },
+      {
+        "title": "Visit & estimate",
+        "body": "We look at the job and give you a clear estimate."
+      },
+      {
+        "title": "The work",
+        "body": "Done to Amarillo city codes, with licensed subs where needed."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "A final check with you and a clean site."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Amarillo homeowners call Corral.",
+    "themes": [
+      {
+        "title": "Roofing specialists",
+        "body": "Roofs first, then everything around them."
+      },
+      {
+        "title": "Licensed & bonded",
+        "body": "Working legally through Amarillo city codes."
+      },
+      {
+        "title": "Family owned since 2015",
+        "body": "Started by Marco Corral in Amarillo."
+      },
+      {
+        "title": "English & Spanish",
+        "body": "Talk it through in the language you prefer."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to fix the roof or start the remodel?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No obligation. Estimates are given without commitment."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Amarillo and the surrounding area, for homes and commercial buildings."
+    },
+    {
+      "q": "Do you speak Spanish?",
+      "a": "Yes. Call 720-360-8147 for Spanish or 720-966-9764 for English."
+    },
+    {
+      "q": "Can you do plumbing or electrical as part of a remodel?",
+      "a": "Plumbing and electrical are done by a licensed subcontractor, and we coordinate it as part of your job."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Corral Roofing and Remodeling is licensed and bonded and works through Amarillo city codes."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Corral, you get a text and email confirmation, and we follow up to set up a time to look at the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
