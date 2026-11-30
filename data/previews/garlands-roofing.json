@@ -1,0 +1,209 @@
+{
+  "_sources": {
+    "website": "https://garlandsroofing.godaddysites.com/ (checked 2026-11-30): GoDaddy site, logo black badge with red 'GARLAND'S ROOFING' and 1-785-844-9373. Hero 'Quality services for an afordable cost' (sic) / 'Trust our team of skilled professionals to handle your roofing needs with ease.' Our Story: 'We are a family-owned and operated company based out of Emmett, Kansas. Ben Garland from a third-generation construction family now owns and operates his own roofing business alongside his wife and nine children not to mention brother in laws and trusted employees.' Services: 'roof repair, roof replacement, and roof installation ... only the highest quality materials'. Happy Customers: Carrol H. 5/4/2022, Elizabeth W. 3/25/2024, Della B. 3/25/2024. Contact: 'To get a free quote ... drop us a line at 1-785-844-9373'; 221 Walker Street, Emmett, Kansas 66422; garlandsroofing@gmail.com; hours 9-5. Yelp and Yahoo Local list 'Garlands Roofing ... call us today and get your free quote!!'.",
+    "listing": "Google Business Profile 'Garlands-Roofing' (2026-11-30, user's Chrome): Roofing contractor, 5.0 from 8 reviews, marked PERMANENTLY CLOSED, posting turned off; a second 'Garlands-Roofing' listing (no reviews) also shows permanently closed. Same business: Emmett coordinates (39.208, -96.147) and Della Brackenbury's review matches the site's 'Della B.' Chips: local company, communication, roof repair (2 each). Reviews used are 5 stars. google = null on the page because the listing link would show 'Permanently closed'. Site, Yelp (updated July 2026), ChamberofCommerce and Yahoo Local still list them as active: confirm they're trading before sending a DM.",
+    "brand": "From their own logo: black badge with red lettering. primary = red #c62a32 (white 5.6:1), dark = near-black #151515 (white 18.3:1), accent = light red #f0646b (5.9:1 on dark)."
+  },
+  "gap": "Google lists Garlands-Roofing (5.0 from 8 reviews) as 'Permanently closed', so anyone searching for a roofer in Emmett is told they're out of business, and the GoDaddy site has no quote form, only a phone number.",
+  "market": "US",
+  "company": {
+    "name": "Garland's Roofing",
+    "trade": "Roof repair and replacement",
+    "city": "Emmett, KS",
+    "serviceArea": [
+      "Emmett",
+      "Pottawatomie County"
+    ],
+    "phone": "785-844-9373"
+  },
+  "logo": {
+    "initials": "GR",
+    "tagline": "Roofing · Emmett, Kansas",
+    "svg": "/assets/logos/garlands-roofing.svg"
+  },
+  "brand": {
+    "primary": "#c62a32",
+    "dark": "#151515",
+    "accent": "#f0646b"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Garland's Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned roofers, Emmett, Kansas",
+    "headline": "Roof repair and replacement in Emmett.",
+    "subhead": "Roof repairs, replacements and new installs from a family-owned Kansas roofing crew. Tell us about your roof and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Family owned & operated",
+      "Third-generation builders",
+      "Free quotes"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Roof replacement",
+      "New roof install",
+      "Inspection or estimate"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Garland's Roofing assistant. Leak, storm damage or ready for a new roof? Tell me a little about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Quality roofing at a fair cost.",
+    "body": "Garland's Roofing is a family-owned and operated company based in Emmett, Kansas. Owner Ben Garland comes from a third-generation construction family and runs the business alongside his wife, nine children, brothers-in-law and trusted employees.",
+    "cards": [
+      {
+        "title": "Leaks & repairs",
+        "body": "Patches and repairs before small problems spread."
+      },
+      {
+        "title": "Insurance claims",
+        "body": "Inspections and estimates you can take to your insurer."
+      },
+      {
+        "title": "Full replacements",
+        "body": "Old roof off, new roof on, yard cleaned up."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A new roof shouldn't come with headaches.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing roofers after a storm."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the old roof is off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A tarp on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the grass."
+      }
+    ],
+    "bridge": "You need a local crew that explains the job, prices it fairly and keeps you posted."
+  },
+  "solutions": {
+    "headline": "Repairs, replacements and installs.",
+    "services": [
+      {
+        "title": "Roof repair",
+        "body": "Leaks, storm damage and worn spots repaired with quality materials.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Roof replacement",
+        "body": "Tear-off of the old roof, a new one installed, and everything cleaned up.",
+        "photo": "siding"
+      },
+      {
+        "title": "New roof installation",
+        "body": "Complete roofs for new homes, garages and outbuildings.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Roof it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form or call 785-844-9373."
+      },
+      {
+        "title": "Inspection & free quote",
+        "body": "A look at the roof and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "In constant contact with you until it's done."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Old materials hauled off and the yard cleaned up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Emmett homeowners call Garland's.",
+    "themes": [
+      {
+        "title": "Family owned",
+        "body": "A third-generation construction family."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Customers call our pricing reasonable and honest."
+      },
+      {
+        "title": "Clean work area",
+        "body": "We clean up as we go and when we're done."
+      },
+      {
+        "title": "Good communication",
+        "body": "We explain what, why and when it will be done."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "John Morgali",
+      "rating": 5,
+      "text": "Fast, affordable, helped me to get the most from my insurance company.  Ben even did a small patch for me when he came out to inspect my roof and give me an estimate.  They were reasonably priced and did great work.  They also tore off the old roof, installed the new one and  cleaned everything up in a day and a half.  I would definitely recommend Garlands roofing",
+      "date": "4 years ago"
+    },
+    {
+      "author": "Chris Johnson",
+      "rating": 5,
+      "text": "Garlands Roofing did an amazing job replacing our roof. They were professional, kept a  clean work area, and clearly cared about their craft.\n\nWe were disappointed with the original roof (by a different contractor) and some things we discovered during the tear off. But we’ve got a solid roof now with a local company that stands behind their work.\n\nIt was actually a pleasure having them here everyday. Their entire crew was great! I highly recommend Garlands Roofing.",
+      "date": "4 years ago"
+    },
+    {
+      "author": "Della Brackenbury",
+      "rating": 5,
+      "text": "I would highly recommend Garlands-Roofing. They had excellent communication and got the job done in a timely manner. Garlands-Roofing went over and beyond for us.",
+      "date": "4 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to get your roof sorted?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Emmett and the surrounding communities in northeast Kansas."
+    },
+    {
+      "q": "Can you help with an insurance claim?",
+      "a": "We'll inspect your roof and give you an estimate you can take to your insurance company."
+    },
+    {
+      "q": "How long does a roof replacement take?",
+      "a": "It depends on the roof. We'll give you a timeline with your quote and keep you posted."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Garland's Roofing, you get a text and email confirmation, and we follow up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
