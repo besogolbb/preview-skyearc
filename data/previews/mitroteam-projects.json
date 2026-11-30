@@ -1,0 +1,218 @@
+{
+  "_sources": {
+    "website": "Sheet URL https://mitroteamprojects.godaddysites.com/ (checked 2026-11-30) is a keyword-heavy GoDaddy satellite page ('Home renovations, additions and extensions special', 'GET A FREE QUOTE', 'House Additions, House Renovations, Bathroom and Kitchen Renovations ... New Builds and Commercial Shop and Office Fitout ... over 20 years of combined experience in construction'), linking to their main site. Main site https://mitroteamprojects.com.au/ (checked 2026-11-30): custom site, gold #c8a45a on near-black #1a1a1a, logo red roof + navy 'MITROTEAM'. 'SYDNEY'S TRUSTED BUILDERS. Home Additions, Renovations, And Home Extension Builders Sydney. At Mitroteam, we put our clients first ... without any surprise costs along the way.' Services: Home Extensions, Bathroom Renovations, Kitchen Renovations; included: Design Advice (architects and builders), Project Management, Construction. Stats on site '10+ years / 200+ projects / 100% satisfaction / 50+ tradespeople' NOT used (unverified marketing stats). 'CALL US TODAY 0400 880 070'; info@mitroteamprojects.com.au; footer 'Licence No. 305670C'. No enquiry form on the home page.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Mitroteam Projects - Sydney Based Home Renovations, Additions and Extensions Specialist', Construction company, 4.8 from 67 reviews, +61 400 880 070, website mitroteamprojects.com.au, opens 6 AM, service area across Greater Sydney. Chips: house renovation (8), bathroom renovation (7), laundry renovation (4), kitchen renovation (4), quality of finish (3), honest builders (2), waterproofing (2). Reviews used are 5 stars. https://www.google.com/maps/place/Mitroteam+Projects+-+Sydney+Based+Home+Renovations,+Additions+and+Extensions+Specialist/@-33.7769082,150.9661444,10z/data=!4m8!3m7!1s0x6b1299baceead0d9:0xe353a6dbfb6b950b!8m2!3d-33.7769082!4d150.9661444!9m1!1b1!16s%2Fg%2F11gjzmccd8",
+    "owner": "Marin and Goran named in reviews.",
+    "brand": "From their own main site: gold #c8a45a buttons/accents, near-black #1a1a1a. primary = gold #c8a45a with ink #1a1a1a (7.4:1), dark = #1a1a1a (white 17.4:1), accent = light gold #dcbd7c (9.6:1 on dark)."
+  },
+  "gap": "Mitroteam already has a solid main site and 4.8 stars from 67 reviews, but the home page has no enquiry form ('Get in touch' and a phone number only), and a second GoDaddy page stuffed with suburb keywords splits their web presence across two sites.",
+  "market": "AU",
+  "company": {
+    "name": "Mitroteam Projects",
+    "trade": "Home renovations, additions and extensions",
+    "city": "Blacktown, NSW",
+    "serviceArea": [
+      "Blacktown",
+      "Parramatta",
+      "The Hills",
+      "Greater Sydney"
+    ],
+    "phone": "0400 880 070",
+    "credential": "NSW Licence 305670C"
+  },
+  "logo": {
+    "initials": "MP",
+    "tagline": "Renovations & Extensions · Sydney",
+    "svg": "/assets/logos/mitroteam-projects.svg"
+  },
+  "brand": {
+    "primary": "#c8a45a",
+    "dark": "#1a1a1a",
+    "accent": "#dcbd7c",
+    "primaryInk": "#1a1a1a"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Mitroteam",
+  "google": {
+    "rating": 4.8,
+    "reviewCount": 67,
+    "profileUrl": "https://www.google.com/maps/place/Mitroteam+Projects+-+Sydney+Based+Home+Renovations,+Additions+and+Extensions+Specialist/@-33.7769082,150.9661444,10z/data=!4m8!3m7!1s0x6b1299baceead0d9:0xe353a6dbfb6b950b!8m2!3d-33.7769082!4d150.9661444!9m1!1b1!16s%2Fg%2F11gjzmccd8"
+  },
+  "hero": {
+    "eyebrow": "Sydney home renovation builders",
+    "headline": "Renovations and extensions in Blacktown.",
+    "subhead": "Home additions, extensions, and kitchen, bathroom and laundry renovations across Western Sydney, with design advice and project management from start to finish. Get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "4.8 from 67 Google reviews",
+      "NSW Licence 305670C",
+      "Design to handover"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Home extension or addition",
+      "Kitchen renovation",
+      "Bathroom or laundry",
+      "Whole-house renovation"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Mitroteam Projects assistant. Planning an extension or a kitchen or bathroom reno? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "We put our clients first.",
+    "body": "Mitroteam Projects are home addition, renovation and extension specialists working across Sydney. You get design advice from experienced architects and builders, a team that manages the details from start to finish, and skilled trades on site, without surprise costs along the way.",
+    "cards": [
+      {
+        "title": "Growing families",
+        "body": "Extensions and additions that add space and value."
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "body": "Renovations finished to a high standard."
+      },
+      {
+        "title": "Whole-house renos",
+        "body": "Walls out, stacker doors in, a fresh layout."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A renovation shouldn't take over your life.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Builders who go quiet after the first visit."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Variations that blow out the budget."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Months without a working kitchen or bathroom."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and rubbish through a lived-in home."
+      }
+    ],
+    "bridge": "You need builders who explain everything clearly and keep the site tidy every day."
+  },
+  "solutions": {
+    "headline": "Extensions, kitchens and bathrooms.",
+    "services": [
+      {
+        "title": "Home extensions & additions",
+        "body": "Durable, quality extensions that add space and value to your home.",
+        "photo": "framing"
+      },
+      {
+        "title": "Kitchen renovations",
+        "body": "The kitchen you want, built by a skilled team of kitchen builders.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom & laundry renovations",
+        "body": "Bathrooms and laundries rebuilt, waterproofed and finished with care.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Manage. Build it right.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call 0400 880 070."
+      },
+      {
+        "title": "Design advice & quote",
+        "body": "Ideas from architects and builders, and a clear price."
+      },
+      {
+        "title": "Managed build",
+        "body": "We handle the details and the trades, start to finish."
+      },
+      {
+        "title": "Handover",
+        "body": "A walk-through and a clean, finished home."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Western Sydney renovates with Mitroteam.",
+    "themes": [
+      {
+        "title": "4.8 from 67 reviews",
+        "body": "Bathrooms, kitchens, laundries and whole houses."
+      },
+      {
+        "title": "Honest builders",
+        "body": "Customers say they explain everything clearly."
+      },
+      {
+        "title": "Quality of finish",
+        "body": "Excellent workmanship, called out again and again."
+      },
+      {
+        "title": "Licensed",
+        "body": "NSW contractor licence 305670C."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Jasmine Hanna",
+      "rating": 5,
+      "text": "Mitroteam removed a couple of walls, installed a stacker door and created a breakfast bar for us, and the team were absolutely fantastic.\n\nFrom quoting through to the finished project, Marin and Goran were responsive, helpful and easy to deal with. They explained everything clearly, their workmanship was excellent, and they happily worked around family life while keeping the site clean and tidy at the end of each day.\n\nWe’re thrilled with the finished result and I’d highly recommend them!",
+      "date": "2 months ago"
+    },
+    {
+      "author": "Stephanie Roche",
+      "rating": 5,
+      "text": "The Mitroteam were fabulous through the full bathroom renovation. I am so happy with the final result. Would use them again in any future renos.\nBefore and afters show the amazing work.",
+      "date": "2 months ago"
+    },
+    {
+      "author": "Aaron O'Donoghue",
+      "rating": 5,
+      "text": "Excellent experience dealing with Marin and team. Easy to communicate with, does what he says he will and did a great job with a quick turnaround.",
+      "date": "a month ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start your renovation?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just honest advice on your project."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Blacktown, Parramatta, the Hills and across Greater Sydney."
+    },
+    {
+      "q": "Can you help with the design?",
+      "a": "Yes. Our architects and builders give design advice before anything is built."
+    },
+    {
+      "q": "Do you manage the whole project?",
+      "a": "Yes. We manage the details and the trades from start to finish."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Mitroteam Projects holds NSW licence 305670C."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Mitroteam, you get a text and email confirmation, and we follow up to book a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
