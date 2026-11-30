@@ -1,0 +1,187 @@
+{
+  "_sources": {
+    "website": "https://graemebirkett.wixsite.com/birkettroofrepairs (checked 2026-11-30): free Wix site (c)2018, black/white, stock metal-roof photo. 'Birkett Roof Repairs is a leading and reputable contracting company based in Eaglevale NSW ... get in touch today ... to receive your free estimate.' Services: Waterproofing ('Looking for a reliable contractor with 35 years experience ...'), Roofing Repair. Contact: Campbelltown NSW 2560; rooftilermacarthur@gmail.com; 0418247508; contact form. Most body copy is Wix contractor-template text ('comprehensive approach to project management', 'guarantee success'): NOT used. Footer social icons link to Wix's own Facebook/Twitter/LinkedIn.",
+    "listing": "Google Business Profiles (2026-11-30, user's Chrome): TWO listings with the same number +61 418 247 508 at 10 Amber Pl, Eaglevale: 'Birkett rooftilers' (Roofing contractor, no reviews) and 'All Roof Repairs' (Roofing contractor, no reviews, opens 6 AM). No website linked on either. google = null.",
+    "owner": "Graeme Birkett (site URL); email suggests roof tiling in Macarthur. Not named on the page.",
+    "brand": "No logo or brand colours (black/white Wix template, stock photo); no listing photos to sample. brand omitted, defaults apply."
+  },
+  "gap": "The business shows up on Google twice under different names ('Birkett rooftilers' and 'All Roof Repairs'), both with no reviews and no website, so homeowners in Eaglevale and Campbelltown can't tell which one is the real Birkett Roof Repairs.",
+  "market": "AU",
+  "company": {
+    "name": "Birkett Roof Repairs",
+    "trade": "Roof repairs and waterproofing",
+    "city": "Eaglevale, NSW",
+    "serviceArea": [
+      "Eaglevale",
+      "Campbelltown",
+      "Macarthur"
+    ],
+    "phone": "0418 247 508"
+  },
+  "logo": {
+    "initials": "BR",
+    "tagline": "Roof Repairs · Macarthur",
+    "svg": "/assets/logos/birkett-roof-repairs.svg"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Birkett Roof Repairs",
+  "google": null,
+  "hero": {
+    "eyebrow": "35 years on roofs · Macarthur",
+    "headline": "Roof repairs and waterproofing in Eaglevale.",
+    "subhead": "Roof repairs, tile work and waterproofing across Eaglevale, Campbelltown and the Macarthur region. Tell us about your roof and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "35 years' experience",
+      "Local to Eaglevale",
+      "Free quotes"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Tile repairs",
+      "Waterproofing",
+      "Inspection"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Birkett Roof Repairs assistant. Got a leak or need some waterproofing done? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Precision. Punctuality. Professionalism.",
+    "body": "Birkett Roof Repairs is a local roofing business based in Eaglevale, with 35 years' experience on roofs across Campbelltown and the Macarthur region. Personal attention to what your roof actually needs, from a quick repair to waterproofing.",
+    "cards": [
+      {
+        "title": "Leaks",
+        "body": "Found and fixed before they do more damage."
+      },
+      {
+        "title": "Tile roofs",
+        "body": "Repairs to keep an older roof sound."
+      },
+      {
+        "title": "Waterproofing",
+        "body": "Keeping water out where it shouldn't get in."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A leaking roof shouldn't wait.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Roofers who never call back about a leak."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that doesn't say what's actually wrong."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting on a roofer while the rain keeps coming."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Broken tiles and debris left in the yard."
+      }
+    ],
+    "bridge": "You need an experienced local roofer who turns up and fixes it properly."
+  },
+  "solutions": {
+    "headline": "Repairs and waterproofing.",
+    "services": [
+      {
+        "title": "Roof repairs",
+        "body": "Leaks, broken tiles and worn roofs repaired with 35 years of know-how.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Tile roof maintenance",
+        "body": "Keeping tile roofs sound so small problems don't turn into big ones.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Waterproofing",
+        "body": "Professional waterproofing, with a consultation to work out what you need.",
+        "photo": "tilemoss"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Inspect. Quote. Fix it right.",
+    "steps": [
+      {
+        "title": "Tell us about the roof",
+        "body": "Use the form or call 0418 247 508."
+      },
+      {
+        "title": "Inspection & free quote",
+        "body": "A look at the roof and a clear price."
+      },
+      {
+        "title": "The repair",
+        "body": "Done properly, on time."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Debris cleared and the roof checked over."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Macarthur homeowners call Birkett.",
+    "themes": [
+      {
+        "title": "35 years' experience",
+        "body": "A lifetime on the tools."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Eaglevale, near Campbelltown."
+      },
+      {
+        "title": "Personal attention",
+        "body": "Work matched to your roof's needs."
+      },
+      {
+        "title": "Free quotes",
+        "body": "Know the price before any work starts."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to get your roof fixed?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on your roof."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Eaglevale, Campbelltown and the Macarthur region."
+    },
+    {
+      "q": "Do you do waterproofing as well as roofing?",
+      "a": "Yes. Roof repairs and waterproofing are both part of what we do."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Get in touch for a free quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Birkett Roof Repairs, you get a text and email confirmation, and we follow up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
