@@ -1,0 +1,199 @@
+{
+  "_sources": {
+    "website": "https://anthonywalterscarp.wixsite.com/awcarpentry (checked 2026-11-30): free Wix site. Header phone reads '575-338-0087' (typo: everywhere else it's 573-338-0087). Hero 'CALL NOW / ANY JOB, I'LL GET IT DONE! / 1-573-338-0087 / GET A FREE QUOTE!'. Services: Carpentry ('over 12 years of experience in the field, and specialize in finish carpentry and custom remodeling'); Plumbing ('all indoor plumbing services ... add, repair, remove and move any plumbing'); Electrical ('any electrical service, except a disconnect at the box ... add outlets, move a switch, or install a fixture'); Painting ('interior and exterior painting and staining'); Decks & Fences ('custom decks, railings and stairs ... custom fencing and gates'). Who we are: small-town family business started August 2019; 'My wife runs the business side and I do the carpentry ... Since I am the only employee you are always going to have the personal service you deserve and I can be reached 24/7 in the case of an emergency.' Guarantee sentence NOT used. Site testimonials (Dorothy L, John C) are not Google reviews: not used. Contact: Cell (573) 338-0087, Office (573) 338-2531, anthonywalterscarpentry@gmail.com. Areas covered: Jefferson City, Linn, Freeburg, Osage County, Cole County, Columbia, Ashland, New Bloomfield, Boone County.",
+    "listing": "Google Business Profile (2026-11-30, user's Chrome): 'Anthony Walters Carpentry L.L.C.', category 'Carpenter', 5.0 from 1 review (Jason Cross, 5 stars, rating only, no text, 7 years ago), phone +1 573-469-3102 (different from both site numbers), website linked, opens 7 AM, deck photos. https://www.google.com/maps/place/Anthony+Walters+Carpentry+L.L.C./@39.234459,-89.368138,7z/data=!4m8!3m7!1s0x87db7b3e87dc31e3:0x33995280abca46c2!8m2!3d39.234459!4d-89.368138!9m1!1b1!16s%2Fg%2F11fmzh8p01",
+    "brand": "From their own Wix site: blue #2b6ca3 (buttons, services band), deep blue #0e4d82, yellow #ffde11 (header), orange #de5021 (phone link). primary = blue #2b6ca3 (white 5.6:1), dark = navy #0e2a45 (white 14.6:1), accent = yellow #ffde11 (10.9:1 on dark)."
+  },
+  "gap": "The site header shows the phone as 575-338-0087 instead of 573-338-0087, and the Google listing has a third number (573-469-3102), so callers from the header, or from Google, may never reach Anthony.",
+  "market": "US",
+  "company": {
+    "name": "Anthony Walters Carpentry, L.L.C.",
+    "trade": "Carpentry and remodeling",
+    "city": "Jefferson City, MO",
+    "serviceArea": [
+      "Jefferson City",
+      "Columbia",
+      "Linn",
+      "Freeburg",
+      "Ashland",
+      "New Bloomfield",
+      "Cole, Osage & Boone Counties"
+    ],
+    "phone": "(573) 338-0087"
+  },
+  "logo": {
+    "initials": "AW",
+    "tagline": "Carpentry · Jefferson City",
+    "svg": "/assets/logos/anthony-walters-carpentry-llc.svg"
+  },
+  "brand": {
+    "primary": "#2b6ca3",
+    "dark": "#0e2a45",
+    "accent": "#ffde11"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Anthony Walters Carpentry",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/Anthony+Walters+Carpentry+L.L.C./@39.234459,-89.368138,7z/data=!4m8!3m7!1s0x87db7b3e87dc31e3:0x33995280abca46c2!8m2!3d39.234459!4d-89.368138!9m1!1b1!16s%2Fg%2F11fmzh8p01"
+  },
+  "hero": {
+    "eyebrow": "Finish carpentry & remodeling, Mid-Missouri",
+    "headline": "Carpentry and remodeling in Jefferson City.",
+    "subhead": "Finish carpentry, custom remodels, decks, fences and the repairs around them, from Jefferson City to Columbia. Any job, I'll get it done. Get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "12+ years experience",
+      "Family owned since 2019",
+      "Reachable 24/7 for emergencies"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Remodel or finish carpentry",
+      "Deck, fence or railing",
+      "Painting or staining",
+      "Plumbing or electrical fix"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Anthony Walters Carpentry assistant. Remodel, deck or a repair that's been waiting? Tell me a little about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Any job, I'll get it done.",
+    "body": "Anthony Walters Carpentry is a small-town family business that Anthony and his wife started in August 2019. She runs the business side and Anthony does the carpentry, bringing over 12 years of experience and a passion for finish carpentry and remodeling. As the only employee, he's the one you talk to and the one who does the work.",
+    "cards": [
+      {
+        "title": "Remodels",
+        "body": "Bathrooms and rooms reworked with custom touches."
+      },
+      {
+        "title": "Outdoor builds",
+        "body": "Custom decks, railings, stairs, fences and gates."
+      },
+      {
+        "title": "Around the house",
+        "body": "Painting, outlets, fixtures and plumbing fixes."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Getting work done shouldn't mean juggling five trades.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "An estimate that keeps climbing."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A project that drags on for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Trim and paint lines that look rushed."
+      }
+    ],
+    "bridge": "You need one craftsman who listens, shows up and finishes it right."
+  },
+  "solutions": {
+    "headline": "Carpentry, remodels and the extras.",
+    "services": [
+      {
+        "title": "Finish carpentry & remodeling",
+        "body": "Custom remodeling, trim and finish carpentry, with ideas to make the most of your space.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Decks, fences & gates",
+        "body": "Custom decks, railings and stairs, plus custom fencing and gates.",
+        "photo": "deck"
+      },
+      {
+        "title": "Painting, plumbing & electrical fixes",
+        "body": "Interior and exterior painting and staining, indoor plumbing changes, outlets, switches and fixtures.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Listen. Quote. Build it right.",
+    "steps": [
+      {
+        "title": "Tell me about the job",
+        "body": "Use the form or call (573) 338-0087."
+      },
+      {
+        "title": "Visit & free quote",
+        "body": "I listen to your ideas and give you a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done by me, with personal service from start to finish."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "We check it together before I pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Mid-Missouri homeowners call Anthony.",
+    "themes": [
+      {
+        "title": "One person, start to finish",
+        "body": "The person you call is the person who builds it."
+      },
+      {
+        "title": "12+ years experience",
+        "body": "Finish carpentry and custom remodeling."
+      },
+      {
+        "title": "Reachable 24/7",
+        "body": "Available for emergencies, day or night."
+      },
+      {
+        "title": "Many trades covered",
+        "body": "Carpentry, painting, plumbing and electrical fixes."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to get the job done?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear, free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer on your project."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Jefferson City, Columbia, Linn, Freeburg, Ashland, New Bloomfield, and Cole, Osage and Boone Counties."
+    },
+    {
+      "q": "Do you handle electrical work?",
+      "a": "Outlets, switches and fixtures, yes. Disconnects at the box are not something we do."
+    },
+    {
+      "q": "Can I reach you in an emergency?",
+      "a": "Yes. Anthony can be reached 24/7 for emergencies at (573) 338-0087."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and we'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Anthony, you get a text and email confirmation, and he follows up to set a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
