@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://acrfencing.wixsite.com/website (home, about, services; checked 2026-12-03): free Wix site (©2017), dark brown #341f16 text, copper #96652f accents, small orange logo 'ACR Fencing Services / For all your fencing needs'. Home: 'FENCE SPECIALIST AT YOUR SERVICE', 'Premium quality fencing at an affordable price, Servicing inner and outer suburbs of Melbourne, Victoria.', 'Call for a free Quote!!!'. About: 'a wide range of Fencing services from knocking down and removing existing fencing to Installing new fencing and retaining walls', 'products are designed and custom made for each individual project', 'materials ... acquired locally, using the highest grade materials, premium aluminium, steel and timber', 'Contact us today to receive a free quote.' Services: 'supplies and installs a wide variety of fencing, we specialise in all residential and commercial fencing'; Colour Bond fencing; Timber fencing with 'CCA Treated hardwood posts as ACR Fencings standard posting material', optional steel posts ('the ultimate in termite resistant material'); 'We can also provide you images and addresses of jobs on request.' Contact: acr.fencing@gmail.com, 0430544896, Moorgate Road, Clyde North VIC 3178. The 'recognised as a top Fencing Contractor' and '10 year warranty' lines are not used.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'ACR Fencing Services Clyde North' shows other fencers (Real choice fencing, ACE Fencing & Outdoor Constructions), and Maps search for 0430544896 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: dark brown #341f16 and copper #96652f. primary = deeper copper #8a5a28 (white 5.9:1; their #96652f is about 4.9:1), dark = their brown #341f16 (white 15.5:1), accent = light copper #dca46a (7.1:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'ACR Fencing Clyde North' shows two other fencers instead, and the 2017 Wix site's contact form never asks what kind of fence or how many metres.",
+  "market": "AU",
+  "company": {
+    "name": "ACR Fencing Services",
+    "trade": "Fencing",
+    "city": "Clyde North, VIC",
+    "serviceArea": [
+      "Clyde North",
+      "Inner and outer Melbourne suburbs"
+    ],
+    "phone": "0430 544 896"
+  },
+  "logo": {
+    "initials": "ACR",
+    "tagline": "Fencing · Clyde North",
+    "svg": "/assets/logos/acr-fencing-services.svg"
+  },
+  "brand": {
+    "primary": "#8a5a28",
+    "dark": "#341f16",
+    "accent": "#dca46a"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "ACR Fencing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Fence specialist · Melbourne",
+    "headline": "Fencing in Clyde North.",
+    "subhead": "Colorbond and timber fences, removals and retaining walls across Melbourne's inner and outer suburbs. Tell us about your fence and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Residential & commercial",
+      "Local, high-grade materials",
+      "Custom made"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Colorbond fence",
+      "Timber fence",
+      "Fence removal",
+      "Retaining wall"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the ACR Fencing assistant. Need a new Colorbond or timber fence, or an old one pulled out? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Premium fencing at an affordable price.",
+    "body": "ACR Fencing Services supplies and installs fencing across Melbourne's inner and outer suburbs, from knocking down and removing old fences to new fences and retaining walls. Every job is custom made, using locally sourced, high-grade aluminium, steel and timber.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "New boundary and front fences."
+      },
+      {
+        "title": "Commercial",
+        "body": "Fencing for businesses and sites."
+      },
+      {
+        "title": "Out with the old",
+        "body": "Removal of existing fencing."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A new fence shouldn't be a headache.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up after the posts go in."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Your yard open for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Old palings and concrete left behind."
+      }
+    ],
+    "bridge": "You need a fence specialist who quotes clearly and builds it to last."
+  },
+  "solutions": {
+    "headline": "Fences, removals and retaining walls.",
+    "services": [
+      {
+        "title": "Colorbond fencing",
+        "body": "Stylish, low-maintenance Colorbond in a wide range of colours to suit your home.",
+        "photo": "fence"
+      },
+      {
+        "title": "Timber fencing",
+        "body": "Affordable, practical timber fences on CCA-treated hardwood posts as standard, with steel posts available for termite resistance.",
+        "photo": "gate"
+      },
+      {
+        "title": "Removals & retaining walls",
+        "body": "Old fencing knocked down and removed, plus retaining walls built to suit the job.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Measure. Quote. Build.",
+    "steps": [
+      {
+        "title": "Tell us about the fence",
+        "body": "Use the form or call 0430 544 896."
+      },
+      {
+        "title": "Free quote",
+        "body": "Materials, length and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Custom made for your property."
+      },
+      {
+        "title": "Final check",
+        "body": "A walk along the finished fence together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Melbourne homeowners call ACR.",
+    "themes": [
+      {
+        "title": "Fence specialists",
+        "body": "Residential and commercial fencing."
+      },
+      {
+        "title": "High-grade materials",
+        "body": "Aluminium, steel and timber, sourced locally."
+      },
+      {
+        "title": "Custom made",
+        "body": "Designed for each individual project."
+      },
+      {
+        "title": "See our work",
+        "body": "Photos and job addresses on request."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new fence?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free quotes?",
+      "a": "Yes. Call or send a request for a free quote."
+    },
+    {
+      "q": "Colorbond or timber?",
+      "a": "Colorbond is low maintenance and comes in a wide range of colours. Timber is affordable and practical, and ACR uses CCA-treated hardwood posts as standard, with steel posts as an upgrade."
+    },
+    {
+      "q": "Can you remove my old fence?",
+      "a": "Yes. ACR knocks down and removes existing fencing before installing the new one."
+    },
+    {
+      "q": "Can I see some of your previous jobs?",
+      "a": "Yes. Ask and ACR can send photos and addresses of previous jobs."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to ACR Fencing Services, you get a text and email confirmation, and they follow up to arrange your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
