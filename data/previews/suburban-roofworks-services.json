@@ -1,0 +1,184 @@
+{
+  "_sources": {
+    "website": "https://suburbanroofworks.wixsite.com/suburbanroofworks (checked 2026-12-03): free Wix site (©2018), black/white template with a stock terracotta-roof hero. 'Servicing the south-eastern suburbs of Melbourne'. About: 'With over 30 years of experience, we've provided clients with a wide range of services ... Contact us to receive a free quote today.' 'Quality Work, Great Rates'. Services: cement & terra cotta roof restorations, downpipe replacement, gutter cleaning, Colour Bond guttering, tile & valley iron replacement, tile resealing & colouring, de-mossing & high pressure cleaning, rebedding & flexible painting. Contact: 'let our licensed experts help get the job done right', suburbanroofworks@gmail.com, a form; NO phone number on the site.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'Suburban Roofworks Services Melbourne' shows other roofers only. Web search finds the Wix site and 2019 Star News Group print ads (Pakenham Officer Star News 21 Feb 2019, Cranbourne Star News 14 Feb 2019) listing the same services; a phone number next to the ad could not be tied to this business, so no phone is shown. google = null.",
+    "status": "No activity found after 2019 (site ©2018, last ads Feb 2019). Confirm the business is still trading before sending.",
+    "brand": "No brand colours (black/white Wix template, no logo) and no listing photo to sample: brand omitted, defaults apply."
+  },
+  "gap": "There's no phone number anywhere on the site and no Google Business Profile, so a homeowner with a leaking tile roof in the south-east has only a Wix email form to try.",
+  "market": "AU",
+  "company": {
+    "name": "Suburban Roofworks Services",
+    "trade": "Roof restorations",
+    "city": "Melbourne, VIC",
+    "serviceArea": [
+      "Melbourne's south-eastern suburbs"
+    ]
+  },
+  "logo": {
+    "initials": "SR",
+    "tagline": "Roof Restorations · Melbourne",
+    "svg": "/assets/logos/suburban-roofworks-services.svg"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Suburban Roofworks",
+  "google": null,
+  "hero": {
+    "eyebrow": "Servicing Melbourne's south-east",
+    "headline": "Roof restorations in Melbourne.",
+    "subhead": "Cement and terracotta tile roof restorations, rebedding, resealing, gutters and downpipes across the south-eastern suburbs. Tell us about your roof and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "30+ years' experience",
+      "Cement & terracotta tiles",
+      "Gutters & downpipes"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Restoration",
+      "Gutters or downpipes",
+      "Inspection"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Suburban Roofworks assistant. Got a tired tile roof, a leak or gutters that need sorting? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Quality work, great rates.",
+    "body": "Suburban Roofworks Services has over 30 years of experience looking after roofs across Melbourne's south-eastern suburbs, from full cement and terracotta tile restorations to rebedding, resealing, gutters and downpipes.",
+    "cards": [
+      {
+        "title": "Tired tile roofs",
+        "body": "Restored, resealed and recoloured."
+      },
+      {
+        "title": "Leaks & broken tiles",
+        "body": "Tiles, valley irons and rebedding."
+      },
+      {
+        "title": "Gutters & downpipes",
+        "body": "Cleaned, replaced or new Colorbond."
+      }
+    ],
+    "closing": "Send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A tile roof doesn't fix itself.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A restoration price that grows on the roof."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Rain arrives before the job is finished."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Moss, slurry and broken tiles left in the garden."
+      }
+    ],
+    "bridge": "You need experienced roofers who restore it properly and leave the place clean."
+  },
+  "solutions": {
+    "headline": "Restorations, repairs and gutters.",
+    "services": [
+      {
+        "title": "Cement & terracotta restorations",
+        "body": "De-mossing and high-pressure cleaning, tile resealing and colouring, rebedding and repointing.",
+        "photo": "tilemoss"
+      },
+      {
+        "title": "Tile & valley iron replacement",
+        "body": "Broken tiles and worn valley irons replaced to stop leaks where they start.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Gutters & downpipes",
+        "body": "Gutter cleaning, downpipe replacement and new Colorbond guttering.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Inspect. Quote. Restore.",
+    "steps": [
+      {
+        "title": "Tell us about your roof",
+        "body": "Use the form or send an email."
+      },
+      {
+        "title": "Inspection",
+        "body": "A look at the tiles, valleys and gutters."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price for the work it needs."
+      },
+      {
+        "title": "Restoration",
+        "body": "Cleaned, repaired and resealed."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the south-east calls Suburban Roofworks.",
+    "themes": [
+      {
+        "title": "30+ years",
+        "body": "Decades on Melbourne tile roofs."
+      },
+      {
+        "title": "Licensed",
+        "body": "Licensed experts on the job."
+      },
+      {
+        "title": "Tile specialists",
+        "body": "Cement and terracotta, start to finish."
+      },
+      {
+        "title": "Great rates",
+        "body": "Quality work at a fair price."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Is your roof due for a restoration?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free quotes?",
+      "a": "Yes. Get in touch for a free quote."
+    },
+    {
+      "q": "What does a roof restoration involve?",
+      "a": "Usually de-mossing and high-pressure cleaning, replacing broken tiles, rebedding and repointing, then resealing and colouring."
+    },
+    {
+      "q": "Do you work on terracotta roofs?",
+      "a": "Yes. Cement and terracotta tile roofs."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Melbourne's south-eastern suburbs. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Suburban Roofworks, you get a text and email confirmation, and they follow up to arrange an inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
