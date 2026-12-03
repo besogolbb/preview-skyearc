@@ -1,0 +1,209 @@
+{
+  "_sources": {
+    "website": "https://underdogremodeling.wixsite.com/home (home, about, services; checked 2026-12-04): free Wix site (©2019), periwinkle #7387e8 'Underdog' wordmark with a house outline, black bulldog mascot, red/black nav. 'We are only a phone call away (708) 372-6700 CALL OR TEXT US NOW for a FREE estimate', 'Transform Your Home Today ... From kitchen renovations to bathroom makeovers'. About: 'At Underdog Contractor & Home Remodeling, we believe in fighting for the little guy. We started this company to give homeowners access to honest pricing, professional service, and beautiful results - without the hassle. We're proud to be local, family-operated and committed to quality.' '30 + Years of Experience', 'Small Company, Big Results', 'Homeowners First'. Services: Bathroom Remodeling (tile & flooring, lighting & fixtures, plumbing & electrical updates), Kitchen Remodeling (cabinetry & storage, countertops & backsplashes, lighting & fixtures, flooring & finishes), Basement Finishing (custom living spaces, bathrooms & wet bars, storage & utility areas, insulation, HVAC & waterproofing). Contact: underdoghomeremodeling@gmail.com, 'Servicing Chicagoland Area', Orland Park, IL; Facebook page linked.",
+    "listing": "Google Maps 'Underdog Contractor & Home Remodeling LLC' (2026-12-04, user's Chrome): Kitchen remodeler, +1 708-372-6700, underdogremodeling.wixsite.com, 5.0 from 3 reviews, service area drawn over Orland Park, Tinley Park, Palos and the south-west suburbs. Reviews by Jonathan Chapman (2 months ago) and Paul Sukowicz (6 months ago) copied verbatim (line breaks joined), 5 stars. A third 5-star entry reads like a reply and is not used.",
+    "brand": "From their own site: periwinkle #7387e8 wordmark, black bulldog. primary = deeper periwinkle #4a5ec4 (white 5.7:1; their #7387e8 is too light for white text), dark = near-black #15161c (white 18.1:1), accent = light periwinkle #a3b0f2 (8.6:1 on dark)."
+  },
+  "gap": "Fresh 5-star Google reviews about basement and bathroom work aren't on the free Wix site, and its only call to action is 'call or text us now', with no form to send project details after hours.",
+  "market": "US",
+  "company": {
+    "name": "Underdog Contractor & Home Remodeling",
+    "trade": "Kitchen, bath and basement remodeling",
+    "city": "Orland Park, IL",
+    "serviceArea": [
+      "Orland Park",
+      "Tinley Park",
+      "Palos",
+      "Chicago's south-west suburbs"
+    ],
+    "phone": "(708) 372-6700"
+  },
+  "logo": {
+    "initials": "U",
+    "tagline": "Home Remodeling · Orland Park",
+    "svg": "/assets/logos/underdog-contractor-and-home-remodeling-llc.svg"
+  },
+  "brand": {
+    "primary": "#4a5ec4",
+    "dark": "#15161c",
+    "accent": "#a3b0f2"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Underdog Remodeling",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 3,
+    "profileUrl": "https://www.google.com/maps/place/Underdog+Contractor+%26+Home+Remodeling+LLC/@41.6026335,-87.8506835,12z/data=!4m6!3m5!1s0xa0842560f9dc610f:0x13afcae37f1717e8!8m2!3d41.6026335!4d-87.8506835!16s%2Fg%2F11njmlsjd_?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family-operated · Chicagoland",
+    "headline": "Kitchen, bath and basement remodeling in Orland Park.",
+    "subhead": "Honest pricing, professional service and beautiful results, without the hassle. Tell us about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "30+ years' experience",
+      "Family operated",
+      "Call or text"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Bathroom remodel",
+      "Basement finishing",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Underdog Remodeling assistant. Thinking about a kitchen, bathroom or basement? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Fighting for the little guy.",
+    "body": "Underdog Contractor & Home Remodeling started to give homeowners honest pricing, professional service and beautiful results, without the hassle. It's a local, family-operated company with 30+ years of experience, and homeowners always come first.",
+    "cards": [
+      {
+        "title": "Kitchens",
+        "body": "Cabinets, counters and backsplashes."
+      },
+      {
+        "title": "Bathrooms",
+        "body": "Tile, flooring, lighting and fixtures."
+      },
+      {
+        "title": "Basements",
+        "body": "Living spaces, wet bars and storage."
+      }
+    ],
+    "closing": "Call, text or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't come with a hassle.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for months."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and debris through the house."
+      }
+    ],
+    "bridge": "You need a small, honest crew that starts on time and leaves the place clean."
+  },
+  "solutions": {
+    "headline": "Kitchens, bathrooms and basements.",
+    "services": [
+      {
+        "title": "Kitchen remodeling",
+        "body": "Cabinetry and storage, countertops and backsplashes, lighting, fixtures, flooring and finishes.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom remodeling",
+        "body": "Tile and flooring, lighting and fixtures, and updated layouts, from a refresh to a full makeover.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Basement finishing",
+        "body": "Custom living spaces, bathrooms and wet bars, storage and utility areas, insulation and waterproofing.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Call, text or send details",
+        "body": "Use the form or call (708) 372-6700."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Honest pricing, up front."
+      },
+      {
+        "title": "The work",
+        "body": "Meticulous, professional and on time."
+      },
+      {
+        "title": "Clean finish",
+        "body": "A tidy home at the end of the job."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Chicagoland calls Underdog.",
+    "themes": [
+      {
+        "title": "Honest pricing",
+        "body": "No hassle, no games."
+      },
+      {
+        "title": "30+ years",
+        "body": "Experience you can see in the finish."
+      },
+      {
+        "title": "Small company",
+        "body": "Big results, owner and crew on site."
+      },
+      {
+        "title": "Homeowners first",
+        "body": "Local and family operated."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Jonathan Chapman",
+      "rating": 5,
+      "text": "Underdog helped us with our basement restoration after a summer full of storms led to our basement being flooded twice.  The team started earlier than expected, was extremely professional and the quality of work meticulous.  Everyone from owner to crew were a pleasure to work with, and we love the way our basement turned out.",
+      "date": "2 months ago"
+    },
+    {
+      "author": "Paul Sukowicz",
+      "rating": 5,
+      "text": "We used Underdog to do a family room remodel. Updated two bathrooms and also replaced furnace, air conditioner and a tankless hot water heater. A lot of things to do in all sections of the house! Extremely happy with all of the work! Clean and neat!",
+      "date": "6 months ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to transform your home?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No hassle."
+  },
+  "faq": [
+    {
+      "q": "Is the estimate free?",
+      "a": "Yes. Call, text or send a request for a free estimate."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Orland Park and the Chicagoland area, especially the south-west suburbs."
+    },
+    {
+      "q": "Can you finish a basement after water damage?",
+      "a": "Yes. Basement finishing includes insulation and waterproofing as well as new living space."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Underdog, you get a text and email confirmation, and they follow up to set up your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
