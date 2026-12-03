@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://site-d45exd22d.godaddysites.com (checked 2026-12-04): GoDaddy site on its default builder address (©2025), theme-color orange #eb960c on black and white, logo of a roofer on a roof with a rising sun. 'Expert Roofing and Construction Services for Your Home', 'At New Generation Roofing & Construction, our mission is to provide high-quality roofing and construction services. We are committed to ensuring complete customer satisfaction through our professionalism and attention to detail.' Services listed: 'New Roof and Repairs'. 'What Our Customers Say' heading with no reviews shown. 'reach out for a consultation today and lets make your projects come to life!' Contact: 1807 Devonshire Drive Southeast, Decatur, AL; 256-221-0838 and 256-476-5570; ngeneration166@gmail.com; form asks name, email, phone, attachments; Facebook profile linked.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for the name returns 'New Generation Roofing' in Russellville, AL (different phone 256-908-7942, 1.0 rating; a different business), and Maps searches for 256-221-0838 and 256-476-5570 both return 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: orange #eb960c on black. primary = their orange #eb960c with primaryInk #161616 (7.7:1; white fails on this orange), dark = near-black #161616 (white 18.1:1), accent = their orange (7.7:1 on dark)."
+  },
+  "gap": "The site still lives on GoDaddy's default 'site-d45exd22d' address, its 'What Our Customers Say' section is empty, and there's no Google Business Profile, so a Maps search shows a different New Generation Roofing in Russellville with a 1.0 rating.",
+  "market": "US",
+  "company": {
+    "name": "New Generation Roofing & Construction",
+    "trade": "Roofing and construction",
+    "city": "Decatur, AL",
+    "serviceArea": [
+      "Decatur",
+      "North Alabama"
+    ],
+    "phone": "256-221-0838"
+  },
+  "logo": {
+    "initials": "NG",
+    "tagline": "Roofing & Construction · Decatur",
+    "svg": "/assets/logos/new-generation-roofing-and-construction.svg"
+  },
+  "brand": {
+    "primary": "#eb960c",
+    "dark": "#161616",
+    "accent": "#eb960c",
+    "primaryInk": "#161616"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "New Generation Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Roofing & construction · Decatur, AL",
+    "headline": "Roofing and construction in Decatur.",
+    "subhead": "New roofs, roof repairs and construction work for homes around Decatur, done with professionalism and attention to detail. Tell us what's going on and get an estimate.",
+    "trustLine": [
+      "New roofs & repairs",
+      "Construction work",
+      "Two lines to call"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "New roof",
+      "Inspection",
+      "Construction project"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the New Generation Roofing assistant. Got a leak, an old roof or a construction project? Tell me what's going on and I'll help you get an estimate.",
+  "about": {
+    "headline": "High-quality roofing and construction.",
+    "body": "New Generation Roofing & Construction provides roofing and construction services for homes around Decatur. The mission is simple: quality work, professionalism, attention to detail and customers who are completely satisfied with the job.",
+    "cards": [
+      {
+        "title": "Leaks & damage",
+        "body": "Repairs before it gets worse."
+      },
+      {
+        "title": "Worn-out roofs",
+        "body": "A new roof, done properly."
+      },
+      {
+        "title": "Home projects",
+        "body": "Construction work to bring it to life."
+      }
+    ],
+    "closing": "Call or send a few details for a consultation."
+  },
+  "problems": {
+    "headline": "A roof problem can't wait for a callback.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once the old roof comes off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a roofer who shows up, explains the job and pays attention to the details."
+  },
+  "solutions": {
+    "headline": "Roofs, repairs and construction.",
+    "services": [
+      {
+        "title": "New roofs",
+        "body": "Full roof replacements and new roofs, built with attention to detail.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Roof repairs",
+        "body": "Leaks and storm damage repaired properly, before they turn into bigger problems.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Construction",
+        "body": "Construction work around your home, from consultation to the finished project.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Estimate. Done.",
+    "steps": [
+      {
+        "title": "Tell us what's going on",
+        "body": "Use the form or call 256-221-0838."
+      },
+      {
+        "title": "Consultation",
+        "body": "A look at the roof or the project."
+      },
+      {
+        "title": "Estimate",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The work",
+        "body": "Professional, detail-focused, start to finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Decatur calls New Generation.",
+    "themes": [
+      {
+        "title": "Roofs and more",
+        "body": "Roofing and construction in one call."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "Professional work, done right."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Decatur, Alabama."
+      },
+      {
+        "title": "Easy to reach",
+        "body": "Two phone lines and a quick form."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a leak or a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you do repairs as well as new roofs?",
+      "a": "Yes. New roofs and roof repairs, plus construction work."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Decatur and the surrounding North Alabama area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "Can I send photos of the damage?",
+      "a": "Yes. Attach photos to your request and you'll get a quicker answer."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to New Generation Roofing & Construction, you get a text and email confirmation, and they follow up to set up a consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
