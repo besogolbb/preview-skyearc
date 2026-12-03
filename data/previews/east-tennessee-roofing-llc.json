@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://easttennesseeroofingllc.godaddysites.com (home, about-us, contact-us; checked 2026-12-04): GoDaddy site (©2023), theme-color sage green #adc3ad on black. 'Get a Free Quote!', 'TRUST US WITH YOUR NEXT PROJECT. Here for all your roofing needs!' Services: Perfect Installs ('walk you through the best options ... we'll handle the complete installation'), Reliable Upgrades ('update or upgrade your roofing and gutters ... Book a free consultation to discuss our six different types of roofing composition and environmentally friendly options'), Upkeep & Repair ('Start with a free inspection today!'). About: 'Joshua Smith, Owner. Josh brought together the best in the business ... working and living in East Tennessee lead to a passion for quick, efficient, and transparent repairs to storm damaged homes.' Reviews heading with no reviews. Contact: 'We stay in constant communication with our customers until the job is done. To get a free quote ... just drop us a line.' 124 East Meeting Street, Dandridge, TN 37725; easttnroofing@gmail.com; 865-287-0533; Monday - Sunday 8am-7pm.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'East Tennessee Roofing LLC Dandridge' lists other roofers (Exterior Home Solutions of East Tennessee, Rock Star Roofing, J&J Roofing), and a Maps search for 865-287-0533 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: sage green #adc3ad on black. primary = their sage #adc3ad with primaryInk #161616 (9.6:1; white fails on sage), dark = near-black #161616 (white 18.1:1), accent = sage (9.6:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'East Tennessee Roofing Dandridge' shows three other roofers, and the site's Reviews section is empty.",
+  "market": "US",
+  "company": {
+    "name": "East Tennessee Roofing, LLC",
+    "trade": "Roofing",
+    "city": "Dandridge, TN",
+    "serviceArea": [
+      "Dandridge",
+      "Jefferson County",
+      "East Tennessee"
+    ],
+    "phone": "865-287-0533"
+  },
+  "logo": {
+    "initials": "ET",
+    "tagline": "Roofing · Dandridge, TN",
+    "svg": "/assets/logos/east-tennessee-roofing-llc.svg"
+  },
+  "brand": {
+    "primary": "#adc3ad",
+    "dark": "#161616",
+    "accent": "#adc3ad",
+    "primaryInk": "#161616"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "East Tennessee Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Storm damage & roofing · East Tennessee",
+    "headline": "Roofing in Dandridge.",
+    "subhead": "Roof installs, upgrades and quick, transparent storm-damage repairs for homes across East Tennessee. Tell Josh what's going on and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Free inspections",
+      "Storm damage repairs",
+      "Open 7 days, 8am–7pm"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Storm damage or leak",
+      "New roof",
+      "Upgrade or gutters",
+      "Inspection"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the East Tennessee Roofing assistant. Got storm damage, a leak or an old roof? Tell me what's going on and I'll help you get a free quote.",
+  "about": {
+    "headline": "Quick, efficient, transparent repairs.",
+    "body": "Owner Joshua Smith brought together some of the best in the business to start East Tennessee Roofing. Living and working in East Tennessee gave him a passion for fast, efficient and transparent repairs to storm-damaged homes, alongside complete roof installs and upgrades.",
+    "cards": [
+      {
+        "title": "Storm damage",
+        "body": "Fast, transparent repairs."
+      },
+      {
+        "title": "New roofs",
+        "body": "Six roofing options, explained."
+      },
+      {
+        "title": "Upkeep",
+        "body": "Free inspections before small problems grow."
+      }
+    ],
+    "closing": "Call Josh or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Storm damage can't wait for a callback.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once the old roof comes off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local roofer who's quick, transparent and stays in touch until the job's done."
+  },
+  "solutions": {
+    "headline": "Installs, upgrades and repairs.",
+    "services": [
+      {
+        "title": "Complete installs",
+        "body": "Your roof is your home's main defense. Josh walks you through the options, then handles the complete installation.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Upgrades & gutters",
+        "body": "Six types of roofing composition, environmentally friendly options and gutter upgrades. Start with a free consultation.",
+        "photo": "framing"
+      },
+      {
+        "title": "Storm damage & repair",
+        "body": "Quick, efficient, transparent repairs for storm-damaged roofs, starting with a free inspection.",
+        "photo": "brokentiles"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Quote. Done.",
+    "steps": [
+      {
+        "title": "Tell Josh what's going on",
+        "body": "Use the form or call 865-287-0533."
+      },
+      {
+        "title": "Free inspection",
+        "body": "A look at the roof and your options."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear, transparent price."
+      },
+      {
+        "title": "The work",
+        "body": "Constant communication until it's done."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why East Tennessee calls Josh.",
+    "themes": [
+      {
+        "title": "Storm-damage focus",
+        "body": "Quick, transparent repairs."
+      },
+      {
+        "title": "Options explained",
+        "body": "Six roofing types, including eco-friendly."
+      },
+      {
+        "title": "7 days a week",
+        "body": "Open 8am to 7pm, every day."
+      },
+      {
+        "title": "Stays in touch",
+        "body": "Constant communication until it's done."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got storm damage or an old roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free inspection. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Are inspections and quotes free?",
+      "a": "Yes. East Tennessee Roofing offers a free inspection, a free consultation and a free quote."
+    },
+    {
+      "q": "Do you repair storm damage?",
+      "a": "Yes. Quick, efficient, transparent storm-damage repairs are what Josh is passionate about."
+    },
+    {
+      "q": "What roofing options do you offer?",
+      "a": "Six different types of roofing composition, including environmentally friendly options, plus gutters."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "Monday to Sunday, 8am to 7pm. Call 865-287-0533 or send a request any time."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to East Tennessee Roofing, you get a text and email confirmation, and Josh follows up to set up your free inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
