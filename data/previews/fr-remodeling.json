@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://frremodeling.godaddysites.com (inicio, servicios, comunícate-con-nosotros; checked 2026-12-03): GoDaddy site, entirely in Spanish, grey #5c5c5c with a red roof logo. 'Somos una empresa familiar, dedicada a la construcción y remodelación de casas y comercios desde 2014.' 'Nos especializamos en: baños, cocinas, pintura, reparación de techos o construcción de nuevos también galeras para camiones o su empresa ... También construimos o reparamos cercas de madera o metal.' 'Estamos disponibles las 24hs para EMERGENCIAS.' 'los ESTIMADOS son TOTALMENTE GRATIS', 'Con estimado GRATIS, Sin compromiso'. Servicios: Remodelación ('Remodelamos su casa, o negocio'), Construcción ('techos, cercas, portones'), 'Trabajamos en Houston y sus alrededores.' Contact: Houston, Texas; (713)-505-9385; reyesremodeling@gmail.com; 'Disponibles 24hs para URGENCIAS'; hours 08:00 a.m. – 06:00 p.m.; contact form asks only Nombre and Correo electrónico. The 10% discount and 'garantía' lines are not used.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'F.R. Remodeling Houston TX' shows other Houston remodelers, and a Maps search for (713) 505-9385 returns 'Google Maps can't find'. google = null.",
+    "language": "Preview written in English (US market) from the Spanish site's facts; 'Hablamos español' added because the business presents itself in Spanish.",
+    "brand": "From their own site: red roof logo and grey #5c5c5c. primary = brick red #b3202a (white 6.7:1), dark = charcoal #2b2b2b (white 14.2:1), accent = light red #ff6b6b (5.1:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'F.R. Remodeling Houston' only shows other remodelers, and the site's contact form asks for just a name and email: no phone, no address, no project.",
+  "market": "US",
+  "company": {
+    "name": "F.R. Remodeling",
+    "trade": "Remodeling and construction",
+    "city": "Houston, TX",
+    "serviceArea": [
+      "Houston",
+      "Surrounding areas"
+    ],
+    "phone": "(713) 505-9385"
+  },
+  "logo": {
+    "initials": "FR",
+    "tagline": "Remodeling & Construction · Houston",
+    "svg": "/assets/logos/fr-remodeling.svg"
+  },
+  "brand": {
+    "primary": "#b3202a",
+    "dark": "#2b2b2b",
+    "accent": "#ff6b6b"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "F.R. Remodeling",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned since 2014 · Houston",
+    "headline": "Home remodeling in Houston.",
+    "subhead": "Bathrooms, kitchens, painting, roofs and fences for homes and businesses across Houston. Tell us about your project and get a free estimate, no obligation.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Family-owned since 2014",
+      "24-hour emergencies",
+      "Hablamos español"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom or kitchen",
+      "Roof repair or new roof",
+      "Fence or gate",
+      "Emergency repair"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the F.R. Remodeling assistant (hablamos español). Got a bathroom, kitchen, roof or fence project? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Remodeling your home, the way you want it.",
+    "body": "F.R. Remodeling is a family business that has been building and remodeling homes and businesses in Houston since 2014. Bathrooms, kitchens, painting, roofs, fences and gates, plus truck and business sheds, and they're available 24 hours for emergencies.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Bathrooms, kitchens and painting."
+      },
+      {
+        "title": "Businesses",
+        "body": "Remodels and sheds for trucks or your company."
+      },
+      {
+        "title": "Emergencies",
+        "body": "A broken pipe or a fence down, 24 hours."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't start with a runaround.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Long waits in an emergency",
+        "body": "No help when something breaks at night."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Debris left behind after the job."
+      }
+    ],
+    "bridge": "You need a family crew that answers fast and gives you a straight, free estimate."
+  },
+  "solutions": {
+    "headline": "Remodeling and construction.",
+    "services": [
+      {
+        "title": "Bathrooms & kitchens",
+        "body": "Bathroom and kitchen remodels, plus painting, for homes and businesses, done the way you want.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Roofs",
+        "body": "Roof repairs or a new roof built from scratch.",
+        "photo": "siding"
+      },
+      {
+        "title": "Fences, gates & sheds",
+        "body": "Wood or metal fences and gates built or repaired, plus sheds for trucks or your business.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call (713) 505-9385."
+      },
+      {
+        "title": "Free estimate",
+        "body": "No obligation to hire us."
+      },
+      {
+        "title": "The work",
+        "body": "Your project, built the way you want."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished work together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Houston calls F.R. Remodeling.",
+    "themes": [
+      {
+        "title": "Family-owned",
+        "body": "Building and remodeling since 2014."
+      },
+      {
+        "title": "24-hour emergencies",
+        "body": "Fast action when something breaks."
+      },
+      {
+        "title": "One crew, many trades",
+        "body": "Bathrooms, kitchens, roofs and fences."
+      },
+      {
+        "title": "Free estimates",
+        "body": "No obligation, in English or Spanish."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate with no obligation to hire.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No obligation."
+  },
+  "faq": [
+    {
+      "q": "Are estimates really free?",
+      "a": "Yes. Estimates are completely free, with no obligation to hire F.R. Remodeling."
+    },
+    {
+      "q": "Do you handle emergencies?",
+      "a": "Yes. They're available 24 hours for emergencies, like a broken pipe or a fence that's come down. Call (713) 505-9385."
+    },
+    {
+      "q": "Do you work on businesses too?",
+      "a": "Yes. Homes and businesses, including sheds for trucks or your company."
+    },
+    {
+      "q": "¿Hablan español?",
+      "a": "Sí. Call (713) 505-9385 in English or Spanish."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to F.R. Remodeling, you get a text and email confirmation, and they follow up to set up your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
