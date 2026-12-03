@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://doubleshandymanservicesllc.godaddysites.com (checked 2026-12-04): GoDaddy site (©2026), grey #757171 background, logo 'DOUBLE S HANDYMAN SERVICES, LLC' in red script around a black saw-blade and tools. 'A QUICK SOLUTION TO YOUR EVERYDAY PROBLEM!' 'With over 10 years of experience in the industry ... skilled in a wide range of New Builds, Repairs and Maintenance tasks, including Plumbing, Electrical, Carpentry, Roofing, Pressure Wash, Tree Removal, Lawn Care, Custom Cabinets, Custom Tables, HVAC, Tear Downs, Rebuilds, Concrete Staining and much more.' 'Affordable Pricing ... always provide upfront estimates so you know exactly what to expect.' 'Get a Free Quote!' form (name, email, phone, address, how you heard about us, attachments). 'We stay in constant communication with our customers until the job is done.' Gilmer, Texas; 903-748-8189; doubleshandyman@gmail.com; Mon–Fri 9am–5pm, Sat–Sun by appointment; Facebook page linked. 'Customer Satisfaction Guaranteed' is not used; plumbing, electrical and HVAC are not shown (licensed trades in Texas).",
+    "listing": "Google Maps 'Double S Handyman Services' (2026-12-04, user's Chrome): Contractor, +1 903-748-8189, no reviews yet (the nearby 'Double D Handyman Services' is a different business). google = null.",
+    "brand": "From their own logo: red script and black. primary = brick red #b3202a (white 6.7:1), dark = near-black #1c1c1c (white 17.0:1), accent = light red #ef6a64 (5.6:1 on dark)."
+  },
+  "gap": "The Google listing has no reviews yet and sits right next to 'Double D Handyman Services' with 27, so people searching for Double S in Gilmer may call the wrong handyman.",
+  "market": "US",
+  "company": {
+    "name": "Double S Handyman Services LLC",
+    "trade": "Handyman, carpentry and roofing",
+    "city": "Gilmer, TX",
+    "serviceArea": [
+      "Gilmer",
+      "Upshur County",
+      "East Texas"
+    ],
+    "phone": "903-748-8189"
+  },
+  "logo": {
+    "initials": "SS",
+    "tagline": "Handyman Services · Gilmer, TX",
+    "svg": "/assets/logos/double-s-handyman-services-llc.svg"
+  },
+  "brand": {
+    "primary": "#b3202a",
+    "dark": "#1c1c1c",
+    "accent": "#ef6a64"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Double S Handyman",
+  "google": null,
+  "hero": {
+    "eyebrow": "A quick solution to your everyday problem",
+    "headline": "Handyman services in Gilmer.",
+    "subhead": "Carpentry, roofing, custom cabinets, tear-downs, rebuilds, pressure washing and lawn care across East Texas. Tell us about the job and get a free quote with an upfront estimate.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "10+ years' experience",
+      "Upfront estimates",
+      "Weekends by appointment"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repairs or maintenance",
+      "Carpentry or cabinets",
+      "Roofing",
+      "Yard, pressure wash or tree work"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Double S Handyman assistant. Got repairs, a build or some yard work? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Experienced handyman services.",
+    "body": "Double S Handyman Services LLC has over 10 years of experience with new builds, repairs and maintenance around Gilmer. From carpentry and roofing to custom cabinets and tables, tear-downs, rebuilds and yard work, they keep pricing affordable and always give an upfront estimate.",
+    "cards": [
+      {
+        "title": "Repairs",
+        "body": "The everyday fixes around the house."
+      },
+      {
+        "title": "Builds",
+        "body": "New builds, tear-downs and rebuilds."
+      },
+      {
+        "title": "Outdoors",
+        "body": "Pressure washing, trees and lawns."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Everyday problems shouldn't wait weeks.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Debris left behind after the job."
+      }
+    ],
+    "bridge": "You need one handyman with an upfront estimate who stays in touch until it's done."
+  },
+  "solutions": {
+    "headline": "Carpentry, roofing and more.",
+    "services": [
+      {
+        "title": "Carpentry & custom builds",
+        "body": "Carpentry, custom cabinets and custom tables, plus new builds, tear-downs and rebuilds.",
+        "photo": "door"
+      },
+      {
+        "title": "Roofing & repairs",
+        "body": "Roofing work and the repairs and maintenance that keep your home in shape.",
+        "photo": "siding"
+      },
+      {
+        "title": "Outdoor & property work",
+        "body": "Pressure washing, tree removal, lawn care and concrete staining.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 903-748-8189."
+      },
+      {
+        "title": "Upfront estimate",
+        "body": "You know exactly what to expect."
+      },
+      {
+        "title": "The work",
+        "body": "Constant communication until it's done."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over the job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Gilmer calls Double S.",
+    "themes": [
+      {
+        "title": "10+ years",
+        "body": "Experience across a wide range of jobs."
+      },
+      {
+        "title": "Upfront estimates",
+        "body": "Affordable pricing, no surprises."
+      },
+      {
+        "title": "One call",
+        "body": "Carpentry, roofing, yard work and more."
+      },
+      {
+        "title": "Flexible",
+        "body": "Weekday hours, weekends by appointment."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Send a few details for a free quote, and you'll always get an upfront estimate."
+    },
+    {
+      "q": "What kind of jobs do you take?",
+      "a": "New builds, repairs and maintenance: carpentry, roofing, custom cabinets and tables, tear-downs, rebuilds, pressure washing, tree removal, lawn care and concrete staining."
+    },
+    {
+      "q": "When are you available?",
+      "a": "Monday to Friday, 9am to 5pm, and weekends by appointment."
+    },
+    {
+      "q": "Can I send photos of the job?",
+      "a": "Yes. Attach photos to your request for a quicker quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Double S Handyman Services, you get a text and email confirmation, and they follow up with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
