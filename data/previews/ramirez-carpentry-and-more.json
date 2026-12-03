@@ -1,0 +1,207 @@
+{
+  "_sources": {
+    "website": "https://ramirezcarpentry.wixsite.com/website (home, services, aboutus; checked 2026-12-04): free Wix site (©2018), brown #8a5a40 text, dark plum-brown bands, cream header, red-orange 'RAMIREZ Carpentry and More LLC' logo. Home: 'Integrity, Reliability, Professionalism. We provide Carpentry Services to all the Houston area.' Badges: 'Free Consultation & Quote', '24/7 Support', '12+ Years in Business', 'One-year Warranty' (warranty not used). About: 'Wilfrido Ramirez. My love of the craft started in 2011 while working under my father-in-law ... in 2014 to start my own business, as a way to show the people of Houston the beauty of handcrafted pieces.' Services: custom cabinetry, moulding repair and replacement, door repair and replacement, built-in shelves and drawers, closet renovations, stair parts and repair, siding repair and replacement, fence repairs and installation, soffit and fascia repair, interior wall framing, window repair. Contact: 13134 Verdun Dr, Houston TX 77049; (512) 912-6349; ramirezcarpentryandmore@gmail.com; Facebook and Instagram linked.",
+    "listing": "Google Maps 'Ramirez Carpentry and More LLC' (2026-12-04, user's Chrome): Carpenter, 13134 Verdun Dr, Houston, TX 77049, +1 512-912-6349, 4.9 from 29 reviews. Topic chips: carpentry 6, punctuality 4, efficiency 3, craftsmanship 3, quality of work 3, honesty 3, timely estimates 2, consultative visit 2, pride in work 2, staining 2. Reviews by wanda mcclelland (4 months ago) and Heather Saucier (11 months ago) copied verbatim, both 5 stars.",
+    "brand": "From their own site: brown #8a5a40, dark plum-brown, cream. primary = their brown #8a5a40 (white 5.8:1), dark = plum-brown #3a2224 (white 14.6:1), accent = cream #f0d7b8 (10.5:1 on dark)."
+  },
+  "gap": "With 4.9 from 29 Google reviews praising Wilfrido's craftsmanship, the free Wix site shows none of them, and its contact form is a plain message box with no way to say which of the eleven services you need.",
+  "market": "US",
+  "company": {
+    "name": "Ramirez Carpentry & More",
+    "trade": "Custom carpentry",
+    "city": "Houston, TX",
+    "serviceArea": [
+      "Houston",
+      "Houston area"
+    ],
+    "phone": "(512) 912-6349"
+  },
+  "logo": {
+    "initials": "RC",
+    "tagline": "Carpentry & More · Houston",
+    "svg": "/assets/logos/ramirez-carpentry-and-more.svg"
+  },
+  "brand": {
+    "primary": "#8a5a40",
+    "dark": "#3a2224",
+    "accent": "#f0d7b8"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Ramirez Carpentry",
+  "google": {
+    "rating": 4.9,
+    "reviewCount": 29,
+    "profileUrl": "https://www.google.com/maps/place/Ramirez+Carpentry+and+More+LLC/@29.8280106,-95.1955795,17z/data=!4m6!3m5!1s0x8640a51d3263c659:0xefa0f53c33040162!8m2!3d29.8280106!4d-95.1955795!16s%2Fg%2F11fx7rqdy6?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Handcrafted carpentry since 2014",
+    "headline": "Custom carpentry in Houston.",
+    "subhead": "Custom cabinetry, built-ins, closets, doors, stairs and repairs across the Houston area. Tell Wilfrido about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Free consultation",
+      "24/7 support",
+      "Owner on every job"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Custom cabinetry or built-ins",
+      "Closet renovation",
+      "Doors, windows or stairs",
+      "Siding, fence or repairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Ramirez Carpentry assistant. Thinking about custom cabinets, a closet, new doors or some repairs? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "The beauty of handcrafted pieces.",
+    "body": "Wilfrido Ramirez fell in love with the craft in 2011 working under his father-in-law, and started his own business in 2014 to show Houston the beauty of handcrafted pieces. From custom designs to carving materials, he designs and builds work that brings out the best in your home.",
+    "cards": [
+      {
+        "title": "Custom pieces",
+        "body": "Cabinetry, vanities and entertainment centers."
+      },
+      {
+        "title": "Storage",
+        "body": "Built-ins, drawers and closet renovations."
+      },
+      {
+        "title": "Repairs",
+        "body": "Doors, windows, siding, soffit and fascia."
+      }
+    ],
+    "closing": "Call Wilfrido or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Custom work deserves a real craftsman.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A custom piece that ends up costing double."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "A half-finished closet for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gaps, rough cuts and doors that stick."
+      }
+    ],
+    "bridge": "You need a carpenter who shows up on time, works to perfection and cleans up after."
+  },
+  "solutions": {
+    "headline": "Built-ins, doors and repairs.",
+    "services": [
+      {
+        "title": "Custom cabinetry & built-ins",
+        "body": "Custom cabinetry, built-in shelves and drawers, and closet renovations designed for your space.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Doors, mouldings & stairs",
+        "body": "Door and window repair and replacement, moulding work and stair parts and repair.",
+        "photo": "door"
+      },
+      {
+        "title": "Exterior repairs",
+        "body": "Siding repair and replacement, soffit and fascia repair, fence repairs and installation.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Design. Build. Done.",
+    "steps": [
+      {
+        "title": "Free consultation",
+        "body": "Use the form or call (512) 912-6349."
+      },
+      {
+        "title": "Design & quote",
+        "body": "Your idea, measured and priced."
+      },
+      {
+        "title": "The build",
+        "body": "Handcrafted and installed with care."
+      },
+      {
+        "title": "Clean finish",
+        "body": "The site cleaned up before Wilfrido leaves."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Houston homeowners call Wilfrido.",
+    "themes": [
+      {
+        "title": "Craftsmanship",
+        "body": "Called out again and again in reviews."
+      },
+      {
+        "title": "Punctual",
+        "body": "On time, with timely estimates."
+      },
+      {
+        "title": "Honest",
+        "body": "Integrity, reliability, professionalism."
+      },
+      {
+        "title": "Custom work",
+        "body": "Pieces you can't find in a store."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Heather Saucier",
+      "rating": 5,
+      "text": "I can’t think of a better carpenter than Wilfrido Ramirez. First, he loves his work, and he loves working to perfection. I initially hired him to install French doors, and that job quickly grew to include a specialized bathroom vanity I saw in a magazine, then an oversized entertainment center that I couldn’t find in the retail market. Then, two custom closets! If only I had met him before ordering my kitchen cabinets! Wilfrido is honest, hard working, professional, kind and lovely to work with. I cannot recommend him highly enough.",
+      "date": "11 months ago"
+    },
+    {
+      "author": "wanda mcclelland",
+      "rating": 5,
+      "text": "Absolutely the BEST!!! Thank you so much for taking on such a disastrous project. The Craftsmanship is impressive to say the very least. On time, professional, and amazingly reasonable! Again, thank you so very much! Excellent job.",
+      "date": "4 months ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free consultation. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Is the consultation free?",
+      "a": "Yes. Ramirez Carpentry offers a free consultation and quote."
+    },
+    {
+      "q": "Can you build something I can't find in stores?",
+      "a": "Yes. Custom cabinetry, vanities, entertainment centers and closets are Wilfrido's specialty."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Houston and the surrounding area."
+    },
+    {
+      "q": "Do you do exterior repairs?",
+      "a": "Yes. Siding, soffit and fascia, window repair and fence repairs and installation."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Ramirez Carpentry & More, you get a text and email confirmation, and Wilfrido follows up to set up your free consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
