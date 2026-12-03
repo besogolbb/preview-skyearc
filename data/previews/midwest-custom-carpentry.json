@@ -1,0 +1,202 @@
+{
+  "_sources": {
+    "website": "https://midwestcarpentry85.wixsite.com/midwestcustomcarpent (checked 2026-12-03): free Wix site, navy #162b6f text and mid blue #5570b4 accents. Header: midwestcarpentry85@gmail.com, 517-798-7313. Services listed: Custom Design, Wood Restoration, Furniture Repair, Swimming pool opening, Swimming pool closing (descriptions are Wix template filler). The 'Since 2000' and '100% Satisfaction Guaranteed' lines are template text and are NOT used. Links to Yelp 'midwest-custom-carpentry-fowlerville'. Site has Home, Shop and My Addresses pages and no quote form.",
+    "listing": "Google Maps 'Midwest Custom Carpentry LLC' (2026-12-03, user's Chrome): Carpenter, 323 N Grand St, Fowlerville, MI 48836, +1 810-522-7012, website midwestcarpentry85.wixsite.com, 3.0 from 4 reviews (two 5-star, two 1-star). Owner is 'Joe' / 'Joseph' per reviews and owner replies. Rating not shown on the page (3.0 from 4 would misrepresent a small sample); two complete 5-star reviews used verbatim.",
+    "phone": "Listing phone 810-522-7012 used (site header shows 517-798-7313); confirm which line Joe wants on the page.",
+    "brand": "From their own site: navy #162b6f and mid blue #5570b4. primary = #3f5ca5 (white 6.4:1), dark = their navy #162b6f (white 13.1:1), accent = light blue #a9bdee (7.0:1 on dark)."
+  },
+  "gap": "The free Wix site still has template filler for every service (even pool opening and closing), no quote form, and a different phone number from the Google listing, so a homeowner can't tell what Joe actually does or which number to call.",
+  "market": "US",
+  "company": {
+    "name": "Midwest Custom Carpentry",
+    "trade": "Custom carpentry and wood restoration",
+    "city": "Fowlerville, MI",
+    "serviceArea": [
+      "Fowlerville",
+      "Mid-Michigan"
+    ],
+    "phone": "810-522-7012"
+  },
+  "logo": {
+    "initials": "MC",
+    "tagline": "Custom Carpentry · Fowlerville",
+    "svg": "/assets/logos/midwest-custom-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#3f5ca5",
+    "dark": "#162b6f",
+    "accent": "#a9bdee"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Midwest Custom Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Custom carpentry · Fowlerville, MI",
+    "headline": "Custom carpentry in Fowlerville.",
+    "subhead": "Custom woodwork, wood restoration, furniture repair and remodels for homes around Fowlerville and Mid-Michigan. Tell Joe about your project and get an estimate.",
+    "trustLine": [
+      "Custom design",
+      "Wood restoration",
+      "Remodels & repairs"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Custom carpentry",
+      "Wood restoration",
+      "Furniture repair",
+      "Bathroom or remodel"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Midwest Custom Carpentry assistant. Got a custom piece, a restoration or a remodel in mind? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Custom woodwork, done by hand.",
+    "body": "Midwest Custom Carpentry is Joe's carpentry business in Fowlerville. From custom design work to restoring old wood and repairing furniture, he takes care of the job from the first conversation to the finished piece.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Custom pieces and remodels."
+      },
+      {
+        "title": "Old wood worth saving",
+        "body": "Restoration that brings it back."
+      },
+      {
+        "title": "Favorite furniture",
+        "body": "Repairs that keep it in use."
+      }
+    ],
+    "closing": "Call Joe or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "Good carpentry shouldn't be this hard to find.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No clear number before work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Projects that drag on for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and debris left behind."
+      }
+    ],
+    "bridge": "You need a carpenter who communicates well and treats your home with respect."
+  },
+  "solutions": {
+    "headline": "Custom work, restoration and remodels.",
+    "services": [
+      {
+        "title": "Custom design",
+        "body": "Custom carpentry built for your home and the way you use it.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Wood restoration & furniture repair",
+        "body": "Old wood restored and furniture repaired, so it lasts for years more.",
+        "photo": "deck"
+      },
+      {
+        "title": "Bathroom & home remodels",
+        "body": "Remodeling work, from planning to the finished room.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Joe about the job",
+        "body": "Use the form or call 810-522-7012."
+      },
+      {
+        "title": "Estimate",
+        "body": "A look at the project and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Careful craftsmanship, start to finish."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished work together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Fowlerville homeowners call Joe.",
+    "themes": [
+      {
+        "title": "Good communication",
+        "body": "You know what's happening on your job."
+      },
+      {
+        "title": "Professional",
+        "body": "Respectful of your family and property."
+      },
+      {
+        "title": "Custom work",
+        "body": "Design, restoration and repair."
+      },
+      {
+        "title": "Local",
+        "body": "Based on N Grand St in Fowlerville."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Emily Suzanne",
+      "rating": 5,
+      "text": "we are new to Michigan and did not know who to call for a (bathroom remodel) . Went on Facebook community page and Joe was recommended. Joe Not only did a great job but had good communication skills (Important to me ) and was very professional. Respectful of both my family and our property.",
+      "date": "9 months ago"
+    },
+    {
+      "author": "Chris Thomas",
+      "rating": 5,
+      "text": "Joe did a great job!",
+      "date": "2 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of work do you do?",
+      "a": "Custom carpentry and design, wood restoration, furniture repair and remodels."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Fowlerville and the surrounding Mid-Michigan area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "Can you restore old wood instead of replacing it?",
+      "a": "Often, yes. Send a photo or a few details and Joe will tell you what's possible."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and Joe will send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Midwest Custom Carpentry, you get a text and email confirmation, and Joe follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
