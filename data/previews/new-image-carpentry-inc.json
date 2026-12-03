@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://gonewimage.godaddysites.com (home, services, contact-us; checked 2026-12-03): GoDaddy site titled 'Go New Image', theme-color #133856, links #4884b5 on near-black. Header 'Tim Slaughter / New Image Carpentry inc. cbc1253830'. Home: 'Professional Carpentry & Remodeling', 'When you have come to realize your ready to do some home improvements, make the right choice and leave it to the professionals.' Services page lists only: DOORS, CROWN, CEILINGS, BEAMS, BATHROOMS, KITCHENS. Contact: PO Box 10988, Naples, FL 34101; (239) 289-5503; newimagenaples@gmail.com; Monday - Friday 8am - 6pm, Saturday - Sunday closed; contact form asks Name, Email, Phone, Address.",
+    "listing": "Google Maps 'New Image Carpentry & remodeling' (2026-12-03, user's Chrome): Carpenter, gonewimage.godaddysites.com, +1 239-289-5503, 3.0 from 2 reviews, no hours listed, service area drawn around Cape Coral / North Fort Myers. Reviews: a 5-star from 'Harold Slaughter' (3 years ago, no text, same surname as the owner) and a 1-star with no text (9 years ago). Neither is usable as a verbatim review, and showing 3.0 from 2 would misrepresent the business, so google = null and realReviews = [].",
+    "credential": "'cbc1253830' printed in the site header next to the company name (shown as published; not separately looked up).",
+    "brand": "From their own site: navy theme-color #133856 and link blue #4884b5. primary = deeper link blue #356a98 (white 5.7:1; their #4884b5 is about 4.0:1), dark = their navy #133856 (white 12.2:1), accent = light blue #8cbde4 (6.1:1 on dark)."
+  },
+  "gap": "The Services page is six words (Doors, Crown, Ceilings, Beams, Bathrooms, Kitchens) and the contact form asks for name, email and address but never what the job is, while the Google listing shows 3.0 from 2 reviews and no hours.",
+  "market": "US",
+  "company": {
+    "name": "New Image Carpentry Inc.",
+    "trade": "Carpentry and remodeling",
+    "city": "Naples, FL",
+    "serviceArea": [
+      "Naples",
+      "Cape Coral",
+      "North Fort Myers"
+    ],
+    "phone": "(239) 289-5503",
+    "credential": "License CBC1253830"
+  },
+  "logo": {
+    "initials": "NI",
+    "tagline": "Carpentry & Remodeling · Naples",
+    "svg": "/assets/logos/new-image-carpentry-inc.svg"
+  },
+  "brand": {
+    "primary": "#356a98",
+    "dark": "#133856",
+    "accent": "#8cbde4"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "New Image",
+  "google": null,
+  "hero": {
+    "eyebrow": "Professional carpentry & remodeling · Naples",
+    "headline": "Finish carpentry and remodeling in Naples.",
+    "subhead": "Doors, crown, ceilings, beams, kitchens and bathrooms, done by a licensed contractor. Tell Tim about your project and get an estimate.",
+    "trustLine": [
+      "License CBC1253830",
+      "Kitchens & bathrooms",
+      "Mon–Fri, 8am–6pm"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Doors or crown",
+      "Ceilings or beams",
+      "Kitchen",
+      "Bathroom"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the New Image Carpentry assistant. Thinking about new doors, crown, a ceiling or a kitchen or bath remodel? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Leave it to the professionals.",
+    "body": "When you've decided it's time for some home improvements, make the right choice. New Image Carpentry Inc., run by Tim Slaughter, handles professional carpentry and remodeling, from doors, crown and ceilings to full kitchens and bathrooms.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Trim, doors and room upgrades."
+      },
+      {
+        "title": "Kitchen & bath remodels",
+        "body": "Bigger projects, start to finish."
+      },
+      {
+        "title": "Feature ceilings",
+        "body": "Ceilings and beams that change a room."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "Home improvements shouldn't start with a guessing game.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You ask about a job and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A number that changes once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A remodel that drags on for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gaps in the crown and doors that stick."
+      }
+    ],
+    "bridge": "You need a licensed carpenter who does the detail work right."
+  },
+  "solutions": {
+    "headline": "Finish carpentry, ceilings and remodels.",
+    "services": [
+      {
+        "title": "Doors & crown",
+        "body": "New doors and crown molding, fitted and finished cleanly.",
+        "photo": "door"
+      },
+      {
+        "title": "Ceilings & beams",
+        "body": "Ceiling work and beams that give a room its character.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "body": "Kitchen and bathroom remodeling by a professional carpentry team.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Tim about the job",
+        "body": "Use the form or call (239) 289-5503."
+      },
+      {
+        "title": "Estimate",
+        "body": "A look at the project and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Professional carpentry, done properly."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished work together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Naples homeowners call New Image.",
+    "themes": [
+      {
+        "title": "Licensed",
+        "body": "License CBC1253830."
+      },
+      {
+        "title": "Detail work",
+        "body": "Doors, crown, ceilings and beams."
+      },
+      {
+        "title": "Full remodels",
+        "body": "Kitchens and bathrooms, too."
+      },
+      {
+        "title": "Owner-run",
+        "body": "You deal with Tim directly."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for some home improvements?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of work do you do?",
+      "a": "Doors, crown molding, ceilings, beams, kitchens and bathrooms."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. New Image Carpentry Inc. works under license CBC1253830."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Naples and Southwest Florida, including Cape Coral and North Fort Myers. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "Monday to Friday, 8am to 6pm. Call (239) 289-5503 or send a request any time."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to New Image Carpentry, you get a text and email confirmation, and Tim follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
