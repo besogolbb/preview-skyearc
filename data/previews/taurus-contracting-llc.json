@@ -1,0 +1,200 @@
+{
+  "_sources": {
+    "website": "https://tauruscontractingllc.wixsite.com/mysite (checked 2026-12-04): free Wix site (footer '© 2035 by Taurus Contracting LLC'), orange #ed690e band, black and grey. 'Outstanding service, quality craftsmanship. At Taurus Contracting LLC, we take pride in consistently providing outstanding service and top-notch craftsmanship, assisting you in turning your house into the home you've always dreamed of.' 'As a family-run business since 2019 ... Our dedicated father-daughter team is here to ensure quality in every project, with a strong focus on exceptional customer care.' Services: Remodeling ('Transform Your Home'), Additions ('Expand Your Space'), Decks ('Outdoor Living Enhancement'), Repairs ('Quality Maintenance Services'). HVAC installation is mentioned but not shown (licensed trade). Contact: 804.803.9465, Tauruscontractingllc@gmail.com (the header email link is misspelled 'tauruacontractingllc'), Powhatan, VA; Facebook linked; the only form is a newsletter signup.",
+    "listing": "Google Maps 'Taurus Contracting LLC' (2026-12-04, user's Chrome): Contractor, +1 804-803-9465, tauruscontractingllc.wixsite.com, 5.0 from 1 review, LGBTQ+ friendly, identifies as Asian-owned. Review by KLeonardRN (9 months ago, 5 stars) copied verbatim; owner 'Riche' per the review.",
+    "brand": "From their own site: orange #ed690e, black, grey. primary = deeper orange #bf5009 (white 4.8:1; their #ed690e is about 3.2:1), dark = near-black #141414 (white 18.4:1), accent = light orange #f59a5a (8.5:1 on dark)."
+  },
+  "gap": "The site's only form is a newsletter signup, the header email link is misspelled ('tauruacontractingllc'), and the footer still reads '© 2035', so a homeowner ready to start has no clean way to request a quote.",
+  "market": "US",
+  "company": {
+    "name": "Taurus Contracting LLC",
+    "trade": "Remodeling, decks and outdoor living",
+    "city": "Powhatan, VA",
+    "serviceArea": [
+      "Powhatan",
+      "Richmond area",
+      "Central Virginia"
+    ],
+    "phone": "804-803-9465"
+  },
+  "logo": {
+    "initials": "T",
+    "tagline": "Contracting · Powhatan, VA",
+    "svg": "/assets/logos/taurus-contracting-llc.svg"
+  },
+  "brand": {
+    "primary": "#bf5009",
+    "dark": "#141414",
+    "accent": "#f59a5a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Taurus Contracting",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/Taurus+Contracting+LLC/@37.433708,-77.792413,8z/data=!4m6!3m5!1s0x85587f7934ac0f93:0x592a53a577520c48!8m2!3d37.433708!4d-77.792413!16s%2Fg%2F11msr5y98c?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Father-daughter team since 2019",
+    "headline": "Decks and remodeling in Powhatan.",
+    "subhead": "Remodels, additions, decks, fences, patios and repairs for homes around Powhatan and Central Virginia. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Family run since 2019",
+      "Kept informed every step",
+      "Decks, fences & patios"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck or outdoor living",
+      "Remodel or addition",
+      "Fence, patio or driveway",
+      "Repairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Taurus Contracting assistant. Thinking about a deck, a remodel or some repairs? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Outstanding service, quality craftsmanship.",
+    "body": "Taurus Contracting is a family-run business founded in 2019, with a father-daughter team focused on quality in every project and exceptional customer care. From remodels and additions to decks and repairs, they help turn your house into the home you've always dreamed of.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks, fences and patios."
+      },
+      {
+        "title": "More room",
+        "body": "Additions that expand your space."
+      },
+      {
+        "title": "Upkeep",
+        "body": "Quality repairs and maintenance."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "Your project deserves a contractor who keeps you posted.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built deck through summer."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed work you see every day."
+      }
+    ],
+    "bridge": "You need a family crew that keeps you informed before, during and after the job."
+  },
+  "solutions": {
+    "headline": "Decks, remodels and repairs.",
+    "services": [
+      {
+        "title": "Decks & outdoor living",
+        "body": "New decks, fences, concrete patios and driveways for outdoor living.",
+        "photo": "deck"
+      },
+      {
+        "title": "Remodeling & additions",
+        "body": "Home remodels that transform a room, and additions that expand your space.",
+        "photo": "framing"
+      },
+      {
+        "title": "Repairs & maintenance",
+        "body": "Quality repairs and maintenance to keep your home in top shape.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Plan. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call 804-803-9465."
+      },
+      {
+        "title": "Estimate",
+        "body": "A clear plan and price."
+      },
+      {
+        "title": "The build",
+        "body": "Informed before, during and after."
+      },
+      {
+        "title": "Enjoy it",
+        "body": "A walkthrough of the finished work."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Central Virginia calls Taurus.",
+    "themes": [
+      {
+        "title": "Family run",
+        "body": "A father-daughter team."
+      },
+      {
+        "title": "Communication",
+        "body": "You're informed every step of the way."
+      },
+      {
+        "title": "Craftsmanship",
+        "body": "Detailed work with a personal touch."
+      },
+      {
+        "title": "One crew",
+        "body": "Decks, remodels, additions and repairs."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "KLeonardRN",
+      "rating": 5,
+      "text": "This contractor was wonderful! We added a full 7 foot fence, a concrete patio, and a driveway to our property and we can’t say enough about how much we love our results. Very professional and they made sure we were informed about everything before, during, and after each project. Thanks Riche!",
+      "date": "9 months ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Powhatan and the surrounding Central Virginia area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "Do you build fences and patios as well as decks?",
+      "a": "Yes. Decks, fences, concrete patios and driveways."
+    },
+    {
+      "q": "Can you add a room to my house?",
+      "a": "Yes. Taurus Contracting builds additions as well as remodels."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Taurus Contracting, you get a text and email confirmation, and they follow up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
