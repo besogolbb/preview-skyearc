@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "website": "https://ringersrenovations.godaddysites.com (home, about-us, contact-us; checked 2026-12-04): GoDaddy site (©2024, 'Powered by greenlitdigital.com'), theme-color and buttons #a52a2a, logo 'Ringer's Renovations EST 2022' in red and cream on dark. 'We Want To build a Community of Friendly Neighbors.' 'We vow to stand behind what we do, to take pride in our work, and to give our clients an experience to smile about.' Services: tile (floors, backsplash, showers, tubs), carpentry (cabinetry, trim, custom built-ins incl. built-in cabinets, baby gates, shelving), simple plumbing and simple electrical items, flooring (linoleum, laminate, vinyl, snap planks, tile), kitchens (full kitchen renovation and install, countertops, cabinets), bathrooms (tub install, shower design and install, vanity installs), sheds & workshops, repair and renovations (siding, small roofing, painting), drywall, demolition. About: 'Fair Pricing ... professional skills at a fair price', 'We provide a FREE full consultation ... and provide you with a free quote! Have a renovation/remodeling vision? We can provide you with a free digital or sketched visual!' Contact: form with photo attachments, 'We stay in constant communication with our customers until the job is done', West Columbia, SC; areas served Richland County and Lexington County; (843) 858-5799; Facebook page linked. The 'ONE YEAR GUARANTEE' and code-compliance claims are not used; simple electrical work is not shown (licensed trade).",
+    "listing": "Google Maps 'Ringer's Renovations' (2026-12-04, user's Chrome): Contractor, +1 843-858-5799, godaddysites.com, 5.0 from 4 reviews; topic chips communication 2, pricing 2, work 2. Reviews by Peter Schmolze, Molly Shaw and Bishop Hare copied verbatim (paragraph breaks joined with a space), all 5 stars. Owner 'Blake' and his wife (office manager) per reviews.",
+    "brand": "From their own site and logo: red #a52a2a, cream lettering, dark background. primary = their red #a52a2a (white 7.1:1), dark = warm near-black #1f1616 (white 17.7:1), accent = logo cream #f0d9b5 (12.9:1 on dark)."
+  },
+  "gap": "With 5.0 on Google and reviews praising Blake's pricing and communication, the GoDaddy site shows none of them, and its quote form only asks for name, email and address before the photo upload.",
+  "market": "US",
+  "company": {
+    "name": "Ringer's Renovations",
+    "trade": "Renovations and carpentry",
+    "city": "Irmo, SC",
+    "serviceArea": [
+      "Irmo",
+      "West Columbia",
+      "Richland County",
+      "Lexington County"
+    ],
+    "phone": "(843) 858-5799"
+  },
+  "logo": {
+    "initials": "RR",
+    "tagline": "Renovations · Irmo, SC",
+    "svg": "/assets/logos/ringers-renovations.svg"
+  },
+  "brand": {
+    "primary": "#a52a2a",
+    "dark": "#1f1616",
+    "accent": "#f0d9b5"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Ringer's Renovations",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 4,
+    "profileUrl": "https://www.google.com/maps/place/Ringer%27s+Renovations/@33.9608395,-81.0838459,10z/data=!4m6!3m5!1s0xa088868dbe5b0a7d:0xcf562a24b8aa63c9!8m2!3d33.9608395!4d-81.0838459!16s%2Fg%2F11l2xdc_d7?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Renovations & carpentry · Midlands SC",
+    "headline": "Home renovations in Irmo.",
+    "subhead": "Kitchens, bathrooms, tile, flooring, carpentry and repairs across Richland and Lexington counties. Tell Blake about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Free consultation",
+      "Free sketch of your idea",
+      "Fair pricing"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen or bathroom",
+      "Tile or flooring",
+      "Carpentry or built-ins",
+      "Repairs, siding or decks"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Ringer's Renovations assistant. Got a kitchen, bathroom, flooring or repair project? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "A community of friendly neighbors.",
+    "body": "Ringer's Renovations has been renovating homes around Irmo and West Columbia since 2022. Blake and his team stand behind what they do, take pride in their work, and aim to give every client an experience to smile about.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Kitchens, bathrooms and flooring."
+      },
+      {
+        "title": "Bigger visions",
+        "body": "A free digital or sketched visual first."
+      },
+      {
+        "title": "Repairs",
+        "body": "Siding, drywall, decks and the fix-it list."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A renovation shouldn't leave you guessing.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and debris left behind."
+      }
+    ],
+    "bridge": "You need a crew that prices fairly, keeps you updated and cleans up after the job."
+  },
+  "solutions": {
+    "headline": "Kitchens, baths, tile and carpentry.",
+    "services": [
+      {
+        "title": "Kitchens & bathrooms",
+        "body": "Full kitchen renovations and installs, countertops and cabinets, tub installs, shower design and vanities.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Tile & flooring",
+        "body": "Tile floors, backsplashes and showers, plus laminate, vinyl and snap-plank flooring.",
+        "photo": "tile"
+      },
+      {
+        "title": "Carpentry & repairs",
+        "body": "Cabinetry, trim and custom built-ins, plus siding, drywall, painting, sheds and workshops.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Free consultation",
+        "body": "Use the form or call (843) 858-5799."
+      },
+      {
+        "title": "Free quote & sketch",
+        "body": "A clear price and a visual of your idea."
+      },
+      {
+        "title": "The work",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Clean finish",
+        "body": "The site cleaned up before Blake leaves."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Midlands calls Ringer's.",
+    "themes": [
+      {
+        "title": "Fair pricing",
+        "body": "Called out in their Google reviews."
+      },
+      {
+        "title": "Easy to talk to",
+        "body": "Blake and the office keep you updated."
+      },
+      {
+        "title": "See it first",
+        "body": "A free digital or sketched visual."
+      },
+      {
+        "title": "One crew",
+        "body": "Kitchens, baths, tile, carpentry and repairs."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Peter Schmolze",
+      "rating": 5,
+      "text": "I needed some deck boards replaced, new stairs with a railing and some siding boards replaced. Blake was extremely helpful and friendly in telling me what I needed based off the budget we had. He kept me updated along the way and his prices were very reasonable. Blake finished in a timely manner and made sure to clean up. I highly recommend Ringers and trust him with any home renovation that we are looking to do in the future. UPDATE: I later had him come back and do some scraping, sanding and repainting of the wood siding of my laundry room. He did a great job and I'm very pleased with the work done.",
+      "date": "2 years ago"
+    },
+    {
+      "author": "Molly Shaw",
+      "rating": 5,
+      "text": "I got quotes from multiple people and Blake’s pricing was the most fair. He and his wife (who is the office manager) were incredibly easy to communicate with and I felt confident that we were all on the same page before the project began. It was an added bonus to have someone trustworthy doing the job as I was able to leave the house while it was being completed! We are happy with the upgrade!",
+      "date": "2 years ago"
+    },
+    {
+      "author": "Bishop Hare",
+      "rating": 5,
+      "text": "The team at Ringers is very professional and skilled. They make sure all of the work is done right, and their pricing is very transparent. They communicate well and I am never left guessing what the next step is. All of the work that I have gotten done was on schedule and exactly what I expected. I highly recommend!",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a renovation in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free consultation. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Is the consultation really free?",
+      "a": "Yes. Ringer's offers a free full consultation and a free quote, and can provide a free digital or sketched visual of your idea."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Irmo, West Columbia and Richland and Lexington counties."
+    },
+    {
+      "q": "Can I send photos of the job?",
+      "a": "Yes. For minor repairs, send a request with a few photos and you'll get a quote back."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and Blake will send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Ringer's Renovations, you get a text and email confirmation, and the office follows up to set up your free consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
