@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://wwycacoffice.wixsite.com/homepage (home, about, services; checked 2026-12-03): free Wix site, slate blue #7193a6 header, brown #512b0a and charcoal #2f2f30 text. Header card image: 'Why Woodn't You Call A Carpenter? PTY LTD, CARPENTRY & BUILDING SOLUTIONS', 'Jamie Thompson, Managing Director', 'Penelope Thompson, Office Manager', 'Builder's License: 273356C', 'ABN: 89606476395', email wwycac.office@gmail.com. Home: 'With over 20 years of experience in the carpentry trade, we provide quality services for domestic and commercial purposes. In need of a new deck, a home renovation or any other jobs that you just don't have the time for?', 'All internal and external carpentry // Fix-outs & Framing // Complete refurbishment // Property maintenance // Finish custom carpentry', 'Get a Free Quote', 0402 312 302, 'In need of a carpenter in the Newcastle - Port Stephens area?'. About: 'Personalised Approach ... Book a quote today with our Male or Female consultant.', 'we are a fully insured company'. Services: 'Decks and outdoor living areas, built-in wardrobes and stairs, fix-outs and framing, door and window installations and general maintenance', separate commercial, domestic and general maintenance inquiries (each just 'contact us here').",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for the business name with Newcastle NSW lists other Newcastle carpenters (Eastaway Carpentry, AA Carpentry & Joinery, Rise Above Carpentry ...), and Maps search for 0402312302 returns 'Google Maps can't find'. google = null.",
+    "credential": "Builder's License 273356C as printed in the site's header image (not separately looked up).",
+    "brand": "From their own site: slate blue #7193a6, brown #512b0a, charcoal #2f2f30. primary = deeper slate blue #46687c (white 6.0:1), dark = charcoal #2a2a2b (white 14.3:1), accent = light slate #a9c4d3 (7.9:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for the business shows other Newcastle carpenters, and the site's three 'Inquire Here' buttons (commercial, domestic, maintenance) all lead to the same plain contact page with no quote form.",
+  "market": "AU",
+  "company": {
+    "name": "Why Woodn't You Call A Carpenter?",
+    "trade": "Carpentry and building",
+    "city": "Newcastle, NSW",
+    "serviceArea": [
+      "Newcastle",
+      "Port Stephens"
+    ],
+    "phone": "0402 312 302",
+    "credential": "Builder's Licence 273356C"
+  },
+  "logo": {
+    "initials": "W",
+    "tagline": "Carpentry & Building · Newcastle",
+    "svg": "/assets/logos/why-woodnt-you-call-a-carpenter-pty-ltd.svg"
+  },
+  "brand": {
+    "primary": "#46687c",
+    "dark": "#2a2a2b",
+    "accent": "#a9c4d3"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Why Woodn't You",
+  "google": null,
+  "hero": {
+    "eyebrow": "20+ years in the trade · Newcastle – Port Stephens",
+    "headline": "Carpentry and building in Newcastle.",
+    "subhead": "Decks, outdoor living, built-ins, stairs, fix-outs, framing and refurbishments for homes and businesses. Tell Jamie about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Builder's Licence 273356C",
+      "Fully insured",
+      "Domestic & commercial"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck or outdoor living",
+      "Built-ins, stairs or doors",
+      "Fix-out, framing or refurb",
+      "Maintenance or odd job"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Why Woodn't You Call A Carpenter? assistant. Got a deck, a reno or an odd job you haven't had time for? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Why Woodn't You Call A Carpenter?",
+    "body": "With over 20 years in the carpentry trade, Jamie Thompson's team provides quality carpentry and building solutions for homes and businesses across Newcastle and Port Stephens. Every project and client is different, so you get a personalised approach, and you can book your quote with a male or female consultant.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Decks, renos and the odd jobs."
+      },
+      {
+        "title": "Commercial",
+        "body": "Fit-outs, framing and refurbishments."
+      },
+      {
+        "title": "Property managers",
+        "body": "Ongoing property maintenance."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "That odd job shouldn't sit on the list for months.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ring around and nobody calls back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A reno that keeps getting more expensive."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built deck through summer."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Trim and doors that never sit right."
+      }
+    ],
+    "bridge": "You need a licensed, insured carpenter who takes a personal approach to your job."
+  },
+  "solutions": {
+    "headline": "Internal and external carpentry.",
+    "services": [
+      {
+        "title": "Decks & outdoor living",
+        "body": "New decks and outdoor living areas, built for the Newcastle lifestyle.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fix-outs, framing & refurbishments",
+        "body": "Framing, fix-outs and complete refurbishments for homes and businesses.",
+        "photo": "framing"
+      },
+      {
+        "title": "Built-ins, doors & maintenance",
+        "body": "Built-in wardrobes, stairs, door and window installations, finish custom carpentry and property maintenance.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0402 312 302."
+      },
+      {
+        "title": "Free quote",
+        "body": "With a male or female consultant."
+      },
+      {
+        "title": "The work",
+        "body": "Skilled carpentry with quality materials."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Newcastle calls Why Woodn't You.",
+    "themes": [
+      {
+        "title": "Licensed & insured",
+        "body": "Builder's Licence 273356C, fully insured."
+      },
+      {
+        "title": "20+ years",
+        "body": "Decades in the carpentry trade."
+      },
+      {
+        "title": "Personalised approach",
+        "body": "Every project and client is different."
+      },
+      {
+        "title": "Friendly office",
+        "body": "Penelope keeps the job on track."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job you haven't had time for?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Why Woodn't You Call A Carpenter? holds Builder's Licence 273356C and is fully insured."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Newcastle and Port Stephens."
+    },
+    {
+      "q": "Do you do commercial work?",
+      "a": "Yes. Carpentry and building solutions for domestic and commercial jobs, plus property maintenance."
+    },
+    {
+      "q": "My job isn't listed. Can you still help?",
+      "a": "Probably. Call the friendly office or send a detailed email to talk it through."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to the office, you get a text and email confirmation, and they follow up to book your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
