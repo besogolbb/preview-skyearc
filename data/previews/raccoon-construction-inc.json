@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://raccoonconstruction.wixsite.com/website (checked 2026-12-04): free Wix site, deep indigo #120a32 bars with a blue gradient banner and a 'Raccoon Construction Inc.' badge logo. 'Residential and Commercial General Remodeler', 'Quality Craftsmanship. Professional Service.' 'At Raccoon Construction, we specialize in delivering high quality residential and commercial construction and remodeling services tailored to meet the unique needs of every project ... Our goal is to make every project a seamless experience for our clients from the initial consultation through final completion.' About: 'Precision. Punctuality. Professionalism. Raccoon Construction Inc. is a trusted construction Company serving clients throughout Arkansas ... maintain clear communication throughout the process'. Services: drywall installation & repair, drywall finishing & texture, interior & exterior painting, custom cabinets, cabinet installation, cabinet painting & refinishing, granite countertop installation, gutter installation, roofing services, pressure washing, wood fence construction & installation, floor installation & repair, deck construction, general carpentry, remodeling & property improvements. Contact: Raccoonconstruction2024@gmail.com, (501) 274-2866 or (501) 707-4034; the Facebook button links to a page named 'Mendez Construction Inc'. 'Guaranteed Satisfaction' is not used.",
+    "listing": "Google Maps 'Raccoon Construction Inc.' (2026-12-04, user's Chrome): General contractor, 9200 Chicot Rd, Little Rock, AR 72209, +1 501-274-2866, raccoonconstruction.wixsite.com, 5.0 from 2 reviews. Neither review is used (one ends truncated with '…', the other shares the Mendez surname of the linked Facebook page); rating not shown. google = null.",
+    "brand": "From their own site: deep indigo #120a32 and a bright blue gradient. primary = royal blue #3459c4 (white 6.2:1), dark = their indigo #120a32 (white 19:1), accent = light blue #9db6ff (9.7:1 on dark)."
+  },
+  "gap": "The site's Facebook button goes to a page called 'Mendez Construction Inc', so anyone checking their socials lands on a different company name, and there's no quote form, just two phone numbers and a chat bubble.",
+  "market": "US",
+  "company": {
+    "name": "Raccoon Construction Inc.",
+    "trade": "Remodeling and construction",
+    "city": "Little Rock, AR",
+    "serviceArea": [
+      "Little Rock",
+      "Central Arkansas"
+    ],
+    "phone": "(501) 274-2866"
+  },
+  "logo": {
+    "initials": "RC",
+    "tagline": "Construction · Little Rock",
+    "svg": "/assets/logos/raccoon-construction-inc.svg"
+  },
+  "brand": {
+    "primary": "#3459c4",
+    "dark": "#120a32",
+    "accent": "#9db6ff"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Raccoon Construction",
+  "google": null,
+  "hero": {
+    "eyebrow": "Residential & commercial remodeler · Arkansas",
+    "headline": "Remodeling and construction in Little Rock.",
+    "subhead": "Drywall, painting, cabinets, countertops, floors, roofing, fences and decks for homes and businesses across Arkansas. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Residential & commercial",
+      "Clear communication",
+      "Two lines to call"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Remodel or drywall",
+      "Cabinets or countertops",
+      "Roofing or gutters",
+      "Fence, deck or outdoor"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Raccoon Construction assistant. Thinking about a remodel, new cabinets, a roof or a fence? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Precision. Punctuality. Professionalism.",
+    "body": "Raccoon Construction Inc. serves clients throughout Arkansas with residential and commercial construction and remodeling. From smaller remodels to large-scale construction, every job gets the same precision and dedication, with clear communication from the first consultation to final completion.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Remodels, cabinets and floors."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial remodels and improvements."
+      },
+      {
+        "title": "Outdoors",
+        "body": "Roofing, gutters, fences and decks."
+      }
+    ],
+    "closing": "Call or send a few details to schedule your appointment."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't mean five different contractors.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rough drywall and uneven paint lines."
+      }
+    ],
+    "bridge": "You need one crew that does the details right and keeps you in the loop."
+  },
+  "solutions": {
+    "headline": "Interiors, cabinets and exteriors.",
+    "services": [
+      {
+        "title": "Drywall, painting & floors",
+        "body": "Drywall installation, repair, finishing and texture, interior and exterior painting, and floor installation and repair.",
+        "photo": "door"
+      },
+      {
+        "title": "Cabinets & countertops",
+        "body": "Custom cabinets, cabinet installation, painting and refinishing, and granite countertop installation.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Roofing, fences & decks",
+        "body": "Roofing services, gutter installation, pressure washing, wood fences and deck construction.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Plan. Build. Done.",
+    "steps": [
+      {
+        "title": "Schedule a consultation",
+        "body": "Use the form or call (501) 274-2866."
+      },
+      {
+        "title": "Plan & estimate",
+        "body": "Your goals, scope and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Clear communication throughout."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished project together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Arkansas calls Raccoon Construction.",
+    "themes": [
+      {
+        "title": "Detail-focused",
+        "body": "Precision on every job, big or small."
+      },
+      {
+        "title": "Punctual",
+        "body": "They show up when they say they will."
+      },
+      {
+        "title": "One crew",
+        "body": "Interiors, cabinets, roofing and fences."
+      },
+      {
+        "title": "Homes & businesses",
+        "body": "Residential and commercial projects."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Little Rock and clients throughout Arkansas."
+    },
+    {
+      "q": "Do you install granite countertops?",
+      "a": "Yes. Granite countertop installation, plus custom cabinets and cabinet refinishing."
+    },
+    {
+      "q": "Do you do commercial work?",
+      "a": "Yes. Residential and commercial construction and remodeling."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Raccoon Construction, you get a text and email confirmation, and they follow up to schedule your appointment."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
