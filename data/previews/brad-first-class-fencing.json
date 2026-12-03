@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://sites.google.com/view/brad-first-class-fencing/brisbane (checked 2026-12-03): Google Sites page 'BRADS FIRST CLASS FENCING / BRISBANE', black text on white with a red theme underline, suburb pages for Brisbane, Marsden, Logan City, Canungra, Capalaba, Sunnybank and Willowbank. Services line: 'SWIMMING POOL FENCING SERVICES | COLORBOND FENCING | ALUMINIUM FENCING | STEEL FENCING | WIRE FENCING | TIMBER RETAINING WALLS | COLORBOND FENCING & GATES IN BRISBANE'. Contact: 'Brads First Class Fencing, Fencing Services, Marsden QLD, 4132', Phone 0409 978 786, bradlygittens@gmail.com. No quote form, no photos of work, no reviews.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'Brads First Class Fencing Marsden' and for 0409978786 both return 'Google Maps can't find'. google = null.",
+    "location": "Based in Marsden QLD 4132 (Logan); the sheet says Brisbane. The page uses Brisbane in the headline with Marsden and the listed suburbs in the service area.",
+    "brand": "No brand colours (Google Sites default theme, no logo) and no listing photo to sample: brand omitted, defaults apply."
+  },
+  "gap": "There's no Google Business Profile, and the Google Sites pages are just a list of fence types and a phone number: no photos, no reviews and no way to send Brad the job details for a quote.",
+  "market": "AU",
+  "company": {
+    "name": "Brad's First Class Fencing",
+    "trade": "Fencing",
+    "city": "Brisbane, QLD",
+    "serviceArea": [
+      "Marsden",
+      "Logan City",
+      "Capalaba",
+      "Sunnybank",
+      "Canungra",
+      "Willowbank"
+    ],
+    "phone": "0409 978 786"
+  },
+  "logo": {
+    "initials": "BF",
+    "tagline": "Fencing · Brisbane & Logan",
+    "svg": "/assets/logos/brad-first-class-fencing.svg"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Brad's Fencing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Based in Marsden · Brisbane & Logan",
+    "headline": "Fencing in Brisbane.",
+    "subhead": "Pool, Colorbond, aluminium, steel and wire fencing, gates and timber retaining walls across Brisbane and Logan. Tell Brad about your fence and get a quote.",
+    "trustLine": [
+      "Pool fencing",
+      "Colorbond & gates",
+      "Retaining walls"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pool fencing",
+      "Colorbond fence or gate",
+      "Aluminium, steel or wire",
+      "Timber retaining wall"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Brad's First Class Fencing assistant. Need a pool fence, a new Colorbond fence or a retaining wall? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "First-class fencing, from Marsden.",
+    "body": "Brad's First Class Fencing is based in Marsden and works across Brisbane and Logan, from Capalaba and Sunnybank to Canungra and Willowbank. Pool fencing, Colorbond fences and gates, aluminium, steel and wire fencing, and timber retaining walls.",
+    "cards": [
+      {
+        "title": "Pool owners",
+        "body": "Pool fencing around the yard."
+      },
+      {
+        "title": "Homeowners",
+        "body": "Colorbond fences and gates."
+      },
+      {
+        "title": "Acreage & sloping blocks",
+        "body": "Wire fencing and timber retaining walls."
+      }
+    ],
+    "closing": "Call Brad or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A new fence shouldn't take months to sort out.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the posts go in."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "A pool you can't use while you wait."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Old palings and spoil left behind."
+      }
+    ],
+    "bridge": "You need a fencer who quotes clearly and gets it up properly."
+  },
+  "solutions": {
+    "headline": "Fences, gates and retaining walls.",
+    "services": [
+      {
+        "title": "Pool fencing",
+        "body": "Swimming pool fencing to keep the backyard safe for the kids.",
+        "photo": "fence"
+      },
+      {
+        "title": "Colorbond fencing & gates",
+        "body": "Colorbond fences and matching gates for your boundary or front yard.",
+        "photo": "gate"
+      },
+      {
+        "title": "Wire fencing & retaining walls",
+        "body": "Aluminium, steel and wire fencing, plus timber retaining walls for sloping blocks.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Measure. Quote. Build.",
+    "steps": [
+      {
+        "title": "Tell Brad about the fence",
+        "body": "Use the form or call 0409 978 786."
+      },
+      {
+        "title": "Quote",
+        "body": "Materials, length and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Posts in, panels up, gates hung."
+      },
+      {
+        "title": "Final check",
+        "body": "A walk along the finished fence together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Brisbane and Logan call Brad.",
+    "themes": [
+      {
+        "title": "Every fence type",
+        "body": "Pool, Colorbond, aluminium, steel and wire."
+      },
+      {
+        "title": "Retaining walls too",
+        "body": "Timber walls for sloping blocks."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Marsden, working across Logan and Brisbane."
+      },
+      {
+        "title": "Straight to Brad",
+        "body": "You deal with the bloke doing the work."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for a new fence?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Brisbane and Logan, including Marsden, Logan City, Capalaba, Sunnybank, Canungra and Willowbank."
+    },
+    {
+      "q": "Do you do pool fencing?",
+      "a": "Yes. Swimming pool fencing is one of Brad's main services."
+    },
+    {
+      "q": "Can you build a retaining wall with the fence?",
+      "a": "Yes. Brad builds timber retaining walls as well as fences."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and Brad will send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Brad's First Class Fencing, you get a text and email confirmation, and Brad follows up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
