@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://experiencedhands.wixsite.com/experienced-hands-1 (home, about /blank-1, contact /blank-2, services /blank-3; checked 2026-12-03): free Wix site (©2024), tab title 'Experienced Hands – Handyman & Carpentry in Geelong', orange #ff6b1a text and logo on charcoal #424242. Logo tagline 'Industrial precision with a homely touch'. Home: 'I'm Craig, and I am here to help. I believe every space deserves a personal touch. Whether it's fixing the little things or building something completely new. After spending 25+ years in design and precision manufacturing, I take pride in creating pieces that feel right, look right, and last.' About: career started 'in manufacturing as a pattern and toolmaker, where I learned advanced wood and metal working techniques', '10+ years designing solutions for highly visual environments', 'These days I bring that experience into homes and small businesses across our community. Whether it's a quick repair, a custom built-in, or a stylish upgrade', 'work that looks great, functions perfectly, and lasts for years, without the stress or mystery.' Services: Fix & Maintain (hanging pictures and mirrors, paint updates, fixing holes and damaged areas, deck repairs, flat-pack assembly); Design & Build ('Custom projects with 3D visuals so you can see it before we build it': custom furniture, outdoor bars & kitchens, decking & pergolas, walk-in wardrobes, laundry & pantry fitouts); Enhance & Refresh (hardware updates e.g. door handles, furniture refinishing, paint refresh, cabinetry updates, feature walls, entryway makeovers). Contact: experiencedhands.au@gmail.com, +61 0467759047; form asks name, email, message.",
+    "listing": "Google Maps 'Experienced Hands' (2026-12-03, user's Chrome): Handyman/Handywoman/Handyperson, service area drawn over Geelong and the Bellarine, website listed as chsop4322.wixsite.com (a different Wix address), no phone number ('Add place's phone number'), no photos, no reviews. google = null.",
+    "brand": "From their own site: orange #ff6b1a on charcoal #424242. primary = their orange #ff6b1a with primaryInk #1b1b1b (6.0:1; white on it is only 2.85:1), dark = deeper charcoal #2e2e2e (white 13.6:1), accent = their orange #ff6b1a (4.8:1 on dark)."
+  },
+  "gap": "Craig's Google listing has no phone number, no photos and no reviews, and it points to a different Wix address from his real site, so a Geelong homeowner who finds him on Maps has no way to call.",
+  "market": "AU",
+  "company": {
+    "name": "Experienced Hands",
+    "trade": "Handyman and carpentry",
+    "city": "Geelong, VIC",
+    "serviceArea": [
+      "Geelong",
+      "Bellarine Peninsula"
+    ],
+    "phone": "0467 759 047"
+  },
+  "logo": {
+    "initials": "EH",
+    "tagline": "Handyman & Carpentry · Geelong",
+    "svg": "/assets/logos/experienced-hands.svg"
+  },
+  "brand": {
+    "primary": "#ff6b1a",
+    "dark": "#2e2e2e",
+    "accent": "#ff6b1a",
+    "primaryInk": "#1b1b1b"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Experienced Hands",
+  "google": null,
+  "hero": {
+    "eyebrow": "Industrial precision with a homely touch",
+    "headline": "Handyman and carpentry in Geelong.",
+    "subhead": "Repairs, custom furniture, decks, pergolas and fitouts from a pattern and toolmaker with 25+ years in design and precision manufacturing. Tell Craig about your project and get a quote.",
+    "trustLine": [
+      "25+ years' precision work",
+      "3D designs before we build",
+      "Homes & small businesses"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repair or maintenance",
+      "Custom furniture or fitout",
+      "Deck, pergola or outdoor kitchen",
+      "Refresh or upgrade"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Experienced Hands assistant. Got a repair, a custom build or a deck in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Every space deserves a personal touch.",
+    "body": "Craig started out in manufacturing as a pattern and toolmaker, learning advanced wood and metal working, then spent 10+ years designing solutions for highly visual environments. Now he brings that industrial-level precision into homes and small businesses around Geelong, with a friendly, down-to-earth approach.",
+    "cards": [
+      {
+        "title": "Fix & maintain",
+        "body": "Repairs and reliable help for home or office."
+      },
+      {
+        "title": "Design & build",
+        "body": "Custom projects with 3D visuals first."
+      },
+      {
+        "title": "Enhance & refresh",
+        "body": "Stylish, functional upgrades."
+      }
+    ],
+    "closing": "Call Craig or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Good work shouldn't come with stress or mystery.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No idea what it'll cost until it's done."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a tradie who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Work that doesn't look right or last."
+      }
+    ],
+    "bridge": "You need someone who shows you the plan first and builds it to last."
+  },
+  "solutions": {
+    "headline": "Fix, build and refresh.",
+    "services": [
+      {
+        "title": "Decking, pergolas & outdoor kitchens",
+        "body": "Decks, pergolas and outdoor bars and kitchens, designed in 3D so you can see it before it's built.",
+        "photo": "deck"
+      },
+      {
+        "title": "Custom furniture & fitouts",
+        "body": "Custom furniture, walk-in wardrobes and laundry and pantry fitouts that feel right, look right and last.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Repairs & refreshes",
+        "body": "Hanging pictures and mirrors, patching holes, deck repairs, paint refreshes, hardware and cabinetry updates.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Chat. Design. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell Craig about the job",
+        "body": "Use the form or call 0467 759 047."
+      },
+      {
+        "title": "3D design & quote",
+        "body": "See it before it's built, with a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Precision work with a homely touch."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before Craig packs up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Geelong locals call Craig.",
+    "themes": [
+      {
+        "title": "Precision trained",
+        "body": "A pattern and toolmaker by trade."
+      },
+      {
+        "title": "See it first",
+        "body": "3D visuals before the build starts."
+      },
+      {
+        "title": "Big or small",
+        "body": "From a shelf to an outdoor kitchen."
+      },
+      {
+        "title": "Down to earth",
+        "body": "Friendly, with no stress or mystery."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No stress. No mystery."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Geelong and the Bellarine Peninsula. Tell Craig your suburb when you request a quote."
+    },
+    {
+      "q": "Can I see a design before you build?",
+      "a": "Yes. Custom projects come with 3D visuals so you can see it before it's built."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. From hanging mirrors and patching holes to decks and custom furniture."
+    },
+    {
+      "q": "Do you work for businesses too?",
+      "a": "Yes. Homes and small businesses."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Experienced Hands, you get a text and email confirmation, and Craig follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
