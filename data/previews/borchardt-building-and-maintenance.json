@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://bbmtrent.wixsite.com/my-site-3 (checked 2026-12-03): free Wix one-page site, browser tab still titled 'Home | My Site 3', orange #fa981f headings and buttons on black, teal #015761 accents, round 'BORCHARDT Building Maintenance' badge logo. 'Hi, looking for high-quality building and carpentry services in Adelaide Hills? Borchardt Building and Maintenance is here to help. We're a locally-owned licensed family business that takes great pride in our craftsmanship and attention to detail, offering a range of services from renovations to repairs. We love to bring your ideas to life to create your dream space.' Gallery shows a timber barn door and a house frame. Contact: 'Business Owner/Builder Trent Borchardt', 'BLD - ' (licence number left blank), bbm.trent@gmail.com, Tel 0411043684; Admin Gabrielle Borchardt; message form asks first name, last name, email, message. The site's one testimonial (Deborah S) is not a Google review and is not quoted.",
+    "listing": "Google Maps 'Borchardt Building and Maintenance' (2026-12-03, user's Chrome): Carpenter, +61 411 043 684, bbmtrent.wixsite.com, service area drawn over the Adelaide Hills, no reviews yet. google = null.",
+    "brand": "From their own site: orange #fa981f on black, teal #015761. primary = their orange #fa981f with primaryInk #0b1626 (8.3:1; white on this orange fails), dark = near-black #141414 (white 18.4:1), accent = their orange #fa981f (8.4:1 on dark)."
+  },
+  "gap": "The Google listing has no reviews yet and the site's tab still reads 'My Site 3', with a 'BLD -' licence line left blank and a message form that never asks for a phone number or what the job is.",
+  "market": "AU",
+  "company": {
+    "name": "Borchardt Building & Maintenance",
+    "trade": "Building and carpentry",
+    "city": "Adelaide Hills, SA",
+    "serviceArea": [
+      "Adelaide Hills"
+    ],
+    "phone": "0411 043 684"
+  },
+  "logo": {
+    "initials": "BBM",
+    "tagline": "Building & Maintenance · Adelaide Hills",
+    "svg": "/assets/logos/borchardt-building-and-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#fa981f",
+    "dark": "#141414",
+    "accent": "#fa981f",
+    "primaryInk": "#0b1626"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Borchardt Building",
+  "google": null,
+  "hero": {
+    "eyebrow": "Locally owned family builder · Adelaide Hills",
+    "headline": "Building and carpentry in the Adelaide Hills.",
+    "subhead": "Renovations, carpentry and repairs from a locally owned, licensed family business. Tell Trent about your idea and get a quote.",
+    "trustLine": [
+      "Licensed family business",
+      "Locally owned",
+      "Renovations to repairs"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Renovation",
+      "Carpentry or joinery",
+      "Outdoor living",
+      "Repairs or maintenance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Borchardt Building & Maintenance assistant. Got a renovation, a carpentry job or some repairs in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Bringing your ideas to life.",
+    "body": "Borchardt Building & Maintenance is a locally owned, licensed family business in the Adelaide Hills, run by builder Trent Borchardt with Gabrielle Borchardt on admin. They take great pride in their craftsmanship and attention to detail, from renovations to repairs.",
+    "cards": [
+      {
+        "title": "Renovations",
+        "body": "Create the space you've been picturing."
+      },
+      {
+        "title": "Custom carpentry",
+        "body": "Barn doors and one-off pieces."
+      },
+      {
+        "title": "Repairs & maintenance",
+        "body": "Keeping your home in good shape."
+      }
+    ],
+    "closing": "Call Trent or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A good builder in the Hills shouldn't be hard to reach.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send a message and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A reno that keeps getting more expensive."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-finished room for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed work you can see every day."
+      }
+    ],
+    "bridge": "You need a local builder who cares about the details and stays in touch."
+  },
+  "solutions": {
+    "headline": "Renovations, carpentry and repairs.",
+    "services": [
+      {
+        "title": "Renovations",
+        "body": "Renovations that bring your ideas to life and create your dream space.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Carpentry & custom doors",
+        "body": "Quality carpentry with real attention to detail, from timber barn doors to custom pieces.",
+        "photo": "door"
+      },
+      {
+        "title": "Outdoor living & repairs",
+        "body": "Outdoor entertaining areas, plus the repairs and maintenance around your home.",
+        "photo": "pergola"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell Trent your idea",
+        "body": "Use the form or call 0411 043 684."
+      },
+      {
+        "title": "Quote",
+        "body": "Ideas, options and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Craftsmanship and attention to detail."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Adelaide Hills locals call Borchardt.",
+    "themes": [
+      {
+        "title": "Licensed",
+        "body": "A licensed family building business."
+      },
+      {
+        "title": "Locally owned",
+        "body": "Based in and working across the Hills."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "Real pride in the craftsmanship."
+      },
+      {
+        "title": "Ideas welcome",
+        "body": "Help turning your idea into a plan."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got an idea for your place?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "The Adelaide Hills. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Borchardt Building & Maintenance is a licensed family business, and Trent can send his builder's licence details with your quote."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. Everything from renovations to repairs."
+    },
+    {
+      "q": "Can you help with design ideas?",
+      "a": "Yes. Trent loves bringing your ideas to life and can suggest options for the space."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Borchardt Building & Maintenance, you get a text and email confirmation, and Trent follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
