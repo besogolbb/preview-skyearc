@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://arriagaroofingllc.godaddysites.com (home, services, about-us; checked 2026-12-04): GoDaddy roofing template (©2020), theme-color slate #858e94 with blue-grey #455a64 buttons. Business-specific text: 'Over 10 years of experience! Call today to get a quote!', '10+ YEARS OF QUALITY EXPERIENCE! HABLAMOS ESPAÑOL!', services page 'As specialists in residential and commercial roofing services ... Whether you have a new construction project or it is time for repairs', 'We provide a full consultation to explain your available options', 'we'll be in contact through the whole project', 'Book a free consultation', 'Start with a free inspection today!'. About: 'With more than 10 years of experience ... Call us today for a quote!' Reviews heading empty. Contact: 6148050461, WhatsApp wa.me/16148050461, arriagaroofing77@gmail.com; form asks name and email only. Template-only specifics ('six different types of roofing composition') and 'Satisfaction Guaranteed' are not used.",
+    "listing": "Google Maps 'Arriaga Roofing' (2026-12-04, user's Chrome): Roofing contractor, +1 614-805-0461, godaddysites.com, no reviews yet, service area drawn from Delaware down to Lancaster around Columbus. google = null.",
+    "brand": "From their own site: slate #858e94 and blue-grey #455a64. primary = their blue-grey #455a64 (white 7.2:1), dark = deep slate #1c262b (white 15.4:1), accent = pale slate #b7c7d0 (8.9:1 on dark)."
+  },
+  "gap": "The Google listing has no reviews yet and links to a generic 'godaddysites.com' address, the site's Reviews section is empty, and the contact form only asks for a name and email.",
+  "market": "US",
+  "company": {
+    "name": "Arriaga Roofing LLC",
+    "trade": "Roofing and gutters",
+    "city": "Columbus, OH",
+    "serviceArea": [
+      "Columbus",
+      "Delaware",
+      "Lancaster",
+      "Central Ohio"
+    ],
+    "phone": "614-805-0461"
+  },
+  "logo": {
+    "initials": "A",
+    "tagline": "Roofing · Columbus, OH",
+    "svg": "/assets/logos/arriaga-roofing-llc.svg"
+  },
+  "brand": {
+    "primary": "#455a64",
+    "dark": "#1c262b",
+    "accent": "#b7c7d0"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Arriaga Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "10+ years · Hablamos español",
+    "headline": "Roofing in Columbus.",
+    "subhead": "Roof installs, repairs, upgrades and gutters for homes and businesses across Central Ohio. Tell us what's going on and get a free inspection.",
+    "primaryCta": "Get a free inspection",
+    "trustLine": [
+      "10+ years' experience",
+      "Hablamos español",
+      "WhatsApp friendly"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "New roof",
+      "Gutters or upgrade",
+      "Inspection"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Arriaga Roofing assistant (hablamos español). Got a leak, an old roof or gutters that need work? Tell me what's going on and I'll help you book a free inspection.",
+  "about": {
+    "headline": "Knowledgeable roofing professionals.",
+    "body": "Arriaga Roofing has more than 10 years of experience with residential and commercial roofing around Columbus. Whether it's new construction or time for repairs, they explain your options in a full consultation and stay in contact through the whole project, in English or Spanish.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, replacements and gutters."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial roofing services."
+      },
+      {
+        "title": "New construction",
+        "body": "Roofs for new builds."
+      }
+    ],
+    "closing": "Call, WhatsApp or send a few details for a free inspection."
+  },
+  "problems": {
+    "headline": "A roof problem can't wait for a callback.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once the old roof comes off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need an experienced roofer who explains your options and stays in touch."
+  },
+  "solutions": {
+    "headline": "Installs, repairs and gutters.",
+    "services": [
+      {
+        "title": "Roof installs",
+        "body": "Complete roof installations for homes, businesses and new construction, after a full consultation on your options.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Repairs & upkeep",
+        "body": "Leaks and wear repaired before they cause bigger problems. Start with a free inspection.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Upgrades & gutters",
+        "body": "Roofing and gutter upgrades, with a free consultation first.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Quote. Done.",
+    "steps": [
+      {
+        "title": "Tell us what's going on",
+        "body": "Use the form, call or WhatsApp 614-805-0461."
+      },
+      {
+        "title": "Free inspection",
+        "body": "A look at the roof and your options."
+      },
+      {
+        "title": "Quote",
+        "body": "A clear plan that fits your needs."
+      },
+      {
+        "title": "The work",
+        "body": "In contact through the whole project."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Columbus calls Arriaga.",
+    "themes": [
+      {
+        "title": "10+ years",
+        "body": "Knowledgeable, experienced crew."
+      },
+      {
+        "title": "Bilingual",
+        "body": "Hablamos español."
+      },
+      {
+        "title": "Homes & businesses",
+        "body": "Residential and commercial roofing."
+      },
+      {
+        "title": "Easy to reach",
+        "body": "Call, text or WhatsApp."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a leak or an old roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "cta": "Get a free inspection",
+    "microcopy": "Free inspection. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Is the inspection free?",
+      "a": "Yes. Arriaga Roofing offers a free inspection and a free consultation."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Columbus and Central Ohio, from Delaware down to Lancaster."
+    },
+    {
+      "q": "¿Hablan español?",
+      "a": "Sí. Call or WhatsApp 614-805-0461."
+    },
+    {
+      "q": "Do you do commercial roofs?",
+      "a": "Yes. Residential and commercial roofing, including new construction."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Arriaga Roofing, you get a text and email confirmation, and they follow up to book your free inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
