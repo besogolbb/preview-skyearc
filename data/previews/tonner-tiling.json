@@ -1,0 +1,211 @@
+{
+  "_sources": {
+    "website": "https://awindsa.wixsite.com/tonner-tiling now redirects to https://www.tonnertiling.com/ (own domain, Wix; checked 2026-12-04). Black site with lime-green 'TONNER TILING' wordmark; pages Home, Gallery, Book a Quote. Title 'Bathroom Renovations South East Melbourne | Affordable Bathroom, Pool, and Kitchen Tiling Services'. 'Wide Variety of Tiling Services. Excellence In Full Bathroom Renovations.' About: 'Hi I'm Harry! I provide top-quality tiling, waterproofing and renovation services for bathrooms, pools, balconies, and kitchens across South East Melbourne. Where others in the industry exclusively offer tiling services, I can provide full bathroom renovations. I take great pride in my work, and ensure every job is completed with meticulous detail ... Reach out, and I'll arrange to provide you with a quote.' Sheet also lists harryhawthorn01@gmail.com and Instagram @tonner_tiling.",
+    "listing": "Google Maps 'Tonner Tiling' (2026-12-04, user's Chrome): Tile contractor, +61 473 151 131, tonnertiling.com, 5.0 from 6 reviews; chips house renovation 2, tile work installation 2, honest 2. Reviews by Caleb Watkins (a month ago), Marcus Begg (2 years ago) and Rory Runch (10 months ago) copied verbatim, all 5 stars.",
+    "brand": "From their own site: lime green on black. primary = lime #5fe03a with primaryInk #0d0d0d (11.3:1; white fails on lime), dark = near-black #0d0d0d (white 19.4:1), accent = lime (11.3:1 on dark)."
+  },
+  "gap": "Harry's site has moved to tonnertiling.com, but the home page is two headings and an About blurb, with none of his six 5-star Google reviews and no prices or services list; the quote request sits on a separate page.",
+  "market": "AU",
+  "company": {
+    "name": "Tonner Tiling",
+    "trade": "Tiling and bathroom renovations",
+    "city": "South East Melbourne, VIC",
+    "serviceArea": [
+      "South East Melbourne"
+    ],
+    "phone": "0473 151 131"
+  },
+  "logo": {
+    "initials": "TT",
+    "tagline": "Tiling & Bathrooms · SE Melbourne",
+    "svg": "/assets/logos/tonner-tiling.svg"
+  },
+  "brand": {
+    "primary": "#5fe03a",
+    "dark": "#0d0d0d",
+    "accent": "#5fe03a",
+    "primaryInk": "#0d0d0d"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Tonner Tiling",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 6,
+    "profileUrl": "https://www.google.com/maps/place/Tonner+Tiling/@-38.1647777,145.0409331,10z/data=!4m6!3m5!1s0x346e670f9df309b:0xd8ae5f64400aa0d4!8m2!3d-38.1647778!4d145.0409331!16s%2Fg%2F11lthlgrww?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Tiling & full bathroom renovations",
+    "headline": "Tiling and bathroom renovations in South East Melbourne.",
+    "subhead": "Tiling, waterproofing and full bathroom renovations, plus pools, balconies and kitchens, finished with meticulous detail. Tell Harry about your job and get a quote.",
+    "trustLine": [
+      "Full bathroom renos",
+      "Waterproofing",
+      "Honest, per his reviews"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Full bathroom renovation",
+      "Bathroom or kitchen tiling",
+      "Pool or balcony tiling",
+      "Tile repair"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Tonner Tiling assistant. Got a bathroom reno, some tiling or a repair? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "More than just tiling.",
+    "body": "Harry runs Tonner Tiling, providing tiling, waterproofing and renovation work for bathrooms, pools, balconies and kitchens across South East Melbourne. Where many tilers only tile, Harry can take on the full bathroom renovation, and he takes real pride in a meticulous finish.",
+    "cards": [
+      {
+        "title": "Bathrooms",
+        "body": "Full renovations, start to finish."
+      },
+      {
+        "title": "Kitchens & laundries",
+        "body": "Splashbacks and floors."
+      },
+      {
+        "title": "Outdoors",
+        "body": "Pools and balconies."
+      }
+    ],
+    "closing": "Call Harry or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A bathroom reno shouldn't mean juggling three trades.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send photos and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A tiling quote that doubles mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A bathroom out of action for weeks."
+      },
+      {
+        "title": "Uneven tiles & sloppy grout",
+        "body": "Lippage, gaps and leaks you find later."
+      }
+    ],
+    "bridge": "You need one honest tiler who can waterproof, tile and finish the whole room."
+  },
+  "solutions": {
+    "headline": "Tiling, waterproofing and renovations.",
+    "services": [
+      {
+        "title": "Full bathroom renovations",
+        "body": "The whole bathroom handled, from waterproofing to the last tile.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Bathroom & kitchen tiling",
+        "body": "Floor and wall tiles for bathrooms, ensuites and kitchens, laid with meticulous detail.",
+        "photo": "tile"
+      },
+      {
+        "title": "Pools, balconies & repairs",
+        "body": "Pool and balcony tiling, plus quick repairs to damaged tiles.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Tile. Done.",
+    "steps": [
+      {
+        "title": "Tell Harry about the job",
+        "body": "Use the form or call 0473 151 131."
+      },
+      {
+        "title": "Quote",
+        "body": "A look at the space and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Waterproofed and tiled with care."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over the finish with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why South East Melbourne calls Harry.",
+    "themes": [
+      {
+        "title": "Honest",
+        "body": "Called out in his Google reviews."
+      },
+      {
+        "title": "Full renos",
+        "body": "Not just tiling: the whole bathroom."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "A finish you'll love."
+      },
+      {
+        "title": "Nothing too hard",
+        "body": "From quick repairs to full re-tiles."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Caleb Watkins",
+      "rating": 5,
+      "text": "Harry has done all the tiling in our house renovation including kitchen and bathrooms. His work is very professional and he is a very honest person who has a great attention to detail, i would highly recommend Harry! 10/10",
+      "date": "a month ago"
+    },
+    {
+      "author": "Rory Runch",
+      "rating": 5,
+      "text": "I had Harry come out to complete a quick repair job on our bathroom tiles. Couldn’t be happier with the job, his attitude and the cost. Wouldn’t hesitate contacting him when we need a full re-tile",
+      "date": "10 months ago"
+    },
+    {
+      "author": "Marcus Begg",
+      "rating": 5,
+      "text": "I liked Harrys professional approach and nothing was too hard. Harry is also very honest which is getting harder to find. I would not hesitate in recommending Harry for tiling services. Keep up the great work",
+      "date": "2 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for the bathroom you've always wanted?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you do full bathroom renovations?",
+      "a": "Yes. Harry offers full bathroom renovations, not just tiling."
+    },
+    {
+      "q": "Do you waterproof?",
+      "a": "Yes. Tiling and waterproofing for bathrooms, pools, balconies and kitchens."
+    },
+    {
+      "q": "Will you take on a small repair?",
+      "a": "Yes. Quick tile repairs as well as full re-tiles."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "South East Melbourne. Tell Harry your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Tonner Tiling, you get a text and email confirmation, and Harry follows up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
