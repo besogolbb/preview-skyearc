@@ -1,0 +1,187 @@
+{
+  "_sources": {
+    "website": "https://immortalprojectsptyltd.godaddysites.com (checked 2026-12-04): GoDaddy site (©2022), white with slate-blue text #62798c / #7b98b0 and theme-color pale sky #d6ebfd, script wordmark 'Immortal Projects Pty Ltd' and a house-and-scaffold graphic. Tagline 'Turing dreams into reality' [sic]. 'A professional fair and trustworthy team who are well managed in order to provide exceptional quality and durability.' What We Do: bathroom renovations, kitchen renovations, home renovations, designed decking/landscaping, granny flats, house extensions, remedial residential projects, concreting (driveways & pathways). 'We are easy to work with and love to hear your opinions. We care about your dreams and we turn them into reality.' Location: Sydney NSW; info.immortalprojects@gmail.com; 0406006544.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Immortal Projects Pty Ltd Sydney' lists other builders (Engage Construction, Action Plans, Mitroteam Projects, INFINITY PROJECTS AUS), and a Maps search for 0406006544 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: slate blue #62798c / #7b98b0, pale sky #d6ebfd. primary = deeper slate #4a6478 (white 6.1:1), dark = slate navy #17222c (white 16.3:1), accent = light sky #a9cbe8 (9.6:1 on dark)."
+  },
+  "gap": "The home page tagline reads 'Turing dreams into reality', there's no Google Business Profile, and the only way to get in touch is an email address and a mobile number, with no Sydney suburbs listed.",
+  "market": "AU",
+  "company": {
+    "name": "Immortal Projects Pty Ltd",
+    "trade": "Renovations and extensions",
+    "city": "Sydney, NSW",
+    "serviceArea": [
+      "Sydney"
+    ],
+    "phone": "0406 006 544"
+  },
+  "logo": {
+    "initials": "IP",
+    "tagline": "Renovations & Extensions · Sydney",
+    "svg": "/assets/logos/immortal-projects-pty-ltd.svg"
+  },
+  "brand": {
+    "primary": "#4a6478",
+    "dark": "#17222c",
+    "accent": "#a9cbe8"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Immortal Projects",
+  "google": null,
+  "hero": {
+    "eyebrow": "Renovations, extensions & granny flats · Sydney",
+    "headline": "Kitchen and bathroom renovations in Sydney.",
+    "subhead": "Bathrooms, kitchens, home renovations, extensions, granny flats, decking and concreting, built by a well-managed, trustworthy team. Tell us about your project and get a quote.",
+    "trustLine": [
+      "Fair & trustworthy",
+      "Granny flats & extensions",
+      "Decks & concreting"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom or kitchen",
+      "Extension or granny flat",
+      "Decking or landscaping",
+      "Concreting or remedial"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Immortal Projects assistant. Thinking about a new bathroom, kitchen, extension or granny flat? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Turning dreams into reality.",
+    "body": "Immortal Projects is a professional, fair and trustworthy Sydney team, well managed to deliver exceptional quality and durability. They're easy to work with, love hearing your ideas, and handle everything from bathrooms and kitchens to extensions and granny flats.",
+    "cards": [
+      {
+        "title": "Renovators",
+        "body": "Bathrooms, kitchens and whole homes."
+      },
+      {
+        "title": "Growing families",
+        "body": "Extensions and granny flats."
+      },
+      {
+        "title": "Outdoors",
+        "body": "Decking, landscaping and concreting."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A big renovation needs a well-run team.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send plans and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Variations that blow out the budget."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "An extension that drags on for months."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Work that doesn't last."
+      }
+    ],
+    "bridge": "You need a fair, well-managed team that builds for quality and durability."
+  },
+  "solutions": {
+    "headline": "Renovations, extensions and outdoors.",
+    "services": [
+      {
+        "title": "Bathroom & kitchen renovations",
+        "body": "Bathroom, kitchen and full home renovations built for quality and durability.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Extensions & granny flats",
+        "body": "House extensions, granny flats and remedial residential projects.",
+        "photo": "framing"
+      },
+      {
+        "title": "Decking, landscaping & concreting",
+        "body": "Designed decking and landscaping, plus concrete driveways and pathways.",
+        "photo": "driveway"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Talk. Plan. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell us your idea",
+        "body": "Use the form or call 0406 006 544."
+      },
+      {
+        "title": "Plan & quote",
+        "body": "Your opinions heard, a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "A well-managed team on site."
+      },
+      {
+        "title": "Handover",
+        "body": "A walkthrough of the finished project."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sydney homeowners call Immortal Projects.",
+    "themes": [
+      {
+        "title": "Fair & trustworthy",
+        "body": "Professional and easy to work with."
+      },
+      {
+        "title": "Well managed",
+        "body": "Organised for quality and durability."
+      },
+      {
+        "title": "Big or small",
+        "body": "From a bathroom to a granny flat."
+      },
+      {
+        "title": "Your ideas first",
+        "body": "They love hearing your opinions."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to turn your dream into reality?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you build granny flats?",
+      "a": "Yes. Granny flats and house extensions, as well as renovations."
+    },
+    {
+      "q": "Can you do the deck and driveway too?",
+      "a": "Yes. Designed decking, landscaping and concrete driveways and pathways."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Sydney. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the licence details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Immortal Projects, you get a text and email confirmation, and they follow up to talk through your project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
