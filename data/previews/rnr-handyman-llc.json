@@ -1,0 +1,196 @@
+{
+  "_sources": {
+    "website": "https://randrkilgore.wixsite.com/rnrhandyman (checked 2026-12-04): free Wix site (©2020), brushed-metal background, logo 'RnR Handyman' with gold stars, 'PO Box 74, Deep Run, NC 28525, (252) 626-5925'. 'Household Repairs / Replacements / Installs. In and around the Jacksonville, NC-Havelock, NC Areas'. Services: Shiplap / Tiling ('update your walls or backsplash with shiplap or tiling'), Power Washing ('power wash your home and/or driveway and repair small driveway cracks'), Painting / Drywall ('professionally experienced in painting and drywall repair'), Home Services ('scheduled replacement of filters and hard to reach light bulbs'), Help! ('can complete just about any home service project'). About: 'RnR Handyman, LLC is a family owned and operated service company located in the mid-eastern North Carolina area, specializing in various household and property maintenance tasks with over 28 years of maintenance experience.' Counties covered: Onslow, Jones, Carteret, Craven, Lenoir. Rnrhandyman94@gmail.com; Facebook linked.",
+    "listing": "Google Maps 'RnR Handyman, LLC' (2026-12-04, user's Chrome): Handyman, +1 252-626-5925, randrkilgore.wixsite.com, 5.0 from 3 reviews, service area drawn over eastern North Carolina. Review by Lora Friedrick (6 years ago, 5 stars) copied verbatim. Owner 'Robert' and office manager 'René' per reviews. Jonathan Conner's 5-star review is too long for a card and not used.",
+    "brand": "No usable brand colours (brushed-metal template, gold stars in the logo, multicoloured service icons) and no distinct listing palette: brand omitted, defaults apply; the default amber accent echoes their gold stars."
+  },
+  "gap": "The 2020 Wix site's only form is a newsletter sign-up for 'sales/specials', so there's no way to send RnR the details of a job, even though their three Google reviews are all 5 stars.",
+  "market": "US",
+  "company": {
+    "name": "RnR Handyman, LLC",
+    "trade": "Handyman and home repairs",
+    "city": "Jacksonville, NC",
+    "serviceArea": [
+      "Jacksonville",
+      "Havelock",
+      "Onslow County",
+      "Jones, Carteret, Craven and Lenoir counties"
+    ],
+    "phone": "(252) 626-5925"
+  },
+  "logo": {
+    "initials": "RnR",
+    "tagline": "Handyman · Eastern NC",
+    "svg": "/assets/logos/rnr-handyman-llc.svg"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "RnR Handyman",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 3,
+    "profileUrl": "https://www.google.com/maps/place/RnR+Handyman,+LLC/@34.8963385,-77.301198,10z/data=!4m6!3m5!1s0x89a91d5da6d2553b:0x4b350a1caed1e28c!8m2!3d34.8963384!4d-77.301198!16s%2Fg%2F11jg1s10wr?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family owned · Jacksonville to Havelock",
+    "headline": "Handyman services in Jacksonville.",
+    "subhead": "Household repairs, replacements and installs: shiplap and tile, painting and drywall, power washing and the small jobs on your list. Tell Robert what needs doing and get an estimate.",
+    "trustLine": [
+      "28+ years' experience",
+      "Family owned",
+      "5 counties covered"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Shiplap or tiling",
+      "Painting or drywall",
+      "Power washing",
+      "Repairs or home services"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the RnR Handyman assistant. Need a backsplash, some painting, power washing or a repair? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Family owned, 28 years of experience.",
+    "body": "RnR Handyman, LLC is a family-owned and operated service company in mid-eastern North Carolina, with over 28 years of maintenance experience. Robert and the team handle household repairs, replacements and installs, and René in the office keeps every job on track.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Backsplashes, walls and the fix-it list."
+      },
+      {
+        "title": "Curb appeal",
+        "body": "Power washing for homes and driveways."
+      },
+      {
+        "title": "Upkeep",
+        "body": "Filters and hard-to-reach bulbs on a schedule."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "The small jobs deserve a reliable crew too.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Patches and paint lines you can still see."
+      }
+    ],
+    "bridge": "You need a family crew that keeps you in the loop and pays attention to detail."
+  },
+  "solutions": {
+    "headline": "Walls, tile, power washing and repairs.",
+    "services": [
+      {
+        "title": "Shiplap & tiling",
+        "body": "Update your walls or backsplash with shiplap or tile, finished with great detail.",
+        "photo": "tile"
+      },
+      {
+        "title": "Painting & drywall",
+        "body": "Professional painting and drywall repair for your next project.",
+        "photo": "door"
+      },
+      {
+        "title": "Power washing & home services",
+        "body": "Power washing for your home and driveway, small driveway crack repair, and scheduled filter and light bulb changes.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us what needs doing",
+        "body": "Use the form or call (252) 626-5925."
+      },
+      {
+        "title": "Estimate",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The work",
+        "body": "Kept in the loop as the job progresses."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over the finished job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why eastern NC calls RnR.",
+    "themes": [
+      {
+        "title": "28+ years",
+        "body": "Household and property maintenance experience."
+      },
+      {
+        "title": "Family owned",
+        "body": "Friendly, knowledgeable and local."
+      },
+      {
+        "title": "Attention to detail",
+        "body": "Work that comes out the way you wanted."
+      },
+      {
+        "title": "Wide coverage",
+        "body": "Onslow, Jones, Carteret, Craven and Lenoir."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Lora Friedrick",
+      "rating": 5,
+      "text": "We had our house power washed and backsplash Ed replaced.  The work was done with great detail and came out amazing.   Robert was knowledgeable and friendly, and went above and beyond to make sure we got what we wanted!  Highly recommend!  We will definitely use their service again!",
+      "date": "6 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No job too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Jacksonville to Havelock, across Onslow, Jones, Carteret, Craven and Lenoir counties."
+    },
+    {
+      "q": "Can you redo my backsplash?",
+      "a": "Yes. RnR updates walls and backsplashes with shiplap or tile."
+    },
+    {
+      "q": "Do you power wash driveways?",
+      "a": "Yes. Homes and driveways, plus small driveway crack repair."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to RnR Handyman, you get a text and email confirmation, and the office follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
