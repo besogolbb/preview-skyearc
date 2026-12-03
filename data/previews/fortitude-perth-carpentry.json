@@ -1,0 +1,195 @@
+{
+  "_sources": {
+    "website": "https://fortitudebuilding.wixsite.com/fortitude (carpentry-and-maintenance, about, decking-and-pergolas, fencing; checked 2026-12-03): free Wix site, logo 'FORTITUDE Fencing & Carpentry Pty Ltd' with a red #ed1c24 F block on white and black text. Tagline 'carpentry - fencing - renovations - decking and more'. About: 'We are Western Australian owned and opperated. Fortitude was started in 2012 by two perth carpenters, Shane Byrne and Jarryd England. We are an aussie and irish team ... we want to bring quality and reliability back into perth carpentry. Between us, we have over 21 years experience in both residential and commercial work', 'hardwork, classic craftsmanship and customer service. Our main advertising is word-of-mouth', 'fair pricing and quality work', 'Contact us now to organise a free quote *' (asterisked, so the preview says 'quote' only). Carpentry & maintenance: roofing and reroofing, skirting, doors, timber flooring, outdoor living, tongue and groove lining, attic ladders and loft conversions, pergolas and patios, stairs, cladding, vermin battens, pool pump screens, custom chicken coops, screening. Decking & pergolas: small space, large scale (eco deck), pool-side decking, tongue and groove. Fencing: pool fencing (including glass), Colorbond, picket, horizontal slat, custom gates incl. driveway gates; 'all work by fortitude will be undertaken by qualified carpenters'. Contact: fortitudeperth@gmail.com, Shane 0404 637 223.",
+    "listing": "Google Maps 'Fortitude Fencing and Carpentry Pty Ltd' (2026-12-03, user's Chrome): Fence contractor, +61 404 637 223, fortitudebuilding.wixsite.com, 3.0 from 2 reviews: 5-star Rob Armstrong (5 years ago, used verbatim) and 1-star Ben John (6 years ago: 'Didn't submit quote yet after 3 days enquiry?'). Rating not shown (3.0 from 2 would misrepresent the business). google = null.",
+    "brand": "From their own logo: red #ed1c24 on white, black text. primary = deeper red #c8161d (white 5.9:1; their #ed1c24 is about 4.0:1), dark = near-black #1a1a1a (white 17.4:1), accent = light red #ff5a5f (5.7:1 on dark). Logo tile uses their red #ed1c24 on black."
+  },
+  "gap": "The only critical Google review is about a quote that never came back ('Didn't submit quote yet after 3 days enquiry?'), and the Wix site still has no quote form, just an email address and Shane's mobile.",
+  "market": "AU",
+  "company": {
+    "name": "Fortitude Fencing & Carpentry",
+    "trade": "Carpentry, fencing and decking",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Perth",
+      "Western Australia"
+    ],
+    "phone": "0404 637 223"
+  },
+  "logo": {
+    "initials": "F",
+    "tagline": "Fencing & Carpentry · Perth",
+    "svg": "/assets/logos/fortitude-perth-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#c8161d",
+    "dark": "#1a1a1a",
+    "accent": "#ff5a5f"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Fortitude",
+  "google": null,
+  "hero": {
+    "eyebrow": "WA owned and operated since 2012",
+    "headline": "Carpentry, decking and fencing in Perth.",
+    "subhead": "Decks, pergolas, fences, gates and all things carpentry, done by qualified carpenters. Tell Shane about your job and get a quote.",
+    "trustLine": [
+      "Qualified carpenters",
+      "Since 2012",
+      "Residential & commercial"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck or pergola",
+      "Fence or gate",
+      "Carpentry or maintenance",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Fortitude assistant. Got a deck, pergola, fence or a carpentry job in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Quality and reliability, back in Perth carpentry.",
+    "body": "Fortitude was started in 2012 by two Perth carpenters, Shane Byrne and Jarryd England, an Aussie and Irish team with over 21 years' experience between them in residential and commercial work. They believe in hard work, classic craftsmanship and customer service, and most of their work comes by word of mouth.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks, pergolas and patios for summer."
+      },
+      {
+        "title": "Fences & gates",
+        "body": "Pool, Colorbond, picket and slat."
+      },
+      {
+        "title": "Around the house",
+        "body": "Doors, floors, cladding and more."
+      }
+    ],
+    "closing": "Call Shane or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A good tradie shouldn't be this hard to pin down.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Days go by and the quote never turns up."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A number that keeps climbing."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Summer's gone before the deck is finished."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Fencing put up by someone who isn't a carpenter."
+      }
+    ],
+    "bridge": "You need qualified carpenters who quote quickly and do the job properly."
+  },
+  "solutions": {
+    "headline": "Decks, fences and carpentry.",
+    "services": [
+      {
+        "title": "Decking & pergolas",
+        "body": "Small-space, large-scale and pool-side decks, pergolas, patios and tongue-and-groove lining, designed around your budget.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fencing & gates",
+        "body": "Pool fencing (including glass), Colorbond, picket and horizontal slat fences, plus custom and driveway gates.",
+        "photo": "gate"
+      },
+      {
+        "title": "Carpentry & maintenance",
+        "body": "Roofing and reroofing, doors, skirting, timber flooring, cladding, stairs, attic ladders and loft conversions.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell Shane about the job",
+        "body": "Use the form or call 0404 637 223."
+      },
+      {
+        "title": "Quote",
+        "body": "Advice and a clear price to suit your budget."
+      },
+      {
+        "title": "The build",
+        "body": "Classic craftsmanship by qualified carpenters."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Perth locals call Fortitude.",
+    "themes": [
+      {
+        "title": "Qualified carpenters",
+        "body": "Every job, fences included."
+      },
+      {
+        "title": "WA owned & operated",
+        "body": "Building in Perth since 2012."
+      },
+      {
+        "title": "21+ years' experience",
+        "body": "Residential and commercial, here and overseas."
+      },
+      {
+        "title": "Word of mouth",
+        "body": "Fair pricing and quality work."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Rob Armstrong",
+      "rating": 5,
+      "text": "Just cracked on to get the job done efficiently to a good quality at a good price. Highly recommend",
+      "date": "5 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for summer living?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No job too odd. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What kind of fencing do you do?",
+      "a": "All types: pool fencing (including glass), Colorbond, picket, horizontal slat designs and custom gates."
+    },
+    {
+      "q": "Can you design a deck or pergola for us?",
+      "a": "Yes. Fortitude will help you design an outdoor space that suits your house, your family and your budget."
+    },
+    {
+      "q": "Who actually does the work?",
+      "a": "Qualified carpenters, on every job, fences included."
+    },
+    {
+      "q": "My job isn't on your list. Can you still help?",
+      "a": "Probably. They've built everything from pool pump screens to custom chicken coops, so get in touch and ask."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Fortitude, you get a text and email confirmation, and Shane follows up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
