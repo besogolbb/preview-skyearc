@@ -1,0 +1,196 @@
+{
+  "_sources": {
+    "website": "https://victory1roofing.wixsite.com/victory-1-roofing (home, services; checked 2026-12-04): free Wix site (©2015), red #d52b1e and black with a checkered-flag 'VICTORY 1 ROOFING' logo. 'VICTORY \"1\" ROOFING & CONSTRUCTION, INC', 719-502-1090. 'Fully Licensed & Insured, Locally owned and operated, Family business, A Colorado Springs roofing company.' 'We are a full service, all encompassing roofing company. We serve both residential and commercial clients. We live & breathe honesty and integrity and our reputation means everything to us.' Services: roofing inspection ('impact related damage, water damage, age related distress. Offer Roof certificates and repairs'), 'all types of roofing systems, asphalt, metal shingles, tile', gutters and cleaning, exterior and interior painting, screens, siding, stucco, remodels, decks, insulation, waterproofing, coatings, water and fire restoration and mitigation, 'Specialize in flat and low sloped, small or flat roofs ... installing a seamless membrane', roof maintenance. Contact: Lesa Lehman (President), victory1roofing@gmail.com. Warranty wording is not used.",
+    "listing": "Google Maps 'Victory \"1\" Roofing & Construction' (2026-12-04, user's Chrome): Roofing contractor, 5950 Omaha Blvd Ste 160, Colorado Springs, CO 80915, +1 719-502-1090, identifies as women-owned, 3.6 from 48 reviews; topic chips include hail storm 3, roof repair 3, quality of work 3, communication 2, responsiveness 2. Listed website victoryroofingandconstruction.com did not load (2026-12-04). Rating not shown on the page; one complete 5-star review (Tj Alires, 7 years ago) copied verbatim.",
+    "brand": "From their own site and logo: racing red #d52b1e and black. primary = deeper red #c42218 (white 5.9:1), dark = near-black #111111 (white 18.9:1), accent = light red #f36b5e (6.4:1 on dark)."
+  },
+  "gap": "The website on their Google listing (victoryroofingandconstruction.com) doesn't load, so anyone who finds them on Maps after a hail storm hits a dead link, and the Wix site behind it dates from 2015.",
+  "market": "US",
+  "company": {
+    "name": "Victory 1 Roofing & Construction",
+    "trade": "Roofing and construction",
+    "city": "Colorado Springs, CO",
+    "serviceArea": [
+      "Colorado Springs",
+      "Surrounding areas"
+    ],
+    "phone": "719-502-1090",
+    "credential": "Fully licensed & insured"
+  },
+  "logo": {
+    "initials": "V1",
+    "tagline": "Roofing & Construction · Colorado Springs",
+    "svg": "/assets/logos/victory-1-roofing-llc.svg"
+  },
+  "brand": {
+    "primary": "#c42218",
+    "dark": "#111111",
+    "accent": "#f36b5e"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Victory 1 Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Women-owned family business · Colorado Springs",
+    "headline": "Roofing and hail repair in Colorado Springs.",
+    "subhead": "Inspections, repairs and full roof systems in asphalt, metal and tile, plus flat-roof membranes, gutters and siding for homes and businesses. Tell Lesa's team what's going on and get an estimate.",
+    "trustLine": [
+      "Fully licensed & insured",
+      "Residential & commercial",
+      "Flat-roof specialists"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Hail or storm damage",
+      "Leak repair",
+      "New roof",
+      "Inspection or certificate"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Victory 1 Roofing assistant. Got hail damage, a leak or an old roof? Tell me what's going on and I'll help you get an estimate.",
+  "about": {
+    "headline": "Honesty and integrity, on every roof.",
+    "body": "Victory 1 Roofing & Construction is a locally owned, family-run Colorado Springs roofing company led by President Lesa Lehman. They're a full-service roofing company for residential and commercial clients, and their reputation means everything to them.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Hail repairs, replacements and inspections."
+      },
+      {
+        "title": "Businesses",
+        "body": "Flat and low-slope commercial roofs."
+      },
+      {
+        "title": "Insurance claims",
+        "body": "Help working with your insurer."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "After a hail storm, you need a roofer who answers.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Everyone's busy after a storm, and nobody calls back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Confusing scopes and insurance paperwork."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Weeks waiting for the crew to start."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local roofer who communicates, checks on the crew and cleans up properly."
+  },
+  "solutions": {
+    "headline": "Roofs, repairs and restoration.",
+    "services": [
+      {
+        "title": "Roof systems",
+        "body": "All types of roofing systems: asphalt, metal and tile, for homes and businesses.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Inspections, repairs & flat roofs",
+        "body": "Inspections for hail, water and age damage, roof certificates, repairs and seamless membranes for flat and low-slope roofs.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Exterior & restoration",
+        "body": "Gutters, siding, stucco, painting, decks, waterproofing and water and fire restoration.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Estimate. Restore.",
+    "steps": [
+      {
+        "title": "Tell us what's going on",
+        "body": "Use the form or call 719-502-1090."
+      },
+      {
+        "title": "Inspection",
+        "body": "Hail, water and age damage checked."
+      },
+      {
+        "title": "Estimate",
+        "body": "A clear scope, including insurance help."
+      },
+      {
+        "title": "The work",
+        "body": "Owners on site checking crews and clean-up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Colorado Springs calls Victory 1.",
+    "themes": [
+      {
+        "title": "Licensed & insured",
+        "body": "Fully licensed and insured."
+      },
+      {
+        "title": "Family owned",
+        "body": "Locally owned, women-owned and operated."
+      },
+      {
+        "title": "Insurance help",
+        "body": "They'll talk to your insurer for you."
+      },
+      {
+        "title": "Full service",
+        "body": "Roofing, exteriors and restoration."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Tj Alires",
+      "rating": 5,
+      "text": "Great company. I was having trouble with my insurance company giving me my scope of work and first check. Victory 1 called the insurance company and communicated with them to get everything taken care of. When the roof got started the owners of the company were out on the job checking on the crews and making sure that the clean up was done. Very impressed with the communication and service from the company. Thank you for the amazing work and look forward to doing business with you in the future.",
+      "date": "7 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got hail damage or an old roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Can you help with my insurance claim?",
+      "a": "Victory 1 can talk with your insurance company about the scope of work so the job gets moving."
+    },
+    {
+      "q": "Do you do flat roofs?",
+      "a": "Yes. They specialize in flat and low-slope roofs, installing seamless membranes to stop leaks and ponding water."
+    },
+    {
+      "q": "Do you offer roof inspections?",
+      "a": "Yes. Inspections for impact, water and age damage, plus roof certificates and repairs."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Victory 1 Roofing & Construction is fully licensed and insured."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Victory 1, you get a text and email confirmation, and they follow up to book your inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
