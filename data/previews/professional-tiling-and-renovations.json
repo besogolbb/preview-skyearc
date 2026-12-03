@@ -1,0 +1,180 @@
+{
+  "_sources": {
+    "website": "https://professionaltiling.wixsite.com/professional-tiling now redirects to https://www.professionaltilingandrenovations.com.au/ (own domain, Wix; checked 2026-12-03). Title 'Professional tiling and renovations | tiling service | Victoria'. 'Carpentry and Plastering works', 'Expert Construction maintenance and Renovation Services', 'We specialise in professional tiling, renovations, construction, maintenance and repair services. Our goal is to deliver high-quality workmanship, attention to detail and excellent results for every project.' Services list (37 items) incl. general building and maintenance, handyman works and repairs, tiling and waterproofing, plastering and painting, flooring and framing, re-grouting and caulking, renovations (bathroom, toilet, kitchen, laundry), carpentry, paving and landscaping, large-format tile installation, pool tiling, balcony tiling and repairs, epoxy grouting and tile restoration, leak investigation and wet-area repairs, concrete resurfacing, feature walls, insurance-related building repairs, rental property maintenance, commercial flooring, floor screeding, timber/laminate/hybrid flooring, skirting, door and window installations, lock installations, gutter cleaning, rubbish removal. Booking section: 'Nothing to book right now. Check back soon.' Footer: 0469848971, professionaltilingandrenovatio@gmail.com. No suburb, address, owner name or service area published.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'Professional Tiling and Renovations Victoria Australia' shows other tilers (incl. 'Professional tiling and waterproofing pty ltd', a different name with no matching phone), and a Maps search for 0469848971 returns 'Google Maps can't find'. google = null.",
+    "location": "Only 'Victoria' is published; no suburb, so the page says Victoria. Ask the owner which suburbs they cover.",
+    "brand": "No brand colours (no logo, plain white/pale-pink Wix template) and no listing photo to sample: brand omitted, defaults apply."
+  },
+  "gap": "The new site lists 37 services but no suburb or service area, the booking section says 'Nothing to book right now', and there's no Google Business Profile, so nobody searching for a tiler near them can find them or ask for a quote.",
+  "market": "AU",
+  "company": {
+    "name": "Professional Tiling and Renovations",
+    "trade": "Tiling and renovations",
+    "city": "Victoria",
+    "phone": "0469 848 971"
+  },
+  "logo": {
+    "initials": "PT",
+    "tagline": "Tiling & Renovations · Victoria",
+    "svg": "/assets/logos/professional-tiling-and-renovations.svg"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Professional Tiling",
+  "google": null,
+  "hero": {
+    "eyebrow": "Tiling, renovations & maintenance · Victoria",
+    "headline": "Tiling and renovations in Victoria.",
+    "subhead": "Bathroom, kitchen and laundry renovations, tiling and waterproofing, carpentry, plastering and flooring. Tell us about the job and get a quote.",
+    "trustLine": [
+      "Tiling & waterproofing",
+      "Wet-area & leak repairs",
+      "Homes, rentals & commercial"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom, kitchen or laundry",
+      "Tiling or waterproofing",
+      "Flooring, plastering or carpentry",
+      "Repairs or maintenance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Professional Tiling and Renovations assistant. Got a bathroom, kitchen, tiling or repair job? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Quality workmanship and attention to detail.",
+    "body": "Professional Tiling and Renovations specialises in tiling, renovations, construction, maintenance and repairs. The goal on every project is high-quality workmanship, attention to detail and excellent results, finished on time and within budget.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Bathroom, kitchen and laundry renovations."
+      },
+      {
+        "title": "Landlords",
+        "body": "Rental property maintenance and repairs."
+      },
+      {
+        "title": "Insurance & commercial",
+        "body": "Insurance repairs and commercial flooring."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A renovation shouldn't leave you chasing the tiler.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send photos and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A bathroom quote that doubles mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A bathroom out of action for weeks."
+      },
+      {
+        "title": "Uneven tiles & sloppy grout",
+        "body": "Lippage, gaps and leaks you find later."
+      }
+    ],
+    "bridge": "You need one team that tiles, waterproofs and finishes the whole room properly."
+  },
+  "solutions": {
+    "headline": "Renovations, tiling and repairs.",
+    "services": [
+      {
+        "title": "Bathroom, kitchen & laundry renovations",
+        "body": "Full renovations of bathrooms, toilets, kitchens and laundries, plus feature walls and decorative tiling.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Tiling, waterproofing & wet-area repairs",
+        "body": "Large-format, pool and balcony tiling, waterproofing, re-grouting, epoxy grouting, tile restoration and leak investigation.",
+        "photo": "tile"
+      },
+      {
+        "title": "Carpentry, flooring & maintenance",
+        "body": "Carpentry, plastering and painting, timber, laminate and hybrid floors, doors, windows, locks and rental maintenance.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0469 848 971."
+      },
+      {
+        "title": "Quote",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Quality workmanship, on time and on budget."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Victorians call Professional Tiling.",
+    "themes": [
+      {
+        "title": "Attention to detail",
+        "body": "The finish is the whole point."
+      },
+      {
+        "title": "Wet areas done right",
+        "body": "Tiling, waterproofing and leak repairs."
+      },
+      {
+        "title": "One team",
+        "body": "Tiling, carpentry, plastering and flooring."
+      },
+      {
+        "title": "Homes to commercial",
+        "body": "Homes, rentals, insurance and commercial work."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your renovation?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you do full bathroom renovations?",
+      "a": "Yes. Bathroom, toilet, kitchen and laundry renovations, including tiling and waterproofing."
+    },
+    {
+      "q": "Can you fix a leaking shower?",
+      "a": "Yes. Leak investigation, wet-area repairs, re-grouting and caulking."
+    },
+    {
+      "q": "Do you work on rental and insurance jobs?",
+      "a": "Yes. Rental property maintenance and insurance-related building repairs."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Victoria. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Professional Tiling and Renovations, you get a text and email confirmation, and they follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
