@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://dwaynebiggsroofingco.godaddysites.com (home, services, about-us, contact-us; checked 2026-12-03): GoDaddy site (©2021), greys and black only. Home: 'Get a Free Quote!', 'Here for all your roofing needs!', 'Book a free consultation', 'Start with a free inspection today!'. Services: 'We do shingle and metal roofing, vinyl siding, remodeling, painting, carpentry, build porches, fix leaks, windows and more!', 'specialists in residential roofing services', new construction or repairs, 'We provide a full consultation to explain your available options ... We will work with your budget and schedule', 'we'll be in contact through the whole project'. FAQ: 'Usually we only work locally in North Carolina. Madison, Mayodan, Stokes, Eden, Reidsville etc.. but sometimes we will go out of town for a job, but only if it's not over 2 hours away.' About: 'Dwayne Biggs, Owner. I've been roofing and helping others for 30 years', family man, 'many experienced roofers/laborers ... who have been working for me for quite some time'. Contact: Madison, North Carolina; 336-361-4624; Monday - Saturday 7am - 7pm, Sunday closed; 'To get a free quote...'. The 'Satisfaction Guaranteed' and leak-repair coverage lines are not used.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'Dwayne Biggs Roofing Madison NC' returns 'DC Biggs Roof Specialists, LLC' in Utah (a different business), and Maps search for 336-361-4624 returns 'Google Maps can't find'. Web search shows a Facebook page 'Dwayne Biggs Roofing', Madison NC 27025, 270+ followers. google = null.",
+    "brand": "No brand colours online (site is greys and black, no logo) and no Google listing photo to sample: brand omitted, defaults apply (#2478CC / #13243A / #F59E0B). The concept logo uses the same defaults."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'Dwayne Biggs Roofing Madison' turns up a roofer in Utah, and the GoDaddy quote form never asks what's wrong with the roof.",
+  "market": "US",
+  "company": {
+    "name": "Dwayne Biggs Roofing Co",
+    "trade": "Roofing",
+    "city": "Madison, NC",
+    "serviceArea": [
+      "Madison",
+      "Mayodan",
+      "Stokes County",
+      "Eden",
+      "Reidsville"
+    ],
+    "phone": "336-361-4624"
+  },
+  "logo": {
+    "initials": "DB",
+    "tagline": "Roofing · Madison, NC",
+    "svg": "/assets/logos/dwayne-biggs-roofing-co.svg"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Dwayne Biggs Roofing",
+  "google": null,
+  "hero": {
+    "eyebrow": "30 years of roofing · Madison, NC",
+    "headline": "Roofing in Madison, NC.",
+    "subhead": "Shingle and metal roofs, leak repairs, siding and more for homes around Madison, Mayodan, Eden and Reidsville. Tell Dwayne what's going on and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "30 years roofing",
+      "Free inspections",
+      "Mon–Sat, 7am–7pm"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "New roof or replacement",
+      "Inspection",
+      "Siding, porch or other"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Dwayne Biggs Roofing assistant. Got a leak, an old roof or some siding that needs work? Tell me what's going on and I'll help you get a free quote.",
+  "about": {
+    "headline": "Roofing and helping others for 30 years.",
+    "body": "Dwayne Biggs has been roofing for 30 years, and it's what he loves to do. He and his crew of experienced, trustworthy roofers, many with him for years, handle residential roofing across Madison and the surrounding towns, plus siding, porches and repairs.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, replacements and new roofs."
+      },
+      {
+        "title": "New construction",
+        "body": "Roofs for new builds."
+      },
+      {
+        "title": "Around the house",
+        "body": "Siding, porches, windows and painting."
+      }
+    ],
+    "closing": "Call Dwayne or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "A leaking roof can't wait for a callback.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once the old roof comes off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local roofer who explains your options and stays in touch through the whole job."
+  },
+  "solutions": {
+    "headline": "Roofing, repairs and more.",
+    "services": [
+      {
+        "title": "Shingle & metal roofs",
+        "body": "A full consultation on your options, then a durable roof that fits your budget and schedule.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Leaks, repairs & new construction",
+        "body": "Leak fixes, upkeep and repairs, plus roofs for new construction projects. Start with a free inspection.",
+        "photo": "framing"
+      },
+      {
+        "title": "Siding, porches & carpentry",
+        "body": "Vinyl siding, porches, windows, painting, carpentry and remodeling.",
+        "photo": "stairs"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Quote. Done.",
+    "steps": [
+      {
+        "title": "Tell Dwayne what's going on",
+        "body": "Use the form or call 336-361-4624."
+      },
+      {
+        "title": "Free inspection",
+        "body": "A look at the roof and your options."
+      },
+      {
+        "title": "Free quote",
+        "body": "A plan that fits your budget and schedule."
+      },
+      {
+        "title": "The work",
+        "body": "In contact through the whole project."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Madison homeowners call Dwayne.",
+    "themes": [
+      {
+        "title": "30 years roofing",
+        "body": "Known and respected in his small town."
+      },
+      {
+        "title": "A steady crew",
+        "body": "Experienced roofers who've been with him for years."
+      },
+      {
+        "title": "More than roofs",
+        "body": "Siding, porches, windows and carpentry."
+      },
+      {
+        "title": "Stays in touch",
+        "body": "Constant communication until the job is done."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a leak or an old roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free quotes and inspections?",
+      "a": "Yes. Dwayne offers free quotes, free consultations and free inspections."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Mostly Madison, Mayodan, Stokes County, Eden and Reidsville in North Carolina, and sometimes jobs up to 2 hours away."
+    },
+    {
+      "q": "Do you do metal roofs?",
+      "a": "Yes. Shingle and metal roofing, for repairs, replacements and new construction."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "Monday to Saturday, 7am to 7pm. Call 336-361-4624 or send a request any time."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Dwayne Biggs Roofing Co, you get a text and email confirmation, and Dwayne follows up to set up your free inspection."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
