@@ -1,0 +1,203 @@
+{
+  "_sources": {
+    "website": "https://mckandrae.godaddysites.com (checked 2026-12-04): GoDaddy site (©2023), theme-color and buttons crimson #a31242, round crimson logo with a picket fence and deck. 'Professional, Expert Services. Let our team help you build the deck or fence of your dreams!' About: 'Formerly known as Teachers, Trucks, and Tools, we are a small business owned and operated by individuals who are passionate about our work. We are located near Ankeny, Iowa. We have experience building and installing decks & fences ... specialize in all things decks and fences including installation, repair, washing, staining, and general upkeep.' 'We take pride in our quality of work and responsiveness.' Team: 'Ryan Boley: Owner. A former English teacher who enjoys working outdoors ... Ryan taught English for 8 years'. Contact: 'Get a Free Estimate ... To get a free quote ... just drop us a line'; Ryan 563-260-3269, Janessa 515-218-3607, McKnRae@gmail.com, Facebook Messenger: McK & Rae Decks + Fences; Monday - Sunday 9am - 5pm. Reviews and gallery headings on the site are empty.",
+    "listing": "Google Maps 'McK & Rae Decks + Fences' (2026-12-04, user's Chrome): Fence contractor, mckandrae.godaddysites.com, +1 515-218-3607, 5.0 from 1 review, service area drawn north-east of Des Moines (Ankeny / Polk and Story counties). Review by Olivia C. (3 years ago, 5 stars) copied verbatim.",
+    "location": "Site says 'located near Ankeny, Iowa'; the sheet says Muscatine / Des Moines. The page uses Ankeny.",
+    "brand": "From their own site and logo: crimson #a31242. primary = their crimson #a31242 (white 7.7:1), dark = near-black plum #1e1015 (white 18.4:1), accent = light crimson #ef5f8a (5.9:1 on dark)."
+  },
+  "gap": "The site's Reviews and Project Gallery sections are empty even though Olivia's 5-star Google review is sitting on the listing, and the quote form only asks for an email, phone and address.",
+  "market": "US",
+  "company": {
+    "name": "McK & Rae Decks + Fences",
+    "trade": "Decks and fences",
+    "city": "Ankeny, IA",
+    "serviceArea": [
+      "Ankeny",
+      "Des Moines metro",
+      "Central Iowa"
+    ],
+    "phone": "563-260-3269"
+  },
+  "logo": {
+    "initials": "MR",
+    "tagline": "Decks + Fences · Ankeny, IA",
+    "svg": "/assets/logos/mck-and-rae-decks-fences.svg"
+  },
+  "brand": {
+    "primary": "#a31242",
+    "dark": "#1e1015",
+    "accent": "#ef5f8a"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "McK & Rae",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/McK+%26+Rae+Decks+%2B+Fences/@41.7933997,-93.3946445,10z/data=!4m6!3m5!1s0x6627e2b01ae629b:0xfc23f976d1ce79ee!8m2!3d41.7933997!4d-93.3946446!16s%2Fg%2F11v153qcq8?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Decks & fences · Central Iowa",
+    "headline": "Decks and fences in Ankeny.",
+    "subhead": "New decks and fences, repairs, washing and staining for homes around Ankeny and the Des Moines metro. Tell Ryan about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Decks & fences only",
+      "Open 7 days, 9–5",
+      "Repairs & staining too"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New deck",
+      "New fence",
+      "Repair",
+      "Washing or staining"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the McK & Rae assistant. Thinking about a new deck or fence, or one that needs some love? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "The deck or fence of your dreams.",
+    "body": "McK & Rae Decks + Fences, formerly Teachers, Trucks, and Tools, is a small, owner-operated business near Ankeny. After years building decks and fences for other companies, owner Ryan Boley, a former English teacher, started his own, and specializes in all things decks and fences.",
+    "cards": [
+      {
+        "title": "Families",
+        "body": "A safe fenced yard for the kids."
+      },
+      {
+        "title": "Backyard living",
+        "body": "New decks built to last."
+      },
+      {
+        "title": "Tired wood",
+        "body": "Repairs, washing and staining."
+      }
+    ],
+    "closing": "Call Ryan or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A new fence shouldn't take all summer.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Material costs that change once work starts."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a crew that never turns up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and post holes left behind."
+      }
+    ],
+    "bridge": "You need a builder who gives an accurate estimate and shows up when he says he will."
+  },
+  "solutions": {
+    "headline": "Decks, fences and upkeep.",
+    "services": [
+      {
+        "title": "Deck building & repair",
+        "body": "New decks designed and installed, plus repairs to the boards, stairs and railings you already have.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fence installation & repair",
+        "body": "New fences and gates for privacy and safety, and repairs to fences that have seen better days.",
+        "photo": "gate"
+      },
+      {
+        "title": "Washing, staining & upkeep",
+        "body": "Washing, staining and general upkeep to keep your deck and fence looking good for years.",
+        "photo": "stairs"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell Ryan about the project",
+        "body": "Use the form or call 563-260-3269."
+      },
+      {
+        "title": "Free estimate",
+        "body": "An accurate estimate of materials and cost."
+      },
+      {
+        "title": "The build",
+        "body": "On time, with care for the details."
+      },
+      {
+        "title": "Enjoy it",
+        "body": "A walk around the finished job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Central Iowa calls McK & Rae.",
+    "themes": [
+      {
+        "title": "Specialists",
+        "body": "All things decks and fences."
+      },
+      {
+        "title": "Responsive",
+        "body": "They take pride in getting back to you."
+      },
+      {
+        "title": "Accurate estimates",
+        "body": "Called out in their Google review."
+      },
+      {
+        "title": "Owner on site",
+        "body": "You deal with Ryan directly."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Olivia C.",
+      "rating": 5,
+      "text": "Working with Ryan was a great experience. He put up a fence for our home. He was very knowledgeable and gave us an accurate estimate of the materials. He was here when he said he would arrive. We love our fence and are happy to have a safe space for our toddlers to run around. We plan on using Ryan again for future projects!",
+      "date": "3 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for a new deck or fence?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Where are you located?",
+      "a": "Near Ankeny, Iowa, working across the Des Moines metro and Central Iowa."
+    },
+    {
+      "q": "What services do you provide?",
+      "a": "Deck and fence installation, repair, washing, staining and general upkeep."
+    },
+    {
+      "q": "Is the estimate free?",
+      "a": "Yes. Send a few details and Ryan will put together a free estimate."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "Monday to Sunday, 9am to 5pm. Call Ryan on 563-260-3269 or Janessa on 515-218-3607."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to McK & Rae, you get a text and email confirmation, and Ryan follows up to arrange your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
