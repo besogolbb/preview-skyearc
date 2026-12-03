@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "website": "https://amjafencing.wixsite.com/amjafencing (checked 2026-12-04): free Wix site, black text on white, photo hero of a timber rail fence. 'AMJA Fencing. Different types of fencing available at an affordable price! Free estimates. Licensed, insured, and bonded.' 'I'm ready to tackle anything from the most complex and large scale fencing projects to the smallest of repair jobs ... Call to schedule a free estimate today.' Services: Fence Maintenance and Repair, Fence Installation ('Customized to Your Preferences'). The '10 Years of Experience' heading is Wix template wording and is not used. Site still has the template Shop with placeholder 'I'm a product' items and a Book Online page. Contact: AMJAFencing@gmail.com, (360) 523-3408; Facebook page linked.",
+    "listing": "Google Maps 'AMJA Fencing- Residential Fencing Contractor' (2026-12-04, user's Chrome): Fence contractor, 817 N Pearl St, Centralia, WA 98531, +1 360-523-3408, amjafencing.wixsite.com, 4.9 from 35 reviews. Topic chips: speed of work 5, responsive 4, courteous crew 3, beautiful fence 3, quick estimate 2, obstacle handling 2, family owned business 2, went above and beyond 2, thorough crew 2, vinyl fence installation 2. Reviews by Chelsea B (5 years ago, Olympia), James (a year ago) and Squeeze 86 (a year ago) copied verbatim, all 5 stars. Co-owner 'Khelsey' per another review.",
+    "brand": "No brand colours on the site (black and white template). Colours taken from their listing cover photo, judged by eye (sample-brand.mjs mixed in map greys): wrought-iron gate black #1e2024, forest green #3d6140, sky blue #87a1c8. Sampled from their listing photo, not an official brand; confirm with the owner. White on primary 7.0:1, white on dark 16.3:1, accent on dark 6.2:1."
+  },
+  "gap": "With 4.9 from 35 Google reviews, the free Wix site still has the template shop full of 'I'm a product' placeholders and a Book Online page, and none of their reviews or fence photos.",
+  "market": "US",
+  "company": {
+    "name": "AMJA Fencing",
+    "trade": "Fencing",
+    "city": "Centralia, WA",
+    "serviceArea": [
+      "Centralia",
+      "Lewis County",
+      "Olympia"
+    ],
+    "phone": "(360) 523-3408",
+    "credential": "Licensed, insured & bonded"
+  },
+  "logo": {
+    "initials": "AF",
+    "tagline": "Fencing · Centralia, WA",
+    "svg": "/assets/logos/amja-fencing.svg"
+  },
+  "brand": {
+    "primary": "#3d6140",
+    "dark": "#1e2024",
+    "accent": "#87a1c8"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "AMJA Fencing",
+  "google": {
+    "rating": 4.9,
+    "reviewCount": 35,
+    "profileUrl": "https://www.google.com/maps/place/AMJA+Fencing-+Residential+Fencing+Contractor/@46.724666,-122.9539673,17z/data=!4m6!3m5!1s0x54915f1182cbd5a3:0xd3592b090560f830!8m2!3d46.724666!4d-122.9539673!16s%2Fg%2F11gk8v1hyw?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family-owned fence contractor · Centralia",
+    "headline": "Fencing in Centralia.",
+    "subhead": "Privacy, vinyl and farm fencing, gates and repairs, from big acreage jobs to the smallest fix. Tell us about your fence and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Licensed, insured & bonded",
+      "Quick estimates",
+      "Family owned"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New privacy fence",
+      "Vinyl fence",
+      "Gate or farm fence",
+      "Fence repair"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the AMJA Fencing assistant. Need a new fence, a gate or a repair? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Big jobs, small repairs, done right.",
+    "body": "AMJA Fencing is a family-owned, licensed, insured and bonded fence contractor in Centralia. From complex, large-scale fencing projects to the smallest repair, the crew is known for quick estimates, fast work and going the extra mile.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Privacy and vinyl fences with gates."
+      },
+      {
+        "title": "Acreage & farms",
+        "body": "Long runs and floating gates."
+      },
+      {
+        "title": "Tricky ground",
+        "body": "Hills, slopes and obstacles."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A new fence shouldn't take all season.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the posts go in."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Weeks of waiting for a crew to start."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Old fence panels left in the yard."
+      }
+    ],
+    "bridge": "You need a crew that quotes fast, shows up on time and leaves the place clean."
+  },
+  "solutions": {
+    "headline": "Fences, gates and repairs.",
+    "services": [
+      {
+        "title": "Fence installation",
+        "body": "Privacy, vinyl and wood fences customized to your preferences, including long runs on acreage.",
+        "photo": "fence"
+      },
+      {
+        "title": "Gates",
+        "body": "Walk-through, drive-through and floating gates built to match your fence.",
+        "photo": "gate"
+      },
+      {
+        "title": "Maintenance & repair",
+        "body": "Efficient, reliable fence maintenance and repair, from a few boards to a full section.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the fence",
+        "body": "Use the form or call (360) 523-3408."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Quick, clear and affordable."
+      },
+      {
+        "title": "The build",
+        "body": "Old fence out, new posts and panels in."
+      },
+      {
+        "title": "Clean finish",
+        "body": "A walk along the finished fence together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Lewis County calls AMJA.",
+    "themes": [
+      {
+        "title": "Fast",
+        "body": "Speed of work is their top review topic."
+      },
+      {
+        "title": "Responsive",
+        "body": "Quick estimates and clear communication."
+      },
+      {
+        "title": "Licensed & bonded",
+        "body": "Licensed, insured and bonded."
+      },
+      {
+        "title": "Family owned",
+        "body": "A courteous, thorough crew."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Chelsea B",
+      "rating": 5,
+      "text": "AMJA fencing did an incredible job on my fence in Olympia! It was a difficult area to fence with lots of hills and slopes, and they had no issues/the fence looks amazing. Communication was excellent, I was kept up to speed before, during, and after the job. Very reasonable pricing as well! I highly recommend this company!",
+      "date": "5 years ago"
+    },
+    {
+      "author": "Squeeze 86",
+      "rating": 5,
+      "text": "I’m beyond happy with the work done on my 5 acre fence and floating gate from AMJA. They had the best pricing, helped with quick estimates, showed up on time, worked super hard and got the job done quickly. Very satisfied with the workmanship. Can’t recommend them enough thank you for the great work!!",
+      "date": "a year ago"
+    },
+    {
+      "author": "James",
+      "rating": 5,
+      "text": "Excellent craftsman, reasonable pricing, they show up on time, work hard, and deliver exactly what they promised with no fuss. Very easy to work with as they are talented, patient, kind and honest. Highly recommended! 5 stars! We love our new fence. Thank you so much!",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for a new fence?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. Call or send a request to schedule a free estimate."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. AMJA Fencing is licensed, insured and bonded."
+    },
+    {
+      "q": "Can you fence a sloped or hilly yard?",
+      "a": "Yes. Hills, slopes and obstacles are part of the job."
+    },
+    {
+      "q": "Do you do big acreage jobs?",
+      "a": "Yes. From large-scale fencing projects and floating gates to the smallest repair."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to AMJA Fencing, you get a text and email confirmation, and they follow up to set up your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
