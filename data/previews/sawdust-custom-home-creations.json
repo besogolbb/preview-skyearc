@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://sawdustcustomhomec.wixsite.com/website (checked 2026-12-04): free Wix site, near-black #12110f with yellow #ffb703 accents. 'WELCOME TO SAWDUST-CUSTOM HOME CREATIONS. YOUR PROFESSIONAL CONSTRUCTION COMPANY.' About: 'our professional Construction Company is relatively new to Greenville, South Carolina. Sawdust is a veteran owned and operated, small family business.' Service headings 'CARPENTRY', 'DECK BUILDING/REPAIR' and 'MANY MORE SERVICES/FREE ESTIMATES'. The remaining paragraphs and the single testimonial are Wix template wording and are NOT used. Contact: sawdustcustomhomecreations@gmail.com, 315-489-0994; social icons link to Wix's own pages.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Sawdust Custom Home Creations Greenville SC' shows other businesses (Sawdust Custom Designs LLC, Sawdust Cabinetry & Reclaimed Wood, Sawdust Coffee Shop), and a Maps search for 315-489-0994 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: yellow #ffb703 on near-black #12110f. primary = their yellow with primaryInk #12110f (10.8:1), dark = #12110f (white 18.9:1), accent = yellow (10.8:1 on dark)."
+  },
+  "gap": "Most of the site is still Wix template wording (including a placeholder testimonial), the social icons point to Wix's own pages, and there's no Google Business Profile, so Greenville searches turn up three other 'Sawdust' businesses.",
+  "market": "US",
+  "company": {
+    "name": "Sawdust-Custom Home Creations",
+    "trade": "Carpentry and home repairs",
+    "city": "Greenville, SC",
+    "serviceArea": [
+      "Greenville",
+      "Upstate South Carolina"
+    ],
+    "phone": "315-489-0994"
+  },
+  "logo": {
+    "initials": "S",
+    "tagline": "Custom Home Creations · Greenville",
+    "svg": "/assets/logos/sawdust-custom-home-creations.svg"
+  },
+  "brand": {
+    "primary": "#ffb703",
+    "dark": "#12110f",
+    "accent": "#ffb703",
+    "primaryInk": "#12110f"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Sawdust",
+  "google": null,
+  "hero": {
+    "eyebrow": "Veteran owned & operated · Greenville, SC",
+    "headline": "Carpentry and home projects in Greenville.",
+    "subhead": "Carpentry, decks, repairs and custom home projects from a veteran-owned family business. Tell us about the job and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Veteran owned",
+      "Small family business",
+      "Free estimates"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Carpentry",
+      "Deck build or repair",
+      "Home repairs",
+      "Custom project"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Sawdust-Custom Home Creations assistant. Got a carpentry job, a deck or some repairs in mind? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Veteran owned, family run.",
+    "body": "Sawdust-Custom Home Creations is a veteran-owned and operated small family business, relatively new to Greenville, South Carolina. The team takes on carpentry and custom home projects big and small, with free estimates on every job.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Carpentry and repairs around the house."
+      },
+      {
+        "title": "Outdoor living",
+        "body": "Decks built and repaired."
+      },
+      {
+        "title": "Custom work",
+        "body": "One-off projects built to your idea."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "Good carpentry shouldn't be hard to book.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed work you see every day."
+      }
+    ],
+    "bridge": "You need a small, dependable crew that gives you a free estimate and does it right."
+  },
+  "solutions": {
+    "headline": "Carpentry, decks and repairs.",
+    "services": [
+      {
+        "title": "Carpentry",
+        "body": "Carpentry for your home, from trim and doors to built-ins.",
+        "photo": "door"
+      },
+      {
+        "title": "Decks",
+        "body": "Deck building and deck repair for outdoor living.",
+        "photo": "deck"
+      },
+      {
+        "title": "Repairs & custom projects",
+        "body": "Home repairs and custom projects, big or small.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 315-489-0994."
+      },
+      {
+        "title": "Free estimate",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The work",
+        "body": "Done carefully by a small family crew."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over the job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Greenville calls Sawdust.",
+    "themes": [
+      {
+        "title": "Veteran owned",
+        "body": "Owned and operated by a veteran."
+      },
+      {
+        "title": "Family business",
+        "body": "Small, local and personal."
+      },
+      {
+        "title": "Free estimates",
+        "body": "Know the price before you commit."
+      },
+      {
+        "title": "Big or small",
+        "body": "Carpentry, decks and repairs."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. Sawdust-Custom Home Creations offers free estimates."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Greenville and the surrounding Upstate area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "Do you build and repair decks?",
+      "a": "Yes. Deck building and deck repair, plus general carpentry."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Sawdust-Custom Home Creations, you get a text and email confirmation, and they follow up with your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
