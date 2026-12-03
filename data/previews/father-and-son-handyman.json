@@ -1,0 +1,213 @@
+{
+  "_sources": {
+    "website": "https://fshandy.wixsite.com/father-and-son-handy (home, about-us; checked 2026-12-03): free Wix site (©2022), red #be4031 band, yellow #ffde11 accents, black. 'FATHER AND SON HANDYMAN SERVICES', 'The Biggest Investment Is Your Home', 440-742-0048, fathersonh@gmail.com. Services: Carpentry ('Kitchen renovations, bathroom remodels, and more ... skilled carpenters'), Plumbing ('diagnosing plumbing issues to installing new fixtures'), Electrical, Painting ('interior and exterior painters'), Maintenance ('one-stop resource ... No job is too big or small'). About: 'Perry Wiener is the founder of Father And Son Handyman Services. He started this business 30 years ago with his father.' Areas covered: Northeast Ohio: Mentor, Willoughby, Kirkland [sic, Kirtland], Painesville. The site's unattributed testimonials ('Mentor Resident' etc.) are NOT used. Electrical work is not shown on the preview (licensed trade).",
+    "listing": "Google Maps 'Father and Son Handyman' (2026-12-03, user's Chrome): Handyman/Handywoman/Handyperson, 7405 Rockwell Ct, Mentor, OH 44060, +1 440-742-0048, fshandy.wixsite.com, 5.0 from 8 reviews; topic chip 'quality work 2'. Reviews by Robin Milicia (7 months ago), Corri Skufca (a year ago), gina nero (a year ago) copied verbatim, all 5 stars. The 'Eric Cook' review is skipped (Robin's review names 'Perry and Eric' as the crew).",
+    "brand": "From their own site: red #be4031, yellow #ffde11, black. primary = slightly deeper red #b23a2c (white 5.9:1), dark = warm black #1f1a19 (white 17.2:1), accent = their yellow #ffde11 (12.9:1 on dark)."
+  },
+  "gap": "With 5.0 from 8 Google reviews, the free Wix site shows only unnamed 'Mentor Resident' quotes and no quote form beside the phone number, so there's no way to send Perry the details of a job after hours.",
+  "market": "US",
+  "company": {
+    "name": "Father And Son Handyman",
+    "trade": "Remodeling, carpentry and handyman",
+    "city": "Mentor, OH",
+    "serviceArea": [
+      "Mentor",
+      "Willoughby",
+      "Kirtland",
+      "Painesville"
+    ],
+    "phone": "440-742-0048"
+  },
+  "logo": {
+    "initials": "FS",
+    "tagline": "Handyman Services · Mentor, OH",
+    "svg": "/assets/logos/father-and-son-handyman.svg"
+  },
+  "brand": {
+    "primary": "#b23a2c",
+    "dark": "#1f1a19",
+    "accent": "#ffde11"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Father And Son",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 8,
+    "profileUrl": "https://www.google.com/maps/place/Father+and+Son+Handyman/@41.6695426,-81.3523995,17z/data=!4m6!3m5!1s0x835133534f124f3d:0xa0093e0853efd8ce!8m2!3d41.6695426!4d-81.3523995!16s%2Fg%2F11t76bp50_?hl=en"
+  },
+  "hero": {
+    "eyebrow": "30 years in Northeast Ohio",
+    "headline": "Kitchen, bath and handyman work in Mentor.",
+    "subhead": "Kitchen renovations, bathroom remodels, carpentry, painting and the repairs on your list, from a business Perry started with his father 30 years ago. Tell Perry about the job and get a quote.",
+    "trustLine": [
+      "Family business, 30 years",
+      "No job too big or small",
+      "Inside & out"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen",
+      "Bathroom",
+      "Carpentry or deck",
+      "Painting or repairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Father And Son Handyman assistant. Got a kitchen, bathroom or a list of repairs? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "The biggest investment is your home.",
+    "body": "Perry Wiener started Father And Son Handyman Services 30 years ago with his father. He's professional and passionate about helping homeowners enjoy their homes, from full kitchen and bathroom remodels to carpentry, painting and everyday maintenance.",
+    "cards": [
+      {
+        "title": "Kitchens & baths",
+        "body": "Renovations and remodels, start to finish."
+      },
+      {
+        "title": "Inside & out",
+        "body": "Carpentry, decks and painting."
+      },
+      {
+        "title": "The to-do list",
+        "body": "Maintenance and fixtures, big or small."
+      }
+    ],
+    "closing": "Call Perry or send a few details to schedule a quote."
+  },
+  "problems": {
+    "headline": "Your home deserves better than a no-show.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A remodel that keeps getting more expensive."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Work you end up paying to have redone."
+      }
+    ],
+    "bridge": "You need one professional you can call for the big projects and the small ones."
+  },
+  "solutions": {
+    "headline": "Remodels, carpentry and home repairs.",
+    "services": [
+      {
+        "title": "Kitchen & bathroom remodels",
+        "body": "Kitchen renovations and bathroom remodels by skilled carpenters, including new fixtures.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Carpentry & decks",
+        "body": "Carpentry for every need, inside and out, from trim to decks.",
+        "photo": "deck"
+      },
+      {
+        "title": "Painting & maintenance",
+        "body": "Interior and exterior painting, plus the maintenance and repairs on your list.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Perry about the job",
+        "body": "Use the form or call 440-742-0048."
+      },
+      {
+        "title": "Quote",
+        "body": "A look at the project and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Careful craftsmanship, done professionally."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished work together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Lake County homeowners call Perry.",
+    "themes": [
+      {
+        "title": "30 years",
+        "body": "A family business started with his father."
+      },
+      {
+        "title": "Quality work",
+        "body": "Called out by name in their Google reviews."
+      },
+      {
+        "title": "Flexible",
+        "body": "Happy to make changes along the way."
+      },
+      {
+        "title": "One call",
+        "body": "Remodels, carpentry, painting and repairs."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Robin Milicia",
+      "rating": 5,
+      "text": "I have been fortunate enough to have Father and Son on a few projects both indoor and out -- and they excel in both arenas! Perry's meticulous craftsmanship, extensive knowledge, eye for detail, and professional execution are second to none.  Perry and Eric have recently brought my  masterbath project to a whole new level!! Thank you guys!!  I would unequivocally recommend them for anything!",
+      "date": "7 months ago"
+    },
+    {
+      "author": "Corri Skufca",
+      "rating": 5,
+      "text": "I used Father and son handyman’s for my new kitchen. I love everything they did, they were very professional. Even when I asked for changes they didn’t mind at all and did just what I wanted. I will always recommend them and or use them.",
+      "date": "a year ago"
+    },
+    {
+      "author": "gina nero",
+      "rating": 5,
+      "text": "Worked with this company for years! Always professional, great quality work!",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No job too big or small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Northeast Ohio, including Mentor, Willoughby, Kirtland and Painesville."
+    },
+    {
+      "q": "Do you do full kitchen and bathroom remodels?",
+      "a": "Yes. Kitchen renovations and bathroom remodels, plus new fixtures."
+    },
+    {
+      "q": "Is any job too small?",
+      "a": "No. Father And Son Handyman is a one-stop resource for the big projects and the small repairs."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and Perry will send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Father And Son Handyman, you get a text and email confirmation, and Perry follows up to schedule your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
