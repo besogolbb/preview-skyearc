@@ -1,0 +1,193 @@
+{
+  "_sources": {
+    "website": "https://creativecarpentry2.godaddysites.com (home, about-us, services, contact-us; checked 2026-12-03): GoDaddy site (©2020), light blue #c8d7ef bar/buttons on dark photo, button text #121213. 'Contact us for a FREE quote anytime'. 'CREATIVE CARPENTRY / Tim Kelly / Quality Driven / Providing quality design and home improvement, we are licensed, bonded, and insured!' About: woodworking passion began working with his grandfather, a barn builder; 'Whether its baseboards to cabinets. I've been in the business since 1999 and I have had the same phone number for 21 years. I'm always a phone call away.' Services: complete interior trim design, deck design and installation, garage storage cabinets and lockers, coffered ceilings, kitchen cabinets, custom closets, built-ins, entertainment centers, bookcases, home office; repair: cabinet resurfacing and refacing, stair repairs, crown molding, wooden siding repairs; inspections for damaged wood. Contact: 'Text my phone anytime with inquiries and designs', 'We stay in constant communication with our customers until the job is done', Concord, North Carolina; (704) 787-2495; Areas served 'Charlotte Metro Area And surrounding counties'; 'We also will build and ship your design for any out of home projects'.",
+    "listing": "Google Maps 'Creative Carpentry of the Carolinas LLC' (2026-12-03, user's Chrome): Carpenter, +1 704-787-2495, no website linked, 3.0 from 4 reviews, none with text (two 5-star, two 1-star). Rating not shown and no reviews quoted. google = null.",
+    "credential": "'licensed, bonded, and insured' stated on the home and contact pages; no licence number published.",
+    "brand": "From their own site: light blue #c8d7ef with near-black #121213. primary = deeper blue of the same hue #3c64a6 (white 5.9:1), dark = #121213 (white 18.7:1), accent = their light blue #c8d7ef (12.9:1 on dark)."
+  },
+  "gap": "The Google listing has no website linked and four reviews without a word of text, and the GoDaddy contact form asks for name, email and address but not what you want built.",
+  "market": "US",
+  "company": {
+    "name": "Creative Carpentry",
+    "trade": "Custom carpentry and trim",
+    "city": "Concord, NC",
+    "serviceArea": [
+      "Concord",
+      "Charlotte Metro Area",
+      "Surrounding counties"
+    ],
+    "phone": "(704) 787-2495",
+    "credential": "Licensed, bonded & insured"
+  },
+  "logo": {
+    "initials": "CC",
+    "tagline": "Custom Carpentry · Concord",
+    "svg": "/assets/logos/creative-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#3c64a6",
+    "dark": "#121213",
+    "accent": "#c8d7ef"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Creative Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "In the business since 1999 · Concord",
+    "headline": "Custom carpentry in Concord.",
+    "subhead": "Trim, coffered ceilings, built-ins, cabinets, stairs and decks across the Charlotte metro. Text or send Tim your idea and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Since 1999",
+      "Licensed, bonded & insured",
+      "Charlotte metro"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Trim, crown or ceilings",
+      "Built-ins or cabinets",
+      "Stairs or deck",
+      "Repair"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Creative Carpentry assistant. Thinking about trim, built-ins, cabinets or a deck? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "From baseboards to cabinets.",
+    "body": "Tim Kelly's love of woodworking started as a kid, working alongside his grandfather, a barn builder, who taught him to drive his first nail. He's been in the business since 1999 and is all about giving people a home and design they love.",
+    "cards": [
+      {
+        "title": "Finish work",
+        "body": "Trim, crown molding and coffered ceilings."
+      },
+      {
+        "title": "Built-ins",
+        "body": "Bookcases, closets, offices and cabinets."
+      },
+      {
+        "title": "Out-of-home projects",
+        "body": "Your design built and shipped to you."
+      }
+    ],
+    "closing": "Text or call Tim with your idea for a free quote."
+  },
+  "problems": {
+    "headline": "Finish carpentry is all in the details.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send your idea and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A built-in that ends up costing double."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-finished room for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gappy miters and trim that doesn't line up."
+      }
+    ],
+    "bridge": "You need a carpenter with an eye for detail who stays in touch until the job is done."
+  },
+  "solutions": {
+    "headline": "Design, build and repair.",
+    "services": [
+      {
+        "title": "Trim, crown & coffered ceilings",
+        "body": "Complete interior trim design, crown molding and coffered ceilings.",
+        "photo": "door"
+      },
+      {
+        "title": "Built-ins & cabinets",
+        "body": "Kitchen and garage cabinets, custom closets, entertainment centers, bookcases and home offices, plus cabinet resurfacing and refacing.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Stairs, decks & repairs",
+        "body": "Deck design and installation, stair repairs, wooden siding repairs and inspections for damaged wood.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Text. Design. Build. Done.",
+    "steps": [
+      {
+        "title": "Send Tim your idea",
+        "body": "Use the form, or text or call (704) 787-2495."
+      },
+      {
+        "title": "Free quote",
+        "body": "Your design and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the details together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Charlotte-area homeowners call Tim.",
+    "themes": [
+      {
+        "title": "Since 1999",
+        "body": "Decades of finish carpentry experience."
+      },
+      {
+        "title": "Licensed, bonded & insured",
+        "body": "Covered for work in your home."
+      },
+      {
+        "title": "Eye for detail",
+        "body": "Quality driven, from baseboards to cabinets."
+      },
+      {
+        "title": "Always a call away",
+        "body": "The same phone number for over 20 years."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a design in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free quotes?",
+      "a": "Yes. Contact Creative Carpentry any time for a free quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Tim is licensed, bonded and insured."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Concord, the Charlotte metro area and surrounding counties. For projects outside the area, Tim can build your design and ship it."
+    },
+    {
+      "q": "Can I just text you a photo or a design?",
+      "a": "Yes. Text (704) 787-2495 any time with inquiries and designs."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Creative Carpentry, you get a text and email confirmation, and Tim follows up to talk through your design."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
