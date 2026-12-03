@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://jaccarpentry.godaddysites.com (home, about-us, services, contact-us; checked 2026-12-03): GoDaddy site, copper #B9844D buttons/headings on black and white. 'WE BUILD WE DESIGN WE DELIVER / YOUR VISION. OUR EXPERTISE. AT YOUR SERVICE', 'Contact us for a FREE Consultation', 'We build interior designs ranging from the best wood material in the market', About: 'Your Professional: JULIO CANALES. Family-owned business', 'Whether you need a major repair or a renovation, I can deliver professional skills at a fair price. It is our highest priority to get the job done right the first time', 'We provide a free consultation and free estimates', Services: 'Remodeling Building Designing', 'full construction, remodeling, or customize design for interior or exterior household', 'Repair & Remodeling', 'Building Designs'. Contact: 'MON-SUN : 7AM-8PM', 'We stay in constant communication with our customers until the job is done', 'For emergency service, please contact us by phone', Spanish 713-294-5630, English 832-376-1719, 15314 Old Creek Rd, Houston, TX 77060. Home page has an empty 'REVIEWS' heading.",
+    "listing": "No Google Business Profile found (2026-12-03, user's Chrome): Maps search for 'JAC CARPENTRY Houston TX' shows other Houston carpenters and a 'JAC Carpentry Inc' in New Jersey; Maps search for (832) 376-1719 returns 'Google Maps can't find'. Yelp lists 'JAC Carpentry', 15314 Old Creek Rd, Houston TX 77060 (Greenspoint), (832) 376-1719, matching the site. google = null.",
+    "brand": "From their own site: copper #B9844D (buttons, headings, theme-color) on black. primary = deeper copper #8f6232 (white 5.3:1; their #B9844D is only 3.25:1), dark = near-black #1c1a18 (white 17.4:1), accent = light copper #d09a62 (7.0:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'JAC Carpentry Houston' shows other carpenters and a JAC Carpentry in New Jersey, and the GoDaddy site's home page has an empty Reviews section and a 'Book online' button with no way to say what the project is.",
+  "market": "US",
+  "company": {
+    "name": "JAC Carpentry",
+    "trade": "Carpentry and remodeling",
+    "city": "Houston, TX",
+    "serviceArea": [
+      "Houston",
+      "Greenspoint"
+    ],
+    "phone": "832-376-1719"
+  },
+  "logo": {
+    "initials": "JC",
+    "tagline": "Carpentry & Remodeling · Houston",
+    "svg": "/assets/logos/jac-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#8f6232",
+    "dark": "#1c1a18",
+    "accent": "#d09a62"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "JAC Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Family-owned carpentry · Houston",
+    "headline": "Carpentry and remodeling in Houston.",
+    "subhead": "Repairs, remodels and custom interior and exterior designs, built to get it right the first time. Tell Julio about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Free consultation",
+      "Open 7 days, 7am–8pm",
+      "English & Spanish"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repair",
+      "Remodel",
+      "Custom design or build",
+      "Exterior carpentry"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the JAC Carpentry assistant. Got a repair, remodel or a design in mind? Tell me a bit about it and I'll help you set up a free estimate.",
+  "about": {
+    "headline": "Your vision. Our expertise.",
+    "body": "JAC Carpentry is a family-owned business led by Julio Canales, founded to bring real experience to your vision. Whether you need a major repair or a renovation, you get professional skills at a fair price and the job done right the first time.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs and remodels, inside and out."
+      },
+      {
+        "title": "Custom designs",
+        "body": "Interior and exterior pieces built to your vision."
+      },
+      {
+        "title": "Bigger projects",
+        "body": "Full construction and remodeling work."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A home project shouldn't stall on the contractor.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A number that keeps climbing once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A project that drags on for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gaps, uneven cuts and work that needs redoing."
+      }
+    ],
+    "bridge": "You need a carpenter who stays in touch until the job is done and gets it right the first time."
+  },
+  "solutions": {
+    "headline": "Remodeling, building and design.",
+    "services": [
+      {
+        "title": "Repair & remodeling",
+        "body": "Gone as far as your own know-how will take a project? Repairs and remodels for anything your home needs.",
+        "photo": "door"
+      },
+      {
+        "title": "Building designs",
+        "body": "Interior and exterior designs, customized to your vision and built from quality, long-lasting wood.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Full construction",
+        "body": "Full construction and remodeling work for your household, from the first plan to the finished build.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Design. Build. Deliver.",
+    "steps": [
+      {
+        "title": "Free consultation",
+        "body": "Use the form or call 832-376-1719."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Your project and costs evaluated up front."
+      },
+      {
+        "title": "The build",
+        "body": "Constant communication until the job is done."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished work together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Houston homeowners call JAC.",
+    "themes": [
+      {
+        "title": "Family-owned",
+        "body": "You deal with Julio, not a call center."
+      },
+      {
+        "title": "Right the first time",
+        "body": "Their highest priority on every job."
+      },
+      {
+        "title": "Custom designs",
+        "body": "Unique work, customized to your vision."
+      },
+      {
+        "title": "Fair price",
+        "body": "Free consultation and free estimates."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to start your project?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free consultation. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free estimates?",
+      "a": "Yes. JAC Carpentry offers a free consultation and a free estimate so you know your costs up front."
+    },
+    {
+      "q": "What kind of work do you do?",
+      "a": "Repairs, remodeling, full construction and custom interior and exterior designs."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "Monday to Sunday, 7am to 8pm. For emergency service, call 832-376-1719."
+    },
+    {
+      "q": "Do you speak Spanish?",
+      "a": "Yes. Call 713-294-5630 for Spanish or 832-376-1719 for English."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to JAC Carpentry, you get a text and email confirmation, and Julio follows up to set up your free consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
