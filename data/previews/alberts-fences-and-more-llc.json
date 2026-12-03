@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://adalbertog.wixsite.com/allc (home, services, about, contact; checked 2026-12-04): free Wix site (footer still '© 2023 by Name of Site'), navy #002e5d header, photo of a black wrought-iron driveway gate. Home: '\"Your design becomes our creation\"' with the rest still Wix placeholders ('I'm a title.', 'I'm a paragraph...'); social icons link to Wix's own pages. Services: 'Albert's Fences & More, LLC creates the design the client requests. Free estimates. serves residential and commercial clients.' Repair damaged fences or gates, chain link fences, wrought iron fences, balconies, A/C cages, window security bars, puppy bars, wood fences, gate openers/access control, 'Add security to your business or home.' About: 'We are not offensive with our prices! ... a small family-owned business that has been running for about 10 years. Our workers have 20-years experience in the welding business. The helm of the company is Adalberto Gonzalez, an experienced welder ... We collaborate on ideas and customize any request.' Team: Adalberto Gonzalez (Owner/Manager), Alejandrino Gonzalez (employee, about 5 years). Contact: 1609 Buschong St., Houston, Texas 77039; Cell (281) 904-6848; Albertsfencesandmore91@gmail.com.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Albert's Fences & More Houston' lists other Houston fence companies (Penco Access Control, Custom Security Fence and Iron Works, AYMS Fence), and a Maps search for 281-904-6848 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: navy #002e5d. primary = brighter navy #1f4f86 (white 8.3:1), dark = deep navy #0e1d30 (white 17.0:1), accent = steel blue #9cc3ee (9.3:1 on dark)."
+  },
+  "gap": "The home page is still the Wix template ('I'm a title', 'I'm a paragraph', footer '© by Name of Site'), and there's no Google Business Profile, so Houston searches only show other iron-fence companies.",
+  "market": "US",
+  "company": {
+    "name": "Albert's Fences & More, LLC",
+    "trade": "Fencing and iron work",
+    "city": "Houston, TX",
+    "serviceArea": [
+      "Houston",
+      "North Houston (77039)"
+    ],
+    "phone": "(281) 904-6848"
+  },
+  "logo": {
+    "initials": "AF",
+    "tagline": "Fences & Iron Work · Houston",
+    "svg": "/assets/logos/alberts-fences-and-more-llc.svg"
+  },
+  "brand": {
+    "primary": "#1f4f86",
+    "dark": "#0e1d30",
+    "accent": "#9cc3ee"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Albert's Fences",
+  "google": null,
+  "hero": {
+    "eyebrow": "Your design becomes our creation",
+    "headline": "Fences and iron work in Houston.",
+    "subhead": "Wrought iron, chain link and wood fences, gates, openers and security bars, welded by a family crew with 20 years in the trade. Tell Albert about your design and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "20 years welding",
+      "Custom designs",
+      "Homes & businesses"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Wrought iron fence or gate",
+      "Chain link or wood fence",
+      "Gate opener or access control",
+      "Security bars or repair"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Albert's Fences assistant. Need a new fence, an iron gate or security bars? Tell me a bit about your design and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Your design becomes our creation.",
+    "body": "Albert's Fences & More is a small family-owned business that has been running for about 10 years, led by Adalberto Gonzalez, an experienced welder who takes his job seriously. The crew brings 20 years of welding experience, collaborates on ideas and customizes any request.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Fences, gates and security bars."
+      },
+      {
+        "title": "Businesses",
+        "body": "Security fencing and access control."
+      },
+      {
+        "title": "Custom designs",
+        "body": "Balconies, A/C cages and one-off iron work."
+      }
+    ],
+    "closing": "Call or send your design for a free estimate."
+  },
+  "problems": {
+    "headline": "Iron work is only as good as the welder.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A custom gate that ends up costing double."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Your property left open for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Weak welds and gates that sag."
+      }
+    ],
+    "bridge": "You need an experienced welder who builds your design properly at a fair price."
+  },
+  "solutions": {
+    "headline": "Fences, gates and security.",
+    "services": [
+      {
+        "title": "Wrought iron fences & gates",
+        "body": "Custom wrought iron fences and gates, plus gate openers and access control.",
+        "photo": "gate"
+      },
+      {
+        "title": "Chain link & wood fences",
+        "body": "Chain link and wood fences for homes and businesses, and repairs to damaged fences or gates.",
+        "photo": "fence"
+      },
+      {
+        "title": "Security & custom iron work",
+        "body": "Window security bars, A/C cages, puppy bars and balconies, built to your design.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Estimate. Weld. Install.",
+    "steps": [
+      {
+        "title": "Share your design",
+        "body": "Use the form or call (281) 904-6848."
+      },
+      {
+        "title": "Free estimate",
+        "body": "A fair price for your custom work."
+      },
+      {
+        "title": "Fabrication",
+        "body": "Welded and built by an experienced crew."
+      },
+      {
+        "title": "Installation",
+        "body": "Installed and checked with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Houston calls Albert.",
+    "themes": [
+      {
+        "title": "20 years welding",
+        "body": "Experienced fabricators, not just installers."
+      },
+      {
+        "title": "Your design",
+        "body": "They collaborate and customize any request."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Their prices are not offensive."
+      },
+      {
+        "title": "Family owned",
+        "body": "Running for about 10 years."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a design in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. Albert's Fences & More offers free estimates."
+    },
+    {
+      "q": "Can you build a custom gate to my design?",
+      "a": "Yes. They collaborate on ideas and customize any request, from gates to balconies."
+    },
+    {
+      "q": "Do you install gate openers?",
+      "a": "Yes. Gate openers and access control, plus security for your home or business."
+    },
+    {
+      "q": "Do you work for businesses?",
+      "a": "Yes. Residential and commercial clients."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Albert's Fences & More, you get a text and email confirmation, and Albert follows up with your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
