@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://bandbcustomrenovationsllc.godaddysites.com (checked 2026-12-04): GoDaddy site, theme-color #3496b2, link teal #288099. 'Welcome to B & B Custom Renovations, LLC.!' Mission: 'to provide high-quality home improvement products and services to our customers at affordable prices. We strive to exceed our customers' expectations with exceptional service'. Services: Windows and Doors ('curb appeal and energy efficiency ... a variety of styles and materials'), Custom Shower Glass Doors and Mirrors ('finishing touches in your current or newly remodeled bathroom. Quality software to design shower glass doors and enclosure to fit your specific specification'), Bathroom Renovations ('vanities, showers, and toilets'), Flooring Materials ('hardwood to tile to carpet'), Complete Turn Key Remodeling ('From handy man services to full renovations ... No job to big or small'). Contact: Slidell, LA 70458; Jason 985-710-9449; Evan 985-768-1023; secure.asap@gmail.com; hours 09:00 am – 05:00 pm; form with attachments.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'B & B Custom Renovations Slidell LA' lists other businesses (B&B Plumbing Repair, B&B Contractors), and Maps search for 985-710-9449 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: teal-blue #3496b2 / #288099. primary = deeper teal #23748c (white 5.3:1), dark = deep teal navy #0f2d38 (white 14.5:1), accent = light aqua #7fd0e6 (8.3:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'B & B Custom Renovations Slidell' shows a plumber and another contractor instead, and the site's contact email is 'secure.asap@gmail.com', which doesn't read like the business.",
+  "market": "US",
+  "company": {
+    "name": "B & B Custom Renovations, LLC",
+    "trade": "Kitchen and bathroom renovations",
+    "city": "Slidell, LA",
+    "serviceArea": [
+      "Slidell",
+      "Northshore"
+    ],
+    "phone": "985-710-9449"
+  },
+  "logo": {
+    "initials": "BB",
+    "tagline": "Custom Renovations · Slidell",
+    "svg": "/assets/logos/b-and-b-custom-renovations-llc.svg"
+  },
+  "brand": {
+    "primary": "#23748c",
+    "dark": "#0f2d38",
+    "accent": "#7fd0e6"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "B & B Renovations",
+  "google": null,
+  "hero": {
+    "eyebrow": "Turnkey remodeling · Slidell, LA",
+    "headline": "Bathroom and home renovations in Slidell.",
+    "subhead": "Bathroom renovations, custom shower glass, windows, doors and flooring, from handyman jobs to full turnkey remodels. Tell Jason about your project and get an estimate.",
+    "trustLine": [
+      "Custom shower glass",
+      "Windows & doors",
+      "No job too big or small"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom renovation",
+      "Shower glass or mirrors",
+      "Windows or doors",
+      "Flooring or full remodel"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the B & B Custom Renovations assistant. Thinking about a bathroom, new shower glass, windows or flooring? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "High quality at affordable prices.",
+    "body": "B & B Custom Renovations, LLC is run by Jason and Evan in Slidell. The mission is high-quality home improvement products and services at affordable prices, with service that goes beyond what you expect, from a small handyman fix to a complete turnkey remodel.",
+    "cards": [
+      {
+        "title": "Bathrooms",
+        "body": "Vanities, showers, toilets and glass."
+      },
+      {
+        "title": "Curb appeal",
+        "body": "Windows and doors that save energy too."
+      },
+      {
+        "title": "Whole-home",
+        "body": "Flooring and turnkey remodels."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't mean juggling five contractors.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "You reach out and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A bathroom out of action for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Glass that doesn't fit and gaps in the tile."
+      }
+    ],
+    "bridge": "You need one crew that handles the whole job and finishes it properly."
+  },
+  "solutions": {
+    "headline": "Bathrooms, glass, windows and floors.",
+    "services": [
+      {
+        "title": "Bathroom renovations & shower glass",
+        "body": "Vanities, showers and toilets, plus custom shower glass doors, enclosures and mirrors designed to your exact measurements.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Windows & doors",
+        "body": "New windows and doors in a range of styles and materials for curb appeal and energy efficiency.",
+        "photo": "door"
+      },
+      {
+        "title": "Flooring & turnkey remodeling",
+        "body": "Hardwood, tile and carpet, plus complete turnkey remodels and handyman services.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Design. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Jason about the job",
+        "body": "Use the form or call 985-710-9449."
+      },
+      {
+        "title": "Design & estimate",
+        "body": "Options, measurements and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Quality products, installed properly."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "A look over the finished job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Slidell calls B & B.",
+    "themes": [
+      {
+        "title": "Affordable",
+        "body": "High quality at fair prices."
+      },
+      {
+        "title": "Custom glass",
+        "body": "Shower doors designed to fit exactly."
+      },
+      {
+        "title": "Turnkey",
+        "body": "One crew from start to finish."
+      },
+      {
+        "title": "Any size job",
+        "body": "From handyman fixes to full remodels."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready to upgrade your home?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No job too big or small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you make custom shower glass?",
+      "a": "Yes. Shower glass doors, enclosures and mirrors are designed to fit your exact bathroom."
+    },
+    {
+      "q": "Do you do small jobs too?",
+      "a": "Yes. From handyman services to full turnkey renovations."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Slidell and the surrounding area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "9am to 5pm. Call Jason on 985-710-9449 or Evan on 985-768-1023, or send a request any time."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to B & B Custom Renovations, you get a text and email confirmation, and they follow up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
