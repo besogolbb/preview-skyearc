@@ -1,0 +1,214 @@
+{
+  "_sources": {
+    "website": "https://aaronmather6.wixsite.com/arroofingplumbing (checked 2026-12-03): free Wix site, navy #2a2b7c and teal #2a7c6f. 'Precision. Punctuality. Excellence.' 'I've been in roofing and construction for 15 years. I am personally on every job we take on working making sure everything is done correctly an professionally. I've had this business for 5 years ... We do every type of roofing there is. We also do plumbing as well we do it right or we don't do it at all.' 'I'm a Roofing Contractor in the Coal Township area', 'starting out as a professional Roofing Contractor in 2020'. Services: Waterproofing, Roofing Repair ('Call today for your free estimate'), Roofing Inspection, Plumbing, Roof Replacement. Contact: 1540 Tioga St, Marshallton, Northumberland County 17866; aaronmather6@gmail.com; 570-492-2268. The 'not had an unsatisfied customer' line is not used.",
+    "listing": "Google Maps 'AR Roofing & Plumbing' (2026-12-03, user's Chrome): Roofing contractor, +1 570-492-2268, aaronmather.wixsite.com, 5.0 from 75 reviews. Topic chips: fair pricing 20, timeliness 6, quick response time 5, quick quote 4, respectful crew 4, metal roof installation 3, budget-friendly 3, affordable 3, flashing work 2, leak repair 2. Reviews by Megan Haverty (6 months ago), Trix Middlekauff (3 weeks ago), Ivy Shull (2 years ago) copied verbatim, all 5 stars.",
+    "brand": "From their own site: navy #2a2b7c and teal #2a7c6f. primary = deeper teal #24706a (white 5.8:1), dark = their navy #2a2b7c (white 12.1:1), accent = light teal #7fd3c3 (6.9:1 on dark)."
+  },
+  "gap": "With 5.0 from 75 Google reviews, the free Wix site has no rating or reviews on it, and the quote form is a generic name/email/subject/message box that never asks whether it's a leak, a new roof or plumbing.",
+  "market": "US",
+  "company": {
+    "name": "AR Roofing & Plumbing",
+    "trade": "Roofing and plumbing",
+    "city": "Marshallton, PA",
+    "serviceArea": [
+      "Marshallton",
+      "Coal Township",
+      "Northumberland County"
+    ],
+    "phone": "570-492-2268"
+  },
+  "logo": {
+    "initials": "AR",
+    "tagline": "Roofing & Plumbing · Marshallton",
+    "svg": "/assets/logos/ar-roofing-and-plumbing.svg"
+  },
+  "brand": {
+    "primary": "#24706a",
+    "dark": "#2a2b7c",
+    "accent": "#7fd3c3"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "AR Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 75,
+    "profileUrl": "https://www.google.com/maps/place/AR+Roofing+%26+Plumbing/@40.889599,-76.6194919,10z/data=!4m6!3m5!1s0x4fec4d0a9cbc10bf:0x870d08a12e8835f8!8m2!3d40.889599!4d-76.619492!16s%2Fg%2F11w28h_66_?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Roofing contractor · Coal Township area",
+    "headline": "Roofing and plumbing in Marshallton.",
+    "subhead": "Roof repairs, replacements, inspections, waterproofing and plumbing, with Aaron on every job. Tell him what's going on and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Owner on every job",
+      "15 years in roofing",
+      "Fair pricing"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Roof replacement",
+      "Inspection",
+      "Plumbing"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the AR Roofing & Plumbing assistant. Got a leak, an old roof or a plumbing job? Tell me what's going on and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Done right, or not at all.",
+    "body": "Aaron has been in roofing and construction for 15 years and started AR Roofing & Plumbing in 2020. He's personally on every job, making sure it's done correctly and professionally, and the business handles every type of roofing plus plumbing.",
+    "cards": [
+      {
+        "title": "Leaks & repairs",
+        "body": "Fixed before the damage spreads."
+      },
+      {
+        "title": "New roofs",
+        "body": "Full replacements, including metal."
+      },
+      {
+        "title": "Plumbing",
+        "body": "The same crew for jobs inside."
+      }
+    ],
+    "closing": "Call Aaron or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A roof problem shouldn't turn into a waiting game.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once the old roof comes off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a roofer who answers fast, prices fairly and cleans up after the job."
+  },
+  "solutions": {
+    "headline": "Roofing, waterproofing and plumbing.",
+    "services": [
+      {
+        "title": "Roof replacement",
+        "body": "Every type of roofing, including metal roof installs. Aaron goes over the options in your price range and lets you decide.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Repairs, inspections & waterproofing",
+        "body": "Leak and flashing repairs, inspections and waterproofing, with every step explained before work begins.",
+        "photo": "siding"
+      },
+      {
+        "title": "Plumbing",
+        "body": "Plumbing work done by the same team, right the first time.",
+        "photo": "plumbing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Estimate. Done.",
+    "steps": [
+      {
+        "title": "Tell Aaron what's going on",
+        "body": "Use the form or call 570-492-2268."
+      },
+      {
+        "title": "Inspection",
+        "body": "A look at the roof and your options."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Exactly what to expect and what it costs."
+      },
+      {
+        "title": "The work",
+        "body": "Aaron on site, start to finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why homeowners call AR Roofing.",
+    "themes": [
+      {
+        "title": "Fair pricing",
+        "body": "The most mentioned topic in their reviews."
+      },
+      {
+        "title": "Quick response",
+        "body": "Fast replies and quick quotes."
+      },
+      {
+        "title": "Owner on every job",
+        "body": "Aaron is personally on site."
+      },
+      {
+        "title": "Respectful crew",
+        "body": "Clean, on time and communicative."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Trix Middlekauff",
+      "rating": 5,
+      "text": "I wish every contractor was like Aaron and his team! They did a perfect job on my roof. I have a small home and the work was finished within a day, and they left the space around my home even cleaner than when they arrived! Incredibly communicative, fast, clean, and fair. What more could you want?",
+      "date": "3 weeks ago"
+    },
+    {
+      "author": "Megan Haverty",
+      "rating": 5,
+      "text": "Phenomenal job by Aaron and his team. From the first call to having everything finished, it only took them about a week. Very fair pricing and professional. I highly recommend AR Roofing & Plumbing for any roofing/siding needs!!",
+      "date": "6 months ago"
+    },
+    {
+      "author": "Ivy Shull",
+      "rating": 5,
+      "text": "I definitely recommend Aaron! He was very quick with responding and within a couple of days began working on my roof, and then finished the work very quickly and efficiently! He gave above and beyond for me. He was also very upfront and reasonable with all estimates and costs.",
+      "date": "2 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a leak or an old roof?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "Free estimate. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you offer free estimates?",
+      "a": "Yes. Call or send a request and Aaron will set up a free estimate."
+    },
+    {
+      "q": "What kinds of roofs do you work on?",
+      "a": "Every type of roofing, including metal roof installs, plus repairs, inspections and waterproofing."
+    },
+    {
+      "q": "Do you really do plumbing too?",
+      "a": "Yes. AR Roofing & Plumbing handles plumbing as well as roofing."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Marshallton, Coal Township and the surrounding Northumberland County area."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to AR Roofing & Plumbing, you get a text and email confirmation, and Aaron follows up to set up your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
