@@ -1,0 +1,207 @@
+{
+  "_sources": {
+    "website": "https://huckhandyman83.wixsite.com/hucks-handyman-servi (huckshandymanservice.com redirects here; checked 2026-12-04): Wix Harmony site (©2026), orange #e65a28 buttons on cream #f4f1ed, black-and-white saw-blade logo 'HUCKS HANDYMAN SERVICES LLC (414) 940-4710'. 'Service You Can Depend On. Reliable expertise for all your household needs. From general repairs to precision tasks, we provide the industrial-grade quality your home deserves with speed and integrity.' Services: Junk Removal ('household debris to industrial scrap'), Lawn Care ('mowing, edging, and seasonal cleanup'), General Maintenance ('Reliable household repairs and preventative maintenance tasks'). Book Online page with booking calendars for lawn care and day-to-day maintenance. Contact: huckhandyman83@gmail.com, 414-940-4710. Social icons point to platform home pages, not real profiles.",
+    "listing": "Google Maps 'Hucks Handyman Services LLC' (2026-12-04, user's Chrome): Handyman, 4564 N Sunset Dr, Mosinee, WI 54455, +1 414-940-4710, huckshandymanservice.com, open 24 hours, 5.0 from 2 reviews. Reviews by Thomas Wendt (2 months ago) and James Larson (8 months ago) copied verbatim, both 5 stars.",
+    "location": "Listing address is Mosinee, WI (Marathon County, central Wisconsin); the sheet says Milwaukee Area. The page uses Mosinee.",
+    "brand": "From their own site: orange #e65a28, cream, black. primary = deeper orange #c2461a (white 5.0:1; their #e65a28 is about 3.5:1), dark = near-black #1a1a1a (white 17.4:1), accent = light orange #f0845a (6.8:1 on dark)."
+  },
+  "gap": "Their social buttons link to the platforms' home pages instead of real profiles, and the Google listing's two 5-star reviews (including a cabinet rebuild done in a week) aren't anywhere on the site.",
+  "market": "US",
+  "company": {
+    "name": "Hucks Handyman Services",
+    "trade": "Handyman and property maintenance",
+    "city": "Mosinee, WI",
+    "serviceArea": [
+      "Mosinee",
+      "Wausau area",
+      "Marathon County"
+    ],
+    "phone": "414-940-4710"
+  },
+  "logo": {
+    "initials": "H",
+    "tagline": "Handyman Services · Mosinee, WI",
+    "svg": "/assets/logos/hucks-handyman-services.svg"
+  },
+  "brand": {
+    "primary": "#c2461a",
+    "dark": "#1a1a1a",
+    "accent": "#f0845a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Hucks Handyman",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Hucks+Handyman+Services+LLC/@44.6767169,-89.634956,17z/data=!4m6!3m5!1s0x880041f3345eabeb:0x4c9fc52e5d4c89fa!8m2!3d44.6767169!4d-89.634956!16s%2Fg%2F11z2n6kqkj?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Service you can depend on · Central Wisconsin",
+    "headline": "Handyman services in Mosinee.",
+    "subhead": "General repairs, maintenance, junk removal and lawn care for homes around Mosinee and Wausau, done with speed and integrity. Tell us what needs doing and get an estimate.",
+    "trustLine": [
+      "Fast response",
+      "Fair estimates",
+      "Repairs, junk & lawns"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repairs or maintenance",
+      "Junk removal",
+      "Lawn care",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Hucks Handyman assistant. Got repairs, junk to haul or a lawn that needs work? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "Reliable expertise for your household.",
+    "body": "Hucks Handyman Services takes care of the jobs around your home, from general repairs and preventative maintenance to hauling away junk and keeping the lawn in shape. Every job gets industrial-grade quality, done with speed and integrity.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs and the fix-it list."
+      },
+      {
+        "title": "Clear-outs",
+        "body": "Junk removal and responsible disposal."
+      },
+      {
+        "title": "Yards",
+        "body": "Mowing, edging and seasonal cleanup."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "The fix-it list shouldn't keep growing.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Debris left behind after the job."
+      }
+    ],
+    "bridge": "You need a handyman who calls back fast, prices fairly and gets it done."
+  },
+  "solutions": {
+    "headline": "Repairs, junk removal and lawn care.",
+    "services": [
+      {
+        "title": "General maintenance & repairs",
+        "body": "Household repairs and preventative maintenance, from a sticking door to rebuilding kitchen cabinets.",
+        "photo": "door"
+      },
+      {
+        "title": "Junk removal",
+        "body": "Efficient clearing and responsible disposal of unwanted items, from household debris to scrap.",
+        "photo": "deck"
+      },
+      {
+        "title": "Lawn care",
+        "body": "Mowing, edging and seasonal cleanup to keep your property in peak condition.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us what needs doing",
+        "body": "Use the form or call 414-940-4710."
+      },
+      {
+        "title": "Look & estimate",
+        "body": "A quick visit and a fair price."
+      },
+      {
+        "title": "The work",
+        "body": "Done fast, done properly."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over the job together."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Mosinee calls Hucks.",
+    "themes": [
+      {
+        "title": "Fast response",
+        "body": "Called back the next day, per their reviews."
+      },
+      {
+        "title": "Fair estimates",
+        "body": "Reasonable prices, agreed up front."
+      },
+      {
+        "title": "Quality work",
+        "body": "Industrial-grade precision at home."
+      },
+      {
+        "title": "One call",
+        "body": "Repairs, junk removal and lawn care."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Thomas Wendt",
+      "rating": 5,
+      "text": "I hired Huck's Handyman to fix and reinstall some kitchen cabinets.  I contacted them on a Thursday, they called back the next day and took a look on Saturday.  They provided a fair estimate. Came by on Tuesday to take down the cabinets. They had them rebuilt and ready to replace on Thursday.  I was not available, so they did the install on Friday. The cabinets are like new and much sturdier than they were previously. Quick, professional, and at a reasonable price.  Just what one should expect from a handyman. They did a great job.",
+      "date": "2 months ago"
+    },
+    {
+      "author": "James Larson",
+      "rating": 5,
+      "text": "Fastest response and professional service.",
+      "date": "8 months ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No job too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Mosinee and the surrounding central Wisconsin area. Ask about your address when you request an estimate."
+    },
+    {
+      "q": "Can you haul away junk?",
+      "a": "Yes. Junk removal with responsible disposal, from household debris to scrap."
+    },
+    {
+      "q": "Do you do regular lawn care?",
+      "a": "Yes. Mowing, edging and seasonal cleanup, and you can book it online."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Hucks Handyman Services, you get a text and email confirmation, and they follow up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
