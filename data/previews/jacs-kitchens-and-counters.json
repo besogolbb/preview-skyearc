@@ -1,0 +1,208 @@
+{
+  "_sources": {
+    "website": "https://jacsbilling.wixsite.com/jacskitchens (home, about-1; checked 2026-12-04): free Wix site (About tab still titled 'About | My Site'), dark red #8b0000 and dusty rose header, cream background, logo 'Jac's Kitchens & Counters'. Top bar: '700 Beechwood Ave Farrell, PA 16121 | TEL: 724-981-8858'. Home: 'We are dedicated to providing top-notch kitchen and bathroom remodeling services ... Our knowledgeable designers will help you to explore and design your dream kitchen or bathroom in a relaxed environment. With over 43 years of experience ... As a family owned and operated company', 'Give us a call today to schedule an appointment'; services: full kitchen & bathroom renovations, custom stone pieces (countertops), custom cabinetry ('take a small space and maximize it's functionality'), 'competitive prices for our kitchen remodeling services, including custom designs, complete renovations, and commercial solutions', custom spaces 'From laundry rooms, wet bars, closets, to home offices'. About: 'Sam Pontera, Owner and founder of Jac's Kitchens & Counters started the company in 1981', 'custom kitchen and bath design, remodeling and installation ... From Contemporary to traditional styles'. Facebook linked.",
+    "listing": "Google Maps 'Jac's Kitchens and Counters' (2026-12-04, user's Chrome): Contractor, 700 Beechwood Ave, Farrell, PA 16121, +1 724-981-8858, jacsbilling.wixsite.com, 4.1 from 10 reviews. Most recent review (1 star, 8 months ago) describes a measure-up with no follow-up call. 5-star reviews by Dan Dragicevic (2 years ago) and Carol Hitchcock (11 years ago) copied verbatim. Reviews by FRED ZWICKER and john monsman skipped (they respond to other reviewers).",
+    "brand": "From their own site: dark red #8b0000, dusty rose, cream. primary = their dark red #8b0000 (white 10.0:1), dark = warm near-black #1d1414 (white 18.1:1), accent = soft rose #e8b4b4 (10.0:1 on dark)."
+  },
+  "gap": "The newest Google review is from someone who was measured up in December and never heard back despite calling and messaging, and the site only says 'give us a call' with no way to book or send project details.",
+  "market": "US",
+  "company": {
+    "name": "Jac's Kitchens & Counters",
+    "trade": "Kitchen and bathroom remodeling",
+    "city": "Farrell, PA",
+    "serviceArea": [
+      "Farrell",
+      "Shenango Valley",
+      "Columbiana"
+    ],
+    "phone": "724-981-8858"
+  },
+  "logo": {
+    "initials": "JK",
+    "tagline": "Kitchens & Counters · Farrell, PA",
+    "svg": "/assets/logos/jacs-kitchens-and-counters.svg"
+  },
+  "brand": {
+    "primary": "#8b0000",
+    "dark": "#1d1414",
+    "accent": "#e8b4b4"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Jac's Kitchens",
+  "google": {
+    "rating": 4.1,
+    "reviewCount": 10,
+    "profileUrl": "https://www.google.com/maps/place/Jac%27s+Kitchens+and+Counters/@41.2120835,-80.496865,17z/data=!4m6!3m5!1s0x8833c02b0a554a69:0xa3fa8e4b53570609!8m2!3d41.2120835!4d-80.496865!16s%2Fg%2F1trsynqv?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family owned since 1981",
+    "headline": "Kitchen and bath remodeling in Farrell.",
+    "subhead": "Custom kitchens, bathrooms, cabinetry and stone countertops, designed with you in a relaxed showroom on Beechwood Ave. Tell Sam's team about your space and book a design appointment.",
+    "primaryCta": "Book a design appointment",
+    "trustLine": [
+      "Since 1981",
+      "In-house designers",
+      "Custom stone & cabinetry"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Bathroom remodel",
+      "Countertops",
+      "Custom cabinetry"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Jac's Kitchens assistant. Thinking about a new kitchen, bathroom or countertops? Tell me a bit about your space and I'll help you book a design appointment.",
+  "about": {
+    "headline": "The heart of every home.",
+    "body": "Sam Pontera founded Jac's Kitchens & Counters in 1981, and the family-owned team has been designing kitchens and baths ever since. Their designers work closely with you, from contemporary to traditional, so the finished space fits the way you live, right down to the last detail.",
+    "cards": [
+      {
+        "title": "Kitchens",
+        "body": "Custom designs and complete renovations."
+      },
+      {
+        "title": "Bathrooms",
+        "body": "Remodels planned around your needs."
+      },
+      {
+        "title": "Custom spaces",
+        "body": "Laundry rooms, wet bars, closets and offices."
+      }
+    ],
+    "closing": "Call or send a few details to book a design appointment."
+  },
+  "problems": {
+    "headline": "Your dream kitchen shouldn't stall after the measure-up.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Measurements taken, then silence."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A design that ends up costing double."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for months."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Counters and cabinets that don't quite fit."
+      }
+    ],
+    "bridge": "You need experienced designers who plan every detail and keep you in the loop."
+  },
+  "solutions": {
+    "headline": "Kitchens, baths, stone and cabinetry.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "Custom kitchen design and complete renovations, from contemporary to traditional.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathroom remodels",
+        "body": "Bathroom renovations designed around your needs and installed by the same team.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Countertops & custom cabinetry",
+        "body": "Custom stone countertops and cabinetry that make the most of small spaces, plus wet bars, closets and home offices.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Visit. Design. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Book an appointment",
+        "body": "Use the form or call 724-981-8858."
+      },
+      {
+        "title": "Design",
+        "body": "Explore options with a designer."
+      },
+      {
+        "title": "Quote",
+        "body": "Competitive pricing for your design."
+      },
+      {
+        "title": "Install",
+        "body": "Remodeled and installed down to the last detail."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Shenango Valley calls Jac's.",
+    "themes": [
+      {
+        "title": "43+ years",
+        "body": "Designing kitchens and baths since 1981."
+      },
+      {
+        "title": "Family owned",
+        "body": "Spaces that feel like home."
+      },
+      {
+        "title": "In-house design",
+        "body": "Plan it with a designer, not a catalog."
+      },
+      {
+        "title": "Stone & cabinetry",
+        "body": "Custom countertops and cabinets."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Dan Dragicevic",
+      "rating": 5,
+      "text": "Had them do the counter top at our last house and had them just do the counters at our current house.   Another great job at an excellent price",
+      "date": "2 years ago"
+    },
+    {
+      "author": "Carol Hitchcock",
+      "rating": 5,
+      "text": "I have had two kitchens and a pavilion done by Jac's Kitchens and they do FABULOUS work. I would highly recommend to anyone who is looking to get work done to call them.  Sam has great insight to designing whatever you want done!",
+      "date": "11 years ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to design your dream kitchen?",
+    "body": "Send a few details or pick a time to visit the showroom. You'll get a clear quote before any work is booked.",
+    "cta": "Book a design appointment",
+    "microcopy": "Relaxed design session. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Where is your showroom?",
+      "a": "700 Beechwood Ave, Farrell, PA 16121. Call 724-981-8858 to schedule an appointment."
+    },
+    {
+      "q": "Do you do countertops only?",
+      "a": "Yes. Jac's makes custom stone countertops as well as full kitchen and bath remodels."
+    },
+    {
+      "q": "Can you help design the space?",
+      "a": "Yes. Their designers help you explore and design your kitchen or bathroom, from contemporary to traditional."
+    },
+    {
+      "q": "Do you work on commercial spaces?",
+      "a": "Yes. They offer commercial solutions as well as residential remodels."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Jac's Kitchens & Counters, you get a text and email confirmation, and the team follows up to book your design appointment."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
