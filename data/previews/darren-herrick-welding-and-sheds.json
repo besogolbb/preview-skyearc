@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://darrenherrick.wixsite.com/home (checked 2026-12-04): free Wix one-page site titled 'Darren Herrick Welding & Sheds | West Wyalong | Riverina', orange #e8651e 'DHW Darren Herrick Welding' logo on charcoal. 'With almost 30 years experience in the industry, Darren has the skills and know-how to get your job done efficiently and on budget.' 'QUALITY BUILT SHEDS & WELDING SERVICES'. Services: Roofing Structures & Pergolas, Shed Design & Construction, General Fabrication. Contact: Darren Herrick, M 0424 242 660, dherrick164@outlook.com, 62 Clear Ridge Road, West Wyalong, NSW. No quote form.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Darren Herrick Welding West Wyalong' lists only CJM Welding & Fabrication and Renrow Steel And Fabrication. google = null.",
+    "brand": "From their own site: orange #e8651e on charcoal. primary = deeper orange #c04f14 (white 5.0:1; their #e8651e is about 3.4:1), dark = charcoal #1e1e1e (white 16.7:1), accent = light orange #f28d50 (7.6:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for Darren in West Wyalong only shows two other fabricators, and the one-page site has no quote form or photos of finished sheds.",
+  "market": "AU",
+  "company": {
+    "name": "Darren Herrick Welding & Sheds",
+    "trade": "Sheds, pergolas and welding",
+    "city": "West Wyalong, NSW",
+    "serviceArea": [
+      "West Wyalong",
+      "Riverina"
+    ],
+    "phone": "0424 242 660"
+  },
+  "logo": {
+    "initials": "DH",
+    "tagline": "Welding & Sheds · West Wyalong",
+    "svg": "/assets/logos/darren-herrick-welding-and-sheds.svg"
+  },
+  "brand": {
+    "primary": "#c04f14",
+    "dark": "#1e1e1e",
+    "accent": "#f28d50"
+  },
+  "assetFolder": "builders",
+  "assistantName": "Darren Herrick Welding",
+  "google": null,
+  "hero": {
+    "eyebrow": "Almost 30 years in the industry · Riverina",
+    "headline": "Sheds, pergolas and welding in West Wyalong.",
+    "subhead": "Shed design and construction, roofing structures and pergolas, and general fabrication, done efficiently and on budget. Tell Darren about the job and get a quote.",
+    "trustLine": [
+      "Almost 30 years",
+      "Sheds designed & built",
+      "On budget"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New shed",
+      "Pergola or roofing structure",
+      "General fabrication",
+      "Repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Darren Herrick Welding assistant. Need a shed, a pergola or some fabrication work? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Quality built sheds and welding services.",
+    "body": "Darren Herrick has almost 30 years of experience in the industry, building sheds, roofing structures and pergolas and taking on general fabrication around West Wyalong and the Riverina. He has the skills and know-how to get your job done efficiently and on budget.",
+    "cards": [
+      {
+        "title": "Farms",
+        "body": "Machinery and storage sheds."
+      },
+      {
+        "title": "Homes",
+        "body": "Pergolas and roofing structures."
+      },
+      {
+        "title": "One-offs",
+        "body": "General fabrication and repairs."
+      }
+    ],
+    "closing": "Call Darren or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A shed should go up on time and on budget.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask about a shed and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A kit price that doesn't include the work."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Harvest comes before the shed is finished."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rough welds and sheeting that leaks."
+      }
+    ],
+    "bridge": "You need an experienced local who designs it right and builds it on budget."
+  },
+  "solutions": {
+    "headline": "Sheds, pergolas and fabrication.",
+    "services": [
+      {
+        "title": "Shed design & construction",
+        "body": "Sheds designed for the job and built to last, from the slab up.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Roofing structures & pergolas",
+        "body": "Roofing structures and pergolas for homes and outdoor areas.",
+        "photo": "pergola"
+      },
+      {
+        "title": "General fabrication",
+        "body": "Welding and fabrication for farm, home and business jobs.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Design. Quote. Build.",
+    "steps": [
+      {
+        "title": "Tell Darren about the job",
+        "body": "Use the form or call 0424 242 660."
+      },
+      {
+        "title": "Design",
+        "body": "The right size and layout for the job."
+      },
+      {
+        "title": "Quote",
+        "body": "A clear price, on budget."
+      },
+      {
+        "title": "The build",
+        "body": "Done efficiently, start to finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Riverina calls Darren.",
+    "themes": [
+      {
+        "title": "Almost 30 years",
+        "body": "Skills and know-how in the industry."
+      },
+      {
+        "title": "On budget",
+        "body": "Efficient work at the agreed price."
+      },
+      {
+        "title": "Local",
+        "body": "Based in West Wyalong."
+      },
+      {
+        "title": "Design & build",
+        "body": "From the plan to the finished shed."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Need a shed or a pergola?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you design the shed as well?",
+      "a": "Yes. Darren handles shed design and construction."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "West Wyalong and the Riverina. Ask about your property when you request a quote."
+    },
+    {
+      "q": "Do you build pergolas?",
+      "a": "Yes. Roofing structures and pergolas, as well as sheds."
+    },
+    {
+      "q": "Can you fix or fabricate something one-off?",
+      "a": "Yes. General fabrication and welding for farm, home and business jobs."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Darren, you get a text and email confirmation, and he follows up to talk through the job."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
