@@ -1,0 +1,189 @@
+{
+  "_sources": {
+    "website": "https://info2jrenovations.wixsite.com/website (home, services, contact-us; checked 2026-12-04): free Wix site (©2020), brown-gold #7b5404 headings, beige '2J' logo tile. 'Precision. Punctuality. Professionalism.' Quote: 'We are a passionate team of strong individuals with common objective for customer satisfaction and quality excellence' — Jun Kim, Lead Hand Carpenter. '2J Renovations is a Sydney based renovations and construction company providing a comprehensive range of commercial and residential services ... quality work at a competitive rate. Our broad scope of experience and superb versatility allow us to customise a solution to your vision, time frame and budget.' 'Get A Free Quotation', 'Free Quote'. Residential services: stairs, drywall, kitchen & bathroom joinery, doors, flooring. Commercial services: fitouts, warehouse/office/retail construction, heritage refurbishments. Contact: 729 Richmond road, Homebush West; info.2jrenovations@gmail.com; Facebook linked; no phone number published. 'Top Quality Guaranteed' is not used.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for '2J Renovations Homebush West' lists other businesses (A&C Tile and Stone, Rafael's Painting, JQ Construction). google = null.",
+    "brand": "From their own site: brown-gold #7b5404 and beige. primary = their brown-gold #7b5404 (white 6.6:1), dark = espresso #1e1810 (white 18.0:1), accent = light gold #d9b77a (9.8:1 on dark)."
+  },
+  "gap": "There's no phone number anywhere on the site and no Google Business Profile, so the only way to reach Jun is an email form on a 2020 Wix page.",
+  "market": "AU",
+  "company": {
+    "name": "2J Renovations",
+    "trade": "Carpentry and renovations",
+    "city": "Sydney, NSW",
+    "serviceArea": [
+      "Homebush West",
+      "Sydney"
+    ]
+  },
+  "logo": {
+    "initials": "2J",
+    "tagline": "Renovations · Sydney",
+    "svg": "/assets/logos/2j-renovations.svg"
+  },
+  "brand": {
+    "primary": "#7b5404",
+    "dark": "#1e1810",
+    "accent": "#d9b77a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "2J Renovations",
+  "google": null,
+  "hero": {
+    "eyebrow": "Precision. Punctuality. Professionalism.",
+    "headline": "Carpentry and renovations in Sydney.",
+    "subhead": "Stairs, joinery, doors, floors and drywall for homes, plus fit-outs and heritage refurbishments for businesses. Tell Jun about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Residential & commercial",
+      "Heritage refurbishments",
+      "Competitive rates"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Stairs or joinery",
+      "Doors, floors or drywall",
+      "Commercial fit-out",
+      "Heritage refurbishment"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the 2J Renovations assistant. Thinking about new stairs, joinery or a fit-out? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Your vision, time frame and budget.",
+    "body": "2J Renovations is a Sydney-based renovation and construction company led by lead hand carpenter Jun Kim. The team works on residential and commercial projects, and their broad experience lets them tailor a solution to your vision, time frame and budget at a competitive rate.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Stairs, joinery, doors and floors."
+      },
+      {
+        "title": "Businesses",
+        "body": "Office, retail and warehouse fit-outs."
+      },
+      {
+        "title": "Heritage homes",
+        "body": "Careful refurbishments."
+      }
+    ],
+    "closing": "Send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Good carpentry comes down to precision.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send plans and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that keeps changing."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A fit-out that runs weeks over."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Joinery that doesn't line up."
+      }
+    ],
+    "bridge": "You need a precise, punctual team that builds to your time frame and budget."
+  },
+  "solutions": {
+    "headline": "Residential and commercial carpentry.",
+    "services": [
+      {
+        "title": "Stairs & joinery",
+        "body": "Stairs and kitchen and bathroom joinery, built with precision.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Doors, floors & drywall",
+        "body": "Doors, flooring and drywall for renovations of every size.",
+        "photo": "door"
+      },
+      {
+        "title": "Fit-outs & heritage work",
+        "body": "Warehouse, office and retail construction and fit-outs, plus heritage refurbishments.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Enquire. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Jun about the project",
+        "body": "Use the form below to send the details."
+      },
+      {
+        "title": "Free quote",
+        "body": "Tailored to your vision and budget."
+      },
+      {
+        "title": "The work",
+        "body": "Precise, punctual, professional."
+      },
+      {
+        "title": "Handover",
+        "body": "A walkthrough of the finished job."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sydney calls 2J Renovations.",
+    "themes": [
+      {
+        "title": "Precision",
+        "body": "Joinery and stairs done properly."
+      },
+      {
+        "title": "Punctuality",
+        "body": "Built to your time frame."
+      },
+      {
+        "title": "Versatility",
+        "body": "Homes, fit-outs and heritage work."
+      },
+      {
+        "title": "Competitive rates",
+        "body": "Quality work at a fair price."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. 2J Renovations offers a free quotation."
+    },
+    {
+      "q": "Do you do commercial fit-outs?",
+      "a": "Yes. Warehouse, office and retail construction and fit-outs, plus heritage refurbishments."
+    },
+    {
+      "q": "Where are you based?",
+      "a": "Homebush West, working across Sydney."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the licence details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to 2J Renovations, you get a text and email confirmation, and Jun follows up to talk through the project."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
