@@ -1,0 +1,221 @@
+{
+  "_sources": {
+    "website": "https://tubularironfencing.wixsite.com/mysite (checked 2026-12-04): free Wix one-page site, charcoal #3b3a3a with yellow #edcd1f. 'LEADERS IN QUALITY FENCING'. 'Free Quote Service for people in Adelaide and surrounding areas. Contact us with your Area and what you need quoted and we will get back to you.' 'Electric Sliding and Swing Gates: We install gates and motors ourselves.' 'Pool area Fencing: We can supply you with top of the line glass panels around your pool area, or build a simple yet good looking post and rail fence.' Head Office 208a Dyson Road, Lonsdale, SA 5160; tubularironfencingsa@gmail.com; Mobile 0413 583 722. 'Leaders in quality fencing' is not used as a claim.",
+    "listing": "Google Business Profile 'Tubular and Iron Fencing' (2026-12-04, user's Chrome): 4.7 from 18 reviews, phone +61 413 583 722, website = the Wix site. Reviews quoted verbatim (all 5 stars): Callum Hedges, Justin Caire, Kate Sheppard (a year ago), jeff loader (3 years ago). Skipped: Sally Clarke (text ends in '…'), Brody F (includes a street address).",
+    "brand": "From their own site: charcoal #3b3a3a with yellow #edcd1f. primary = their yellow #edcd1f with dark button text primaryInk #1a1a1a (white on yellow is 1.6:1), dark = charcoal #262525 (white 15.3:1), accent = their yellow #edcd1f (9.7:1 on dark)."
+  },
+  "gap": "18 Google reviews averaging 4.7 and a crew that builds its own electric gates, but the one-page Wix site only offers a basic enquiry box, with no way to say whether it's a pool fence, a gate or a repair.",
+  "market": "AU",
+  "company": {
+    "name": "Tubular and Iron Fencing",
+    "trade": "Fencing and gates",
+    "city": "Adelaide, SA",
+    "serviceArea": [
+      "Lonsdale",
+      "Adelaide and surrounds"
+    ],
+    "phone": "0413 583 722"
+  },
+  "logo": {
+    "initials": "T",
+    "tagline": "Fencing & Gates · Adelaide",
+    "svg": "/assets/logos/tubular-iron-fencing.svg"
+  },
+  "brand": {
+    "primary": "#edcd1f",
+    "dark": "#262525",
+    "accent": "#edcd1f",
+    "primaryInk": "#1a1a1a"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Tubular and Iron Fencing",
+  "google": {
+    "rating": 4.7,
+    "reviewCount": 18,
+    "profileUrl": "https://www.google.com/maps/place/Tubular+and+Iron+Fencing/@-32.205415,136.1073692,4z/data=!4m8!3m7!1s0x6ab1273ad9aa4001:0x624c9d139838a59!8m2!3d-32.205415!4d136.1073692!16s%2Fg%2F11clvsmwz4"
+  },
+  "hero": {
+    "eyebrow": "Adelaide & surrounding areas",
+    "headline": "Fencing and gates in Adelaide.",
+    "subhead": "Electric sliding and swing gates built and installed by the team, glass pool fencing, and post and rail fences. Tell us your area and what you need quoted, and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Gates & motors installed in-house",
+      "Glass pool fencing",
+      "Free quotes"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Electric sliding gate",
+      "Electric swing gate",
+      "Glass pool fencing",
+      "Post and rail fence",
+      "Repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Tubular and Iron Fencing assistant. Need a new fence, a pool fence or an electric gate? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Fences and gates, built and installed by the team.",
+    "body": "Tubular and Iron Fencing is based in Lonsdale and works across Adelaide and the surrounding areas. Stuart and the crew build and install electric sliding and swing gates and their motors themselves, supply top-of-the-line glass panels for pool areas, and build simple, good-looking post and rail fences.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Front fences and electric gates."
+      },
+      {
+        "title": "Pools",
+        "body": "Glass panels or post and rail."
+      },
+      {
+        "title": "Businesses",
+        "body": "Security gates built to suit."
+      }
+    ],
+    "closing": "Call Stuart or send your area and what you need quoted."
+  },
+  "problems": {
+    "headline": "A fence job shouldn't drag on for months.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask for a quote and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A gate price that grows once the motor's added."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Weeks of waiting for a gate that's half finished."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Gates that drag and panels out of line."
+      }
+    ],
+    "bridge": "You need a crew that builds the gate, fits the motor and finishes the fence properly."
+  },
+  "solutions": {
+    "headline": "Gates, pool fencing and fences.",
+    "services": [
+      {
+        "title": "Electric sliding & swing gates",
+        "body": "Gates and motors installed by the team, for homes and businesses.",
+        "photo": "gate"
+      },
+      {
+        "title": "Pool fencing",
+        "body": "Top-of-the-line glass panels around your pool area.",
+        "photo": "fence"
+      },
+      {
+        "title": "Post and rail fences",
+        "body": "Simple, good-looking post and rail fences built to suit the property.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us your area and the job",
+        "body": "Use the form or call 0413 583 722."
+      },
+      {
+        "title": "Free quote",
+        "body": "We get back to you with a price."
+      },
+      {
+        "title": "The build",
+        "body": "Gates, motors and fencing installed."
+      },
+      {
+        "title": "Final check",
+        "body": "A walkthrough of the finished job."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Adelaide calls Tubular and Iron.",
+    "themes": [
+      {
+        "title": "In-house gates",
+        "body": "Gates and motors installed by the team."
+      },
+      {
+        "title": "Pool ready",
+        "body": "Glass panels or post and rail."
+      },
+      {
+        "title": "Free quotes",
+        "body": "Adelaide and surrounding areas."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Lonsdale."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kate Sheppard",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "My fence was too low in a couple of spots for my dogs and I was having real difficulty finding someone to help. Stuart was fast to respond with a total of 12 days from initial contact to completed job (including a couple of days for discussing with neighbours). The work is exactly what I wanted and executed exceptionally well and I couldn't be happier with the result. Highly recommend Tubular and Iron Fencing."
+    },
+    {
+      "author": "Callum Hedges",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Stuart and the lads from Tubular and Iron fencing were great from start to finish. Stuart had great communication right from the start to the end and the quality of their work was great! Very happy customer and wouldn't hesitate to recommend them to family and friends."
+    },
+    {
+      "author": "jeff loader",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "After our business gates were rammed by a 4wd.  Stuart came, built new gates and had them installed within two days.    Amazing work.  Would recommend Stuart any day.  Great service and a really good person.\nTracey and Jeff L"
+    },
+    {
+      "author": "Justin Caire",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Stuart and his team did a fantastic job and went out of their way to get our front fence done as soon as possible. I recommend them for anyone who wants a fence. We are so very happy with the quality and workmanship and will be letting everyone we know who wants a fence to contact Stuart. Thanks guys brilliant work"
+    }
+  ],
+  "finalCta": {
+    "headline": "Need a fence or a gate?",
+    "body": "Send your area and what you need quoted, or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you install the gate motors too?",
+      "a": "Yes. The team installs electric sliding and swing gates and their motors themselves."
+    },
+    {
+      "q": "What pool fencing do you do?",
+      "a": "Top-of-the-line glass panels around your pool area, or a simple, good-looking post and rail fence."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Adelaide and the surrounding areas, from Lonsdale. Tell us your area when you request a quote."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Send your area and what you need quoted and they'll get back to you."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Tubular and Iron Fencing, you get a text and email confirmation, and Stuart follows up with your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
