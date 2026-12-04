@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://tasipropertymainte.wixsite.com/website (checked 2026-12-04): free Wix site (©2020), charcoal #181818 zig-zag background, red house-and-hammer logo. 'TASI PROPERTY MAINTENANCE. BIG JOB, SMALL JOB? NO WORRIES!' 'CARPENTRY SERVICES - HOME MAINTENANCE & IMPROVEMENTS. Honest, Reliable Service, No matter how BIG or small. Tasi Property Maintenance is a Professional Carpentry and Maintenance Business, offering high Quality builds and repairs throughout Brisbane's North to South Regions.' About: 'Old School services executed in a New School feel..... I founded TASI PROPERTY MAINTENANCE in 2016 ... With experiences in Domestic Builds and Renovations, through to Commercial and Industrial Maintenance. There is no job too BIG or too small.' Services: Carpentry ('Windows and Doors changed ... shelving or arcs and skirtings repaired'), Fence / Retaining Wall Builds & Repairs ('standard Timber fence, Colorbond Fence or something completely out of the ordinary'), Deck Builds and Repairs, Renovations ('If you can visualise it, we can build it'). Contact: Riverhills, QLD 4074; tasipropertymaintenance@gmail.com; 0439033048; Book Online page; Facebook page linked.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'TASI Property Maintenance Brisbane' lists other businesses, and a Maps search for 0439033048 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: red logo on charcoal #181818. primary = brick red #c0262d (white 6.0:1), dark = charcoal #181818 (white 17.9:1), accent = light red #ff7a7a (7.2:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Brisbane search for TASI Property Maintenance shows real estate agents and other trades, and the 2020 Wix site has no reviews or photos of finished work.",
+  "market": "AU",
+  "company": {
+    "name": "TASI Property Maintenance",
+    "trade": "Carpentry, decks, fencing and renovations",
+    "city": "Brisbane, QLD",
+    "serviceArea": [
+      "Riverhills",
+      "Brisbane North to South"
+    ],
+    "phone": "0439 033 048"
+  },
+  "logo": {
+    "initials": "TP",
+    "tagline": "Property Maintenance · Brisbane",
+    "svg": "/assets/logos/tasi-property-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#c0262d",
+    "dark": "#181818",
+    "accent": "#ff7a7a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "TASI",
+  "google": null,
+  "hero": {
+    "eyebrow": "Big job, small job? No worries! · Since 2016",
+    "headline": "Carpentry and property maintenance in Brisbane.",
+    "subhead": "Carpentry, decks, timber and Colorbond fences, retaining walls and renovations from Brisbane's north to south. Tell us about the job and get a quote.",
+    "trustLine": [
+      "Since 2016",
+      "Domestic & commercial",
+      "No job too big or small"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck build or repair",
+      "Fence or retaining wall",
+      "Carpentry or repairs",
+      "Renovation"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the TASI assistant. Got a deck, fence, carpentry job or reno in mind? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Old school service, new school feel.",
+    "body": "TASI Property Maintenance was founded in 2016 to showcase quality home repairs and improvements across Brisbane. With experience from domestic builds and renovations through to commercial and industrial maintenance, there's no job too big or too small.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Decks, fences and repairs."
+      },
+      {
+        "title": "Renovators",
+        "body": "If you can visualise it, they can build it."
+      },
+      {
+        "title": "Commercial",
+        "body": "Maintenance for commercial and industrial sites."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Small jobs deserve a reliable tradie too.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a tradie who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed carpentry you see every day."
+      }
+    ],
+    "bridge": "You need an honest, reliable carpenter, no matter how big or small the job."
+  },
+  "solutions": {
+    "headline": "Decks, fences, carpentry and renos.",
+    "services": [
+      {
+        "title": "Deck builds & repairs",
+        "body": "From a few replaced boards to a full repair or a strong, quality new deck.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fences & retaining walls",
+        "body": "Timber, Colorbond or something out of the ordinary, built new or repaired.",
+        "photo": "fence"
+      },
+      {
+        "title": "Carpentry & renovations",
+        "body": "Windows and doors changed, shelving, architraves and skirtings, and renovations of every kind.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0439 033 048."
+      },
+      {
+        "title": "Quote",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Quality builds and repairs."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Brisbane calls TASI.",
+    "themes": [
+      {
+        "title": "Honest & reliable",
+        "body": "No matter how big or small."
+      },
+      {
+        "title": "Since 2016",
+        "body": "Quality home repairs and improvements."
+      },
+      {
+        "title": "Broad experience",
+        "body": "Domestic builds to industrial maintenance."
+      },
+      {
+        "title": "North to south",
+        "body": "Working right across Brisbane."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Big job or small job?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No worries. No pressure."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Brisbane, north to south. Based in Riverhills."
+    },
+    {
+      "q": "Do you build retaining walls?",
+      "a": "Yes. Fences and retaining walls, built new or repaired."
+    },
+    {
+      "q": "Will you do a small job?",
+      "a": "Yes. There's no job too big or too small."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the licence details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to TASI Property Maintenance, you get a text and email confirmation, and they follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
