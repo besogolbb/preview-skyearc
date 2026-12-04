@@ -38,7 +38,7 @@
       "Fair, reasonable prices",
       "Handyman by request"
     ],
-    "photo": "fence"
+    "photo": "stairs"
   },
   "quoteField": {
     "label": "What do you need?",
@@ -97,17 +97,17 @@
       {
         "title": "Lawn care",
         "body": "Mowing and lawn care for homes across the northern suburbs, done with professionalism and efficiency.",
-        "photo": "fence"
+        "photo": "deck"
       },
       {
         "title": "Vertimowing & reticulation",
         "body": "Vertimowing to reduce thatch and promote deeper roots, plus reticulation repairs and upgrades.",
-        "photo": "deck"
+        "photo": "stairs"
       },
       {
         "title": "Handyman",
         "body": "Enquire about whatever you need doing around the house, and Matt will work with you on it.",
-        "photo": "gate"
+        "photo": "door"
       }
     ]
   },
