@@ -1,0 +1,188 @@
+{
+  "_sources": {
+    "website": "https://mattsmowing8.wixsite.com/mattsmowing (checked 2026-12-04): free Wix one-page site titled 'Lawn and garden | Matt's Mowing & Maintenance Perth | Kingsley', green #5c8424 on near-black #181818. 'Providing Perth's Northern suburbs with quality service at a fair price'. 'Local, reliable and honest, Matt's Mowing & Maintenance is a young family company dedicated to taking great care of all your lawn and garden needs, with handyman work available by request.' 'all at a fair and reasonable price.' Services: Lawncare; Handyman ('Enquire about whatever you need doing around the house'); Reticulation ('Talk to us about repairs and upgrades to your system. If there's something we're not confident in handling, we're honest enough to admit it and have contacts who can.'); Vertimowing ('improves lawn health by reducing thatch, promoting deeper root growth, and enhancing appearance'). Contact: mattsmowingperth@gmail.com, 0468 878 574, contact form.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Matt's Mowing & Maintenance Perth Kingsley' returns 'Matt's Mowing' (5.0 from 4) but that listing has a different phone (+61 478 602 420) and website (mattslawnmowing.wixsite.com), so it's a different business. google = null.",
+    "brand": "From their own site: green #5c8424 on near-black #181818. primary = deeper green #4a6d1d (white 6.0:1; their #5c8424 is about 4.4:1), dark = green-black #181a14 (white 17.6:1), accent = light green #a9d46c (10.3:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for Matt's Mowing & Maintenance brings up a different 'Matt's Mowing' with another phone number, and the one-page site has no photos of finished lawns.",
+  "market": "AU",
+  "company": {
+    "name": "Matt's Mowing & Maintenance",
+    "trade": "Lawn care and handyman",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Kingsley",
+      "Perth northern suburbs"
+    ],
+    "phone": "0468 878 574"
+  },
+  "logo": {
+    "initials": "M",
+    "tagline": "Mowing & Maintenance · Perth",
+    "svg": "/assets/logos/matts-mowing-and-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#4a6d1d",
+    "dark": "#181a14",
+    "accent": "#a9d46c"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Matt's Mowing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Perth's northern suburbs",
+    "headline": "Lawn care and handyman work in Perth.",
+    "subhead": "Mowing, vertimowing, reticulation repairs and upgrades, and handyman work by request, from a local young family company at a fair price. Tell Matt what you need and get a quote.",
+    "trustLine": [
+      "Local, reliable & honest",
+      "Fair, reasonable prices",
+      "Handyman by request"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "What do you need?",
+    "options": [
+      "Lawn mowing",
+      "Vertimowing",
+      "Reticulation repair or upgrade",
+      "Handyman work"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Matt's Mowing assistant. Need the lawn done, the reticulation looked at or a handyman job sorted? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Local, reliable and honest.",
+    "body": "Matt's Mowing & Maintenance is a young family company based in Kingsley, looking after lawns and gardens across Perth's northern suburbs, with handyman work available by request. The aim is simple: quality work you're happy with, at a fair and reasonable price.",
+    "cards": [
+      {
+        "title": "Lawns",
+        "body": "Regular mowing and vertimowing."
+      },
+      {
+        "title": "Reticulation",
+        "body": "Repairs and upgrades to your system."
+      },
+      {
+        "title": "Around the house",
+        "body": "Handyman work by request."
+      }
+    ],
+    "closing": "Call Matt or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Your lawn shouldn't be another job on the list.",
+    "points": [
+      {
+        "title": "Unreturned calls",
+        "body": "You ask for a mow and hear nothing back."
+      },
+      {
+        "title": "Vague pricing",
+        "body": "A different price every visit."
+      },
+      {
+        "title": "No-shows",
+        "body": "The grass keeps growing while you wait."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Clippings left on the paths."
+      }
+    ],
+    "bridge": "You need a local, reliable team that turns up, does it properly and charges a fair price."
+  },
+  "solutions": {
+    "headline": "Lawns, reticulation and handyman work.",
+    "services": [
+      {
+        "title": "Lawn care",
+        "body": "Mowing and lawn care for homes across the northern suburbs, done with professionalism and efficiency.",
+        "photo": "fence"
+      },
+      {
+        "title": "Vertimowing & reticulation",
+        "body": "Vertimowing to reduce thatch and promote deeper roots, plus reticulation repairs and upgrades.",
+        "photo": "deck"
+      },
+      {
+        "title": "Handyman",
+        "body": "Enquire about whatever you need doing around the house, and Matt will work with you on it.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Quote. Mow. Done.",
+    "steps": [
+      {
+        "title": "Tell Matt what you need",
+        "body": "Use the form or call 0468 878 574."
+      },
+      {
+        "title": "Quote",
+        "body": "A fair, reasonable price."
+      },
+      {
+        "title": "The work",
+        "body": "Done properly and efficiently."
+      },
+      {
+        "title": "Done",
+        "body": "A tidy finish before Matt packs up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the northern suburbs call Matt.",
+    "themes": [
+      {
+        "title": "Local",
+        "body": "A young family company in Kingsley."
+      },
+      {
+        "title": "Fair prices",
+        "body": "Quality work at a reasonable price."
+      },
+      {
+        "title": "Honest",
+        "body": "Straight about what they can and can't do."
+      },
+      {
+        "title": "More than mowing",
+        "body": "Reticulation and handyman work too."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Want the lawn sorted?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Kingsley and Perth's northern suburbs. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "What is vertimowing?",
+      "a": "It reduces thatch, promotes deeper root growth and improves how the lawn looks, for a healthier lawn."
+    },
+    {
+      "q": "Can you fix my reticulation?",
+      "a": "Talk to Matt about repairs and upgrades. If it's something they're not confident handling, they'll say so and have contacts who can."
+    },
+    {
+      "q": "Do you do handyman jobs?",
+      "a": "Yes, by request. Ask about whatever you need doing around the house."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Matt, you get a text and email confirmation, and he follows up with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
