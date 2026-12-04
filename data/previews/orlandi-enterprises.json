@@ -1,0 +1,204 @@
+{
+  "_sources": {
+    "website": "https://orlandienterprises.wixsite.com/services (services, about-us; checked 2026-12-04): free Wix site, logo of colourful roofs above a green 'ORLANDI ENTERPRISES' wordmark, red-orange headline text, yellow 'Enquire Now' button. 'Orlandi Enterprises offers a wide range of professional services tailored to meet your specific needs. Whether it's gardening, roofing, gutter cleaning, pressure washing, or any other home-related service'. Gardening (garden maintenance, hedges, pruning, weeding and weed treatment, fertilising, mowing). Roofing: tile roof repairs, roof inspections, cyclonic roof vent installation, valley iron replacement with Colorbond or zinc, bird proofing, re-bedding & re-pointing, pressure cleaning, gutter cleaning. Gutter cleaning: 'flushing downpipes to maintain proper water flow and conducting a complimentary thorough roof inspection ... providing you with a detailed report'. Pressure washing. About: 'Commitment to Excellence', 'quality craftsmanship and attention to detail'. Contact: orlandienterprises@gmail.com, 0451 278 042 (sheet); Facebook linked.",
+    "listing": "Google Maps 'Orlandi Enterprises' (2026-12-04, user's Chrome): Gardener, +61 451 278 042, orlandienterprises.wixsite.com, 5.0 from 2 reviews. Reviews by Krishn Nand and Arnaud Astruc (both a year ago, 5 stars) copied verbatim; owner 'Rick'/'Ricky' per reviews.",
+    "brand": "From their own site: red-orange headings, yellow 'Enquire Now' button, green wordmark. primary = red-orange #b33d18 (white 5.8:1), dark = near-black #1c1c1a (white 17.1:1), accent = their yellow #fdf733 (15.1:1 on dark)."
+  },
+  "gap": "The Wix site leads with a wall of text and an 'Enquire Now' button but no phone number or suburbs anywhere on the home page, and the Google listing is categorised as 'Gardener', so people looking for tile roof repairs won't find Rick.",
+  "market": "AU",
+  "company": {
+    "name": "Orlandi Enterprises",
+    "trade": "Tile roof repairs, gutters and gardening",
+    "city": "Melbourne, VIC",
+    "serviceArea": [
+      "Melbourne"
+    ],
+    "phone": "0451 278 042"
+  },
+  "logo": {
+    "initials": "OE",
+    "tagline": "Roofs, Gutters & Gardens · Melbourne",
+    "svg": "/assets/logos/orlandi-enterprises.svg"
+  },
+  "brand": {
+    "primary": "#b33d18",
+    "dark": "#1c1c1a",
+    "accent": "#fdf733"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Orlandi Enterprises",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Orlandi+Enterprises/@-32.205415,136.1073692,4z/data=!4m6!3m5!1s0x2556427045753cbb:0x3a06c29415e9d0fd!8m2!3d-32.205415!4d136.1073692!16s%2Fg%2F11wv3mzlxn?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Roofs, gutters & gardens · Melbourne",
+    "headline": "Tile roof repairs and gutter cleaning in Melbourne.",
+    "subhead": "Tile repairs, re-bedding and re-pointing, valley irons, gutter cleaning with a roof check, pressure washing and garden care. Tell Rick what's going on and get a quote.",
+    "trustLine": [
+      "Free roof check with gutter cleans",
+      "Detailed roof reports",
+      "Gardens looked after too"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Tile repair or leak",
+      "Gutter cleaning",
+      "Re-bedding & re-pointing",
+      "Gardening or pressure washing"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Orlandi Enterprises assistant. Got broken tiles, full gutters or a garden that needs work? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "From gardening to roofing.",
+    "body": "Orlandi Enterprises looks after Melbourne homes from the roof down: tile roof repairs, gutter cleaning, pressure washing and garden maintenance. Rick keeps you well informed, explains issues in plain terms and offers solutions that respect your budget.",
+    "cards": [
+      {
+        "title": "Tile roofs",
+        "body": "Repairs, re-bedding and re-pointing."
+      },
+      {
+        "title": "Gutters",
+        "body": "Cleaned, flushed and checked."
+      },
+      {
+        "title": "Gardens",
+        "body": "Hedges, pruning, weeding and mowing."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Small roof problems grow fast.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "A leak gets worse while you wait to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No idea what the repair will cost."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Blocked gutters overflowing in the next storm."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Broken tiles and leaf litter left behind."
+      }
+    ],
+    "bridge": "You need someone who explains the problem clearly and fixes it for fair value."
+  },
+  "solutions": {
+    "headline": "Roofs, gutters and gardens.",
+    "services": [
+      {
+        "title": "Tile roof repairs",
+        "body": "Broken or displaced tiles fixed, re-bedding and re-pointing, valley irons in Colorbond or zinc, bird proofing and cyclonic vents.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Gutter cleaning & roof checks",
+        "body": "Gutters cleared, downpipes flushed, and a complimentary roof inspection with a detailed report.",
+        "photo": "tilemoss"
+      },
+      {
+        "title": "Pressure washing & gardening",
+        "body": "Roof and outdoor pressure cleaning, plus hedges, pruning, weeding, fertilising and mowing.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Quote. Fix.",
+    "steps": [
+      {
+        "title": "Tell Rick what's going on",
+        "body": "Use the form or call 0451 278 042."
+      },
+      {
+        "title": "Inspection",
+        "body": "Leaks, broken tiles and mortar checked."
+      },
+      {
+        "title": "Quote",
+        "body": "Options that respect your budget."
+      },
+      {
+        "title": "The work",
+        "body": "Kept informed every step of the way."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Melbourne homeowners call Rick.",
+    "themes": [
+      {
+        "title": "Plain English",
+        "body": "Issues explained in layman's terms."
+      },
+      {
+        "title": "Value for money",
+        "body": "Solutions considerate of your budget."
+      },
+      {
+        "title": "Detailed reports",
+        "body": "Know exactly what your roof needs."
+      },
+      {
+        "title": "Roof to garden",
+        "body": "One call for the whole property."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Krishn Nand",
+      "rating": 5,
+      "text": "Rick is a really professional, thorough and thoughtful handyman. He has helped me with my roof for over a year and each time he keeps me well informed, explains to me the issues (in layman’s terms!) and offers solutions that are considerate of budget and overall value for money. Highly recommend and he’ll be the first person to call if I need anything done around the house",
+      "date": "a year ago"
+    },
+    {
+      "author": "Arnaud Astruc",
+      "rating": 5,
+      "text": "Ricky has been maintaining our garden for around a year now and we have been very happy with his level of service and his quality of work. We would highly recommend him to any homeowners in the area.",
+      "date": "a year ago"
+    }
+  ],
+  "finalCta": {
+    "headline": "Is your roof or gutter due for a check?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you check the roof when you clean the gutters?",
+      "a": "Yes. Gutter cleaning includes flushing the downpipes and a complimentary roof inspection with a detailed report."
+    },
+    {
+      "q": "Can you fix a few broken tiles?",
+      "a": "Yes. Broken or displaced tiles, re-bedding and re-pointing, and valley iron replacement."
+    },
+    {
+      "q": "Do you look after gardens too?",
+      "a": "Yes. Hedges, pruning, weeding and weed treatment, fertilising and mowing."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Melbourne. Tell Rick your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Orlandi Enterprises, you get a text and email confirmation, and Rick follows up to arrange a time."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
