@@ -1,0 +1,184 @@
+{
+  "_sources": {
+    "website": "https://budgetbathroomswa.wixsite.com/website (checked 2026-12-04): free Wix site, black and white with a serif wordmark and bathtub icon. 'WELCOME TO BUDGET BATHROOMS WA. GET THAT DESIGNER LOOK ON A BUDGET.' 'Budget Bathrooms WA is a leading Bathroom Renovation Contractor in the Perth Metro area ... wide range of Designer Packages starting from only $5000 ... Get in touch to receive your free estimate today.' Process: In Home Consultation; Tile Selection ('we use the professionals at Crosby Tiles to help guide our clients through the selection of floor & walls tiles'); In Home Prestart ('help co-ordinate the tap ware, hardware fittings, toilet, bath ... then we are ready to sign off & start our 3 stage construction process'); Demolition, Plastering, Water Proofing ('We book a skip bin ... Our Demo Guys use dust extraction systems and lay plastic down to protect your home. And yes, they vacuum up after themselves too. Then straight away we plaster the walls, screed floors and waterproof'); Installation, Tiles, Taps, Hardware; The Finished Product. Contact: budgetbathroomswa@gmail.com, 0403943371; Facebook linked.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Budget Bathrooms WA Perth' lists other businesses (Budget Plumbing Centre, Perth Bathrooms & Kitchens). google = null.",
+    "brand": "No brand colours (black-and-white Wix template) and no listing photo: brand omitted, defaults apply."
+  },
+  "gap": "There's no Google Business Profile, so a Perth search for 'Budget Bathrooms WA' shows a plumbing supply store instead, and the site's $5,000 packages and step-by-step process sit behind a plain 'send an email or ring' contact box.",
+  "market": "AU",
+  "company": {
+    "name": "Budget Bathrooms WA",
+    "trade": "Bathroom renovations",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Perth Metro"
+    ],
+    "phone": "0403 943 371"
+  },
+  "logo": {
+    "initials": "BB",
+    "tagline": "Bathroom Renovations · Perth",
+    "svg": "/assets/logos/budget-bathrooms-wa.svg"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Budget Bathrooms WA",
+  "google": null,
+  "hero": {
+    "eyebrow": "Designer packages from $5,000",
+    "headline": "Bathroom renovations in Perth.",
+    "subhead": "Get that designer look on a budget: in-home consultation, tile selection help and a clean three-stage build across the Perth metro. Tell us about your bathroom and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Packages from $5,000",
+      "In-home consultation",
+      "Dust extraction & clean-up"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Full bathroom renovation",
+      "Ensuite",
+      "Laundry or powder room",
+      "Not sure yet"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Budget Bathrooms WA assistant. Thinking about a new bathroom on a budget? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "The designer look, on a budget.",
+    "body": "Budget Bathrooms WA renovates bathrooms across the Perth metro with designer packages starting from $5,000. You get help choosing tiles, tapware and fittings, then a tidy three-stage build from demolition to the finished bathroom.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "A new bathroom without the big price tag."
+      },
+      {
+        "title": "Investors",
+        "body": "Cost-effective updates that look great."
+      },
+      {
+        "title": "Undecided",
+        "body": "Help choosing tiles, taps and fittings."
+      }
+    ],
+    "closing": "Call or send a few details to book a consultation."
+  },
+  "problems": {
+    "headline": "A bathroom reno shouldn't blow the budget.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send photos and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A bathroom quote that doubles mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A bathroom out of action for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust through the whole house."
+      }
+    ],
+    "bridge": "You need clear packages, help choosing the finishes and a crew that cleans up."
+  },
+  "solutions": {
+    "headline": "From consultation to finished bathroom.",
+    "services": [
+      {
+        "title": "Consultation & tile selection",
+        "body": "An in-home consultation, then help from the professionals at Crosby Tiles to choose floor and wall tiles.",
+        "photo": "tile"
+      },
+      {
+        "title": "Demolition, plastering & waterproofing",
+        "body": "Old bathroom out with dust extraction and plastic protection, then walls plastered, floors screeded and everything waterproofed.",
+        "photo": "framing"
+      },
+      {
+        "title": "Tiles, taps & hardware",
+        "body": "Tiling, tapware and fittings installed until your new bathroom is ready to use.",
+        "photo": "bathroom"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Choose. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "In-home consultation",
+        "body": "Use the form or call 0403 943 371."
+      },
+      {
+        "title": "Tile selection",
+        "body": "Colours and textures chosen with expert help."
+      },
+      {
+        "title": "In-home prestart",
+        "body": "Tapware, fittings and package confirmed."
+      },
+      {
+        "title": "Three-stage build",
+        "body": "Demolition, installation, finished bathroom."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Perth calls Budget Bathrooms WA.",
+    "themes": [
+      {
+        "title": "Clear packages",
+        "body": "Designer packages from $5,000."
+      },
+      {
+        "title": "Expert tile help",
+        "body": "Selection guided by Crosby Tiles."
+      },
+      {
+        "title": "Clean work",
+        "body": "Dust extraction, plastic down, vacuumed up."
+      },
+      {
+        "title": "Simple process",
+        "body": "Three clear stages, start to finish."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Ready for that designer look?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No pressure."
+  },
+  "faq": [
+    {
+      "q": "How much does a bathroom renovation cost?",
+      "a": "Designer packages start from $5,000. Your quote depends on the package and finishes you choose."
+    },
+    {
+      "q": "Do you help choose tiles?",
+      "a": "Yes. The professionals at Crosby Tiles help you choose floor and wall tiles, colours and textures."
+    },
+    {
+      "q": "Will it make a mess of my house?",
+      "a": "The demo crew uses dust extraction, lays plastic down to protect your home and vacuums up after themselves."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "The Perth metro area. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Budget Bathrooms WA, you get a text and email confirmation, and they follow up to book your in-home consultation."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
