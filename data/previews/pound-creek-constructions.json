@@ -1,0 +1,185 @@
+{
+  "_sources": {
+    "website": "https://stevej1313.wixsite.com/website now redirects to https://www.poundcreekconstruct.com/ (Wix, checked 2026-12-04): black-and-white site with a hand-drawn house logo, 0429007009, stevej1313@hotmail.com. Business-specific text: 'Originating in inner suburban Melb Pound Creek Constructions ... specializing in carpentry and associated trades, relocating for a tree change are now based in Beechworth, Vic.', '... to receive your free estimate', project galleries titled Albert Park, Rhyll ('Beach Front Beach House Rhyll'), Northcote, St Kilda ('Garage Conversion To Studio Apartment And Back Yard Makeover'), Ormond. 'Handyman Maintenance Services ... Small maintenance and handy man needs. Home Business Farm. Demolition, carpentry; joist, stud, rafter, setting of stumps and re-blocking, to replacing bearers, joists, flooring, timber and steel stud, fixing plasterboard, Villaboard, skirting's and architrave's. Re-modelling ... installing cabinets, fixtures and fittings in wet and dry areas, screwing on steel wall and roof coverings ... repair of period and contemporary homes, steel frame windows ... fabricating and installing steel security doors, tiling and paving'. Footer: 'Small Job Specialist', 'Construct Renovate Renew Fabricate', 'Carpentry Home Farm Maintenance Renovation', 'Decks Pergolas Screens Carports Plastering Tiling Sheds Steel Fabrication', 'Project Managing'. The three testimonials (Tom Kelly, Julie Gibney, Helen Quinn), the '1989' line and the 'guarantees' wording are Wix template text and are NOT used.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Pound Creek Constructions Beechworth' jumps to 'Beechworth Excavations' (a different business). google = null.",
+    "brand": "No brand colours (black-and-white site, hand-drawn logo) and no listing photo: brand omitted, defaults apply."
+  },
+  "gap": "The site still carries three Wix template testimonials ('Tom Kelly', 'Julie Gibney', 'Helen Quinn') and template project blurbs next to Steve's real work, and there's no Google Business Profile, so a Beechworth search shows an excavation company instead.",
+  "market": "AU",
+  "company": {
+    "name": "Pound Creek Constructions",
+    "trade": "Carpentry, maintenance and renovations",
+    "city": "Beechworth, VIC",
+    "serviceArea": [
+      "Beechworth",
+      "North East Victoria"
+    ],
+    "phone": "0429 007 009"
+  },
+  "logo": {
+    "initials": "PC",
+    "tagline": "Constructions · Beechworth",
+    "svg": "/assets/logos/pound-creek-constructions.svg"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Pound Creek",
+  "google": null,
+  "hero": {
+    "eyebrow": "Small job specialist · Beechworth",
+    "headline": "Carpentry and maintenance in Beechworth.",
+    "subhead": "Carpentry, decks, pergolas, carports, sheds, plastering, tiling and steel fabrication for homes, businesses and farms. Tell Steve about the job and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Home, business & farm",
+      "Period & modern homes",
+      "Small jobs welcome"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck, pergola or carport",
+      "Repairs or maintenance",
+      "Renovation",
+      "Shed or steel fabrication"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Pound Creek assistant. Got a deck, a repair, a reno or a shed in mind? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Construct. Renovate. Renew. Fabricate.",
+    "body": "Pound Creek Constructions started in inner-suburban Melbourne, specialising in carpentry and associated trades, and is now based in Beechworth after a tree change. Steve has first-hand experience with period and contemporary homes, from re-stumping and framing to plaster, cabinets, tiling and steel work.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Repairs, renovations and outdoor builds."
+      },
+      {
+        "title": "Farms",
+        "body": "Sheds, steel work and maintenance."
+      },
+      {
+        "title": "Businesses",
+        "body": "Maintenance and small works."
+      }
+    ],
+    "closing": "Call Steve or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "Small jobs deserve a real tradesman too.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a tradie who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed work on an old house."
+      }
+    ],
+    "bridge": "You need an experienced all-rounder who's happy to take on the small jobs."
+  },
+  "solutions": {
+    "headline": "Carpentry, outdoor builds and repairs.",
+    "services": [
+      {
+        "title": "Decks, pergolas & carports",
+        "body": "Decks, pergolas, screens, carports and sheds built to suit the property.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Carpentry & maintenance",
+        "body": "Re-stumping and re-blocking, bearers, joists, flooring, framing, plasterboard, skirtings and architraves.",
+        "photo": "deck"
+      },
+      {
+        "title": "Renovations & fabrication",
+        "body": "Re-modelling, cabinets and fittings, tiling and paving, steel security doors and steel fabrication.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Steve about the job",
+        "body": "Use the form or call 0429 007 009."
+      },
+      {
+        "title": "Free estimate",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done properly, big or small."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before Steve packs up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the North East calls Pound Creek.",
+    "themes": [
+      {
+        "title": "All-rounder",
+        "body": "Carpentry, plaster, tiling and steel."
+      },
+      {
+        "title": "Old & new homes",
+        "body": "Period and contemporary experience."
+      },
+      {
+        "title": "Small jobs welcome",
+        "body": "A small job specialist."
+      },
+      {
+        "title": "Farm ready",
+        "body": "Sheds, steel and farm maintenance."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No job too small. No pressure."
+  },
+  "faq": [
+    {
+      "q": "Do you take small jobs?",
+      "a": "Yes. Pound Creek Constructions is a small job specialist."
+    },
+    {
+      "q": "Can you work on an old house?",
+      "a": "Yes. Steve has first-hand experience repairing period and contemporary homes, including re-stumping and steel frame windows."
+    },
+    {
+      "q": "Do you do farm work?",
+      "a": "Yes. Home, business and farm maintenance, sheds and steel fabrication."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your estimate and Steve will send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Pound Creek Constructions, you get a text and email confirmation, and Steve follows up with your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
