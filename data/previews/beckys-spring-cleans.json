@@ -1,0 +1,185 @@
+{
+  "_sources": {
+    "website": "https://rosebec3.wixsite.com/beckysspringcleansha (checked 2026-12-04): free Wix one-page site, almost entirely Wix template copy. Business-specific text only: 'You can't book through the website at moment when my business pages come up press ring to ask me anything or to book my services thank you'. Service headings: GENERAL CLEANS; CLEANER FOR ALL TYPES OF CLEANS; BATHROOM SCRUBBING & CLEANING; EXIT CLEANING/END OF LEASE CLEANING/ MOVE IN CLEANS; SPRING CLEANS; I ALSO DO GARDENING & HANDYMAN THINGS; I DO CHANGING OF BEDDING/ REMAKING BEDS. I CAN WASH YA CLOTHS, DRY, FOLD, PUT THEM AWAY. 'IAM AVAILABLE TO DO WHAT EVER IT IS YOU NEED DOING AT ANY TIME ANY DAY. Call me on 0422 684 601 or email me on rosebec3@gmail.com'. 'MISS REBECCA GRAY', Sutton ave Seacombe Gardens Adelaide SA. NOT used (Wix template): 'since we opened our doors in 2000', 'masters of our craft', 'guarantee you'll love working with our team', 'Satisfaction Guaranteed', '100% GUARANTEED YOUR BOND BACK'.",
+    "listing": "Google Business Profile 'Becky's Spring Cleaning & Gardening' (2026-12-04, user's Chrome): House cleaning service, Seacombe Gardens SA 5047, +61 422 684 601, website rosebec3.wixsite.com. Rated 3.7 from 3 reviews: rating and reviews deliberately left off. google = null.",
+    "brand": "No brand colours (Wix template) and no listing photo: brand omitted, defaults apply."
+  },
+  "gap": "The site says 'You can't book through the website at moment' and the rest is Wix's sample text, including a '100% guaranteed bond back' line and an 'opened our doors in 2000' story, so the only real way in is to ring.",
+  "market": "AU",
+  "company": {
+    "name": "Becky's Spring Cleans & Handyman Things",
+    "trade": "Cleaning, gardening and handyman",
+    "city": "Adelaide, SA",
+    "serviceArea": [
+      "Seacombe Gardens",
+      "Adelaide"
+    ],
+    "phone": "0422 684 601"
+  },
+  "logo": {
+    "initials": "B",
+    "tagline": "Cleaning & Handyman · Adelaide",
+    "svg": "/assets/logos/beckys-spring-cleans.svg"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Becky's",
+  "google": null,
+  "hero": {
+    "eyebrow": "Any time, any day · Adelaide",
+    "headline": "Cleaning and handyman help in Adelaide.",
+    "subhead": "Spring cleans, bathroom scrubbing, end of lease and move-in cleans, washing and bed making, plus gardening and handyman things. Tell Becky what you need and get a quote.",
+    "primaryCta": "Book Becky",
+    "trustLine": [
+      "All types of cleans",
+      "Gardening & handyman",
+      "Any time, any day"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "What do you need?",
+    "options": [
+      "Spring or general clean",
+      "End of lease or move-in clean",
+      "Washing & bed making",
+      "Gardening or handyman"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Becky's assistant. Need a clean, some gardening or a handyman job done? Tell me a bit about it and I'll help you book Becky.",
+  "about": {
+    "headline": "Whatever you need doing, any time, any day.",
+    "body": "Becky's Spring Cleans & Handyman Things is run by Rebecca Gray from Seacombe Gardens in Adelaide. Becky takes on all types of cleans, from spring cleans and bathroom scrubbing to end of lease and move-in cleans, and also does washing, bed making, gardening and handyman things.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Spring cleans and general cleans."
+      },
+      {
+        "title": "Moving",
+        "body": "End of lease and move-in cleans."
+      },
+      {
+        "title": "Around the house",
+        "body": "Gardening, washing and handyman things."
+      }
+    ],
+    "closing": "Call Becky or send a few details to book."
+  },
+  "problems": {
+    "headline": "Getting help around the house shouldn't be hard.",
+    "points": [
+      {
+        "title": "Unreturned calls",
+        "body": "You ask for a clean and hear nothing back."
+      },
+      {
+        "title": "Vague pricing",
+        "body": "No idea what it'll cost until it's done."
+      },
+      {
+        "title": "No-shows",
+        "body": "Waiting in for someone who never turns up."
+      },
+      {
+        "title": "Five different people",
+        "body": "One for the clean, another for the garden."
+      }
+    ],
+    "bridge": "You need one reliable person who can clean, tidy the garden and fix the small things."
+  },
+  "solutions": {
+    "headline": "Cleans, gardening and handyman things.",
+    "services": [
+      {
+        "title": "Spring & general cleans",
+        "body": "All types of cleans, including bathroom scrubbing and cleaning.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "End of lease & move-in cleans",
+        "body": "Exit cleaning, end of lease and move-in cleans.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Gardening, washing & handyman",
+        "body": "Gardening and handyman things, plus washing, drying, folding and changing the bedding.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Book. Clean. Done.",
+    "steps": [
+      {
+        "title": "Tell Becky what you need",
+        "body": "Use the form or call 0422 684 601."
+      },
+      {
+        "title": "Quote",
+        "body": "A clear price for the job."
+      },
+      {
+        "title": "Book a time",
+        "body": "Any time, any day."
+      },
+      {
+        "title": "Done",
+        "body": "A final look over it with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Adelaide calls Becky.",
+    "themes": [
+      {
+        "title": "Flexible",
+        "body": "Available any time, any day."
+      },
+      {
+        "title": "All types of cleans",
+        "body": "Spring, general and end of lease."
+      },
+      {
+        "title": "More than cleaning",
+        "body": "Gardening and handyman things too."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Seacombe Gardens."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Need a hand around the house?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before anything is booked.",
+    "cta": "Book Becky",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kinds of cleans do you do?",
+      "a": "All types: general cleans, spring cleans, bathroom scrubbing, end of lease, exit and move-in cleans."
+    },
+    {
+      "q": "Do you do more than cleaning?",
+      "a": "Yes. Gardening and handyman things, plus washing, drying, folding and changing the bedding."
+    },
+    {
+      "q": "When are you available?",
+      "a": "Any time, any day. Tell Becky what suits you when you get in touch."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Adelaide, based in Seacombe Gardens. Tell us your suburb when you get in touch."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Becky, you get a text and email confirmation, and she follows up to book you in."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
