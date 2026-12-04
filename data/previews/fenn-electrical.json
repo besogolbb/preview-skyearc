@@ -1,0 +1,222 @@
+{
+  "_sources": {
+    "website": "https://fennelectrical.wixsite.com/website (checked 2026-12-04): free Wix one-page site titled 'Brisbane Electrician Fenn Electrical', black text with Wix-default blue links and slate #20303c. 'Affordable and Reliable quality workmanship is our focus. With over 20 years experience in the industry your home safety is our priority. Free Electrical safety inspection and test with any job. Certificate of testing and compliance provided at end of each job.' 'All jobs big or small, at great rates.' Signed 'David Fenn, Fenn Electrical, Electrical Contractor Lic: 84201'. 'Servicing the Queensland community providing electrical services in Brisbane, Gold Coast, and across South East Queensland.' Residential: New build / Renovations, LED Upgrades, Powerpoints / Ceiling Fans / Lights / Test and Tag, Switchboard upgrades, TV / Data / Visual + Sound, Smoke Alarms. Commercial: New commercial fitouts, Lighting design upgrades, Security systems, Intercom systems, Smoke Alarms, Flood lighting. 'REQUEST A FREE QUOTE' form. Wakerley, Brisbane QLD; fennelectrical@gmail.com; 0469 118 228. The 'We will beat any genuine written quote' price-match line and 'impeccable reputation' copy are NOT used.",
+    "listing": "Google Business Profile 'Fenn Electrical' (2026-12-04, user's Chrome): 5.0 from 5 reviews, all 5 stars. Reviews quoted verbatim: Greg Richardson (a year ago), Roslyn Kaitara (5 years ago), Mika S (4 years ago), Marcus CI (7 years ago).",
+    "brand": "From their own site: Wix-default blue #0066e3 on slate #20303c. primary = deeper blue #0058c4 (white 6.6:1), dark = deep slate #14212b (white 16.4:1), accent = light blue #6cb4ff (7.5:1 on dark)."
+  },
+  "gap": "Five 5-star Google reviews and a published contractor licence, but the site is a free Wix page whose Locations section lists no suburbs and stops at 'Contact us on' with no number after it.",
+  "market": "AU",
+  "company": {
+    "name": "Fenn Electrical",
+    "trade": "Electrician",
+    "city": "Brisbane, QLD",
+    "serviceArea": [
+      "Brisbane",
+      "Gold Coast",
+      "South East Queensland"
+    ],
+    "phone": "0469 118 228",
+    "credential": "Electrical Contractor Lic 84201"
+  },
+  "logo": {
+    "initials": "FE",
+    "tagline": "Electrical · Brisbane",
+    "svg": "/assets/logos/fenn-electrical.svg"
+  },
+  "brand": {
+    "primary": "#0058c4",
+    "dark": "#14212b",
+    "accent": "#6cb4ff"
+  },
+  "assetFolder": "electrical",
+  "assistantName": "Fenn Electrical",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 5,
+    "profileUrl": "https://www.google.com/maps/place/Fenn+Electrical/@-27.4895179,153.1484231,17z/data=!3m1!4b1!4m6!3m5!1s0x6b915c29dedbffff:0x11b462d34b0610d2!8m2!3d-27.4895179!4d153.1484231!16s%2Fg%2F11hd6ngblv"
+  },
+  "hero": {
+    "eyebrow": "Over 20 years experience · Lic 84201",
+    "headline": "Electrical work in Brisbane.",
+    "subhead": "Powerpoints, lighting, ceiling fans, switchboard upgrades and smoke alarms for homes, plus fit-outs and security for businesses, with a free safety inspection and test on every job. Tell David about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Free safety inspection & test",
+      "Compliance certificate every job",
+      "Jobs big or small"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Service Type",
+    "options": [
+      "Powerpoints, lights or fans",
+      "Switchboard upgrade",
+      "Smoke alarms",
+      "Renovation or new build",
+      "Commercial work"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Fenn Electrical assistant. Need a powerpoint, new lights or a switchboard upgrade? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Your home safety is the priority.",
+    "body": "Fenn Electrical is run by David Fenn, a licensed electrical contractor (Lic 84201) with over 20 years in the industry, based in Wakerley and working across Brisbane, the Gold Coast and South East Queensland. Every job includes a free electrical safety inspection and test, and a certificate of testing and compliance at the end.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Powerpoints, lighting, fans and switchboards."
+      },
+      {
+        "title": "Renovations",
+        "body": "Electrical for new builds and renos."
+      },
+      {
+        "title": "Businesses",
+        "body": "Fit-outs, lighting and security."
+      }
+    ],
+    "closing": "Call David or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Electrical work should be safe and done right.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask about a small job and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A simple fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for a sparky who never turns up."
+      },
+      {
+        "title": "No paperwork",
+        "body": "Work finished with no testing or certificate."
+      }
+    ],
+    "bridge": "You need a licensed, reliable electrician who tests the job and leaves the paperwork."
+  },
+  "solutions": {
+    "headline": "Residential and commercial electrical.",
+    "services": [
+      {
+        "title": "Powerpoints, lights & fans",
+        "body": "Standard powerpoints through to high-end feature lighting, LED upgrades, ceiling fans, and test and tag.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Switchboards, smoke alarms & data",
+        "body": "Switchboard upgrades, smoke alarms, and TV, data, visual and sound for your home.",
+        "photo": "electrical"
+      },
+      {
+        "title": "Renovations & commercial",
+        "body": "Electrical for new builds and renovations, plus commercial fit-outs, lighting design, security, intercoms and flood lighting.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Install. Certify.",
+    "steps": [
+      {
+        "title": "Tell David about the job",
+        "body": "Use the form or call 0469 118 228."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price and a time to install."
+      },
+      {
+        "title": "The work",
+        "body": "Done neatly, with a free safety test."
+      },
+      {
+        "title": "Certificate",
+        "body": "Testing and compliance paperwork at the end."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Brisbane calls Fenn Electrical.",
+    "themes": [
+      {
+        "title": "Licensed",
+        "body": "Electrical Contractor Lic 84201."
+      },
+      {
+        "title": "Over 20 years",
+        "body": "Experience in the industry."
+      },
+      {
+        "title": "Safety first",
+        "body": "Free inspection and test with any job."
+      },
+      {
+        "title": "Big or small",
+        "body": "From one powerpoint to a full fit-out."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Greg Richardson",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "David from Fenn Electrical was very good.\nI contacted David to install a new powerpoint he came and gave me a quote and a time for install.\nVery efficient man arrived on time completed the job and was very particular with the powerpoint being level.\nNice man and a great job.\nRegards.Greg"
+    },
+    {
+      "author": "Roslyn Kaitara",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "David set up my whole apartment to work with google.. lights, fans TV. It’s so easy for me now to turn things on & off without having to touch a switch. I’m in a wheelchair & this has made my life so much easier. David is really friendly & reliable & his prices are very reasonable."
+    },
+    {
+      "author": "Mika S",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Our lights were tripping the safety switch David quickly found the problem and repaired the faulty wire  . David was punctual reliable  and  good value.  we have found our  new electrician"
+    },
+    {
+      "author": "Marcus CI",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "David did a great job on the electrical for our house. For an honest electrician that will arrive on time and will not rip you off, he is a great choice. Highly recommended."
+    }
+  ],
+  "finalCta": {
+    "headline": "Got an electrical job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. Jobs big or small."
+  },
+  "faq": [
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. David Fenn holds Electrical Contractor Licence 84201."
+    },
+    {
+      "q": "Do you take small jobs?",
+      "a": "Yes. All jobs big or small, from a single powerpoint to a commercial fit-out."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Brisbane, the Gold Coast and across South East Queensland. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "Do I get paperwork at the end?",
+      "a": "Yes. Every job includes a free electrical safety inspection and test, and a certificate of testing and compliance."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Fenn Electrical, you get a text and email confirmation, and David follows up with your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
