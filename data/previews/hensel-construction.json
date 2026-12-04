@@ -1,0 +1,220 @@
+{
+  "_sources": {
+    "website": "https://karlhenselcarpentry.wixsite.com/toowoomba (home, services /page2, about /page4; checked 2026-12-04): free Wix site titled 'Karl Hensel Carpentry Contracting and Asbestos Removal', earthy browns #29251d / #534b3b / #d3ccbf. 'CALL OR EMAIL FOR A FREE QUOTE NOW! 0437 431 308 karlhenselcarpentry@gmail.com'. 'KARL HENSEL CARPENTRY is a locally owned business which started in 2008. Karl Hensel is a reliable and professional licenced builder and asbestos removalist. If you're looking for quality and an immediate response...' Services: Extensions and Renovations ('completely re-done bathrooms, decks, re-stumping, laying new floors, re-lining or removing walls and if necessary installing new support structure'); Asbestos Removal ('We are able to remove Bonded Asbestos, which can be found on walls, ceilings, tile underlay, roofs, in fences ... call for a consultation'); Carpentry ('Extensions Renovations Verandas Decks Stairs Retaining walls Fences Framing Roofing'). About: 'With a wide network of contacts throughout the Toowoomba City', 'values of reliability and puncuality', 'Asbestos Removal License: 02245367', 'Contractor License 1112431, Classes - Carpentry - Builder Low Rise'. The '6 years of EXPERIENCE' line is outdated and NOT used.",
+    "listing": "Google Business Profile 'Hensel Asbestos Removal and Construction' (2026-12-04, user's Chrome): category Construction company, 5.0 from 37 reviews, website = facebook.com/henselconstruction, phone +61 437 431 308 (same as the Wix site). Reviews quoted verbatim (all 5 stars): Carl Humphrey (4 weeks ago), Dana & Justin Houston (a year ago), Denise Fricke (a year ago), Lori (8 months ago).",
+    "brand": "From their own site: earthy browns. primary = mid brown #7a6240 (white 5.8:1), dark = their near-black brown #29251d (white 15.3:1), accent = sand #d9c9a8 (9.4:1 on dark)."
+  },
+  "gap": "Google now lists the business as 'Hensel Asbestos Removal and Construction' with 37 five-star reviews, but the website it should point to is an old Wix page still called 'Karl Hensel Carpentry' that says '6 years of experience', so the listing links to Facebook instead.",
+  "market": "AU",
+  "company": {
+    "name": "Hensel Asbestos Removal & Construction",
+    "trade": "Asbestos removal, carpentry and renovations",
+    "city": "Toowoomba, QLD",
+    "serviceArea": [
+      "Toowoomba"
+    ],
+    "phone": "0437 431 308",
+    "credential": "Licensed builder & asbestos removalist"
+  },
+  "logo": {
+    "initials": "H",
+    "tagline": "Asbestos Removal & Construction · Toowoomba",
+    "svg": "/assets/logos/hensel-construction.svg"
+  },
+  "brand": {
+    "primary": "#7a6240",
+    "dark": "#29251d",
+    "accent": "#d9c9a8"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Hensel Construction",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 37,
+    "profileUrl": "https://www.google.com/maps/place/Hensel+Asbestos+Removal+and+Construction/@-27.3884064,150.7062582,8z/data=!3m1!4b1!4m6!3m5!1s0x81c87d21d1b049ad:0x3f8ec77624204caa!8m2!3d-27.3884064!4d150.7062582!16s%2Fg%2F11pz2s9qzy"
+  },
+  "hero": {
+    "eyebrow": "Locally owned since 2008",
+    "headline": "Asbestos removal and builds in Toowoomba.",
+    "subhead": "Bonded asbestos removal, extensions and renovations, re-roofing, decks, verandas and carpentry from a licensed builder and asbestos removalist. Tell Karl about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Licensed asbestos removalist",
+      "Licensed builder",
+      "Since 2008"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Asbestos removal",
+      "Extension or renovation",
+      "Roof replacement",
+      "Deck, veranda or stairs",
+      "Other carpentry"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Hensel Construction assistant. Got asbestos to remove, a reno or a roof to replace? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Licensed for the build and the asbestos.",
+    "body": "Hensel Asbestos Removal & Construction is a locally owned Toowoomba business that started in 2008 as Karl Hensel Carpentry. Karl is a licensed builder and asbestos removalist (Asbestos Removal Licence 02245367, Contractor Licence 1112431), so the same team can remove bonded asbestos and rebuild what comes after it.",
+    "cards": [
+      {
+        "title": "Older homes",
+        "body": "Safe removal of bonded asbestos."
+      },
+      {
+        "title": "Renovations",
+        "body": "Extensions, bathrooms, floors and walls."
+      },
+      {
+        "title": "Outdoor",
+        "body": "Decks, verandas, stairs and fences."
+      }
+    ],
+    "closing": "Call Karl or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Asbestos and renovations need someone licensed for both.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask about asbestos and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A removal price that grows once work starts."
+      },
+      {
+        "title": "Two trades, two schedules",
+        "body": "Waiting on a removalist before the builder can start."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Rubbish left behind after the work is done."
+      }
+    ],
+    "bridge": "You need one reliable, punctual team that removes the asbestos and does the build."
+  },
+  "solutions": {
+    "headline": "Asbestos removal, renovations and carpentry.",
+    "services": [
+      {
+        "title": "Asbestos removal",
+        "body": "Bonded asbestos removed from walls, ceilings, tile underlay, roofs and fences. Not sure if you have it? Call for a consultation.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Extensions & renovations",
+        "body": "Bathrooms re-done, re-stumping, new floors, re-lining or removing walls and new support structure where needed.",
+        "photo": "framing"
+      },
+      {
+        "title": "Carpentry",
+        "body": "Verandas, decks, stairs, retaining walls, fences, framing and roofing.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Remove. Build.",
+    "steps": [
+      {
+        "title": "Tell Karl about the job",
+        "body": "Use the form or call 0437 431 308."
+      },
+      {
+        "title": "Free quote",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Removal and build, by the same team."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Rubbish removed and a final walkthrough."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Toowoomba calls Hensel.",
+    "themes": [
+      {
+        "title": "Licensed for both",
+        "body": "Builder and asbestos removalist."
+      },
+      {
+        "title": "Since 2008",
+        "body": "Locally owned and operated."
+      },
+      {
+        "title": "Reliable",
+        "body": "Reliability and punctuality."
+      },
+      {
+        "title": "Local network",
+        "body": "Contacts right across Toowoomba."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Dana & Justin Houston",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Wow!!!\nI needed a full roof replacement including asbestos removal on my older home. I contacted Karl and Madeleine.  100% professional service from start to finish.  Karl and team were friendly,  diligent, nothing was too much trouble, the lads paid attention to detail and we are so happy 😊\nOur home now looks a million bucks.\nTHANKS KARL, MADELEINE & LADS 😁\nI would absolutely recommend this small business for your home renovations & repairs."
+    },
+    {
+      "author": "Denise Fricke",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "I am so happy with the work Karl Hensel and his employees did,  with having to replace  the roofs on our house and 3 bay shed due to storm damage. They came highly recommend by a neighbour who had used them via his insurance company. They were professional and extremely helpful with all the paperwork and it really did not take that long from the time they started to the final day with all work completed and rubish removed. I would recommend them for any job big or small. I am keeping their number handy in case we need them for any future work."
+    },
+    {
+      "author": "Lori",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "We have engaged the services of Hensel Asbestos Removal on two occasions. Both experiences have been 5 star! Jason was tasked with our work and he was polite, efficient and professional. We would highly recommend using Hensel for any projects requiring the safe removal of asbestos."
+    },
+    {
+      "author": "Carl Humphrey",
+      "rating": 5,
+      "date": "4 weeks ago",
+      "text": "Our experience with Hensel Constructions was fantastic. They were well priced, turned up on time, and completed the job well above expectations. Overall a great experience!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got asbestos or a reno to sort out?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. Jobs big or small."
+  },
+  "faq": [
+    {
+      "q": "Are you licensed to remove asbestos?",
+      "a": "Yes. Karl holds Asbestos Removal Licence 02245367 and removes bonded asbestos."
+    },
+    {
+      "q": "I'm not sure if my house has asbestos. What should I do?",
+      "a": "Call for a consultation. Bonded asbestos can be in walls, ceilings, tile underlay, roofs and fences."
+    },
+    {
+      "q": "Can you do the renovation after the removal?",
+      "a": "Yes. Karl is also a licensed builder (Contractor Licence 1112431), so the same team handles the extension, renovation or new roof."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Toowoomba and surrounds. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Hensel, you get a text and email confirmation, and Karl follows up with your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
