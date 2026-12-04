@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://pjlcarpentry.godaddysites.com (checked 2026-12-04): GoDaddy site (©2023), theme-color terracotta #c05636 on white and black, hero photo of a timber deck being laid. 'Let PJL Carpentry Bring Your Ideas To Life. From repairs to renovations, we're here for you.' 'Located in the Macedon Ranges Shire Council, we service all surrounding areas, including, but not limited to: All Macedon Ranges, Sunbury Beveridge, Donnybrook, Craigieburn and more.' Services: Decking ('Experienced in all types of classic decking from merbau and spotted gum to new, modern composite decking'), Flooring ('Specialising in hardwood flooring and floating floors no job is too small'), Renovations ('All home updates or repairs in your bathrooms, kitchens and living spaces'). Contact form asks name, email, phone, location, attachments. Riddells Creek, Victoria; pjlcarpentry247@gmail.com; 0490018991.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'PJL Carpentry Riddells Creek' returns 'PJL carpentry and building Limited' in Esher, UK (a different business), and a Maps search for 0490018991 returns 'Google Maps can't find'. google = null.",
+    "brand": "From their own site: terracotta #c05636 on black and white. primary = deeper terracotta #ad4a2c (white 5.6:1; their #c05636 is about 4.4:1), dark = warm near-black #161412 (white 18.6:1), accent = light terracotta #ec9468 (8.1:1 on dark)."
+  },
+  "gap": "There's no Google Business Profile, so a Maps search for 'PJL Carpentry Riddells Creek' brings up a builder in England, and the site has no reviews and an empty project gallery heading.",
+  "market": "AU",
+  "company": {
+    "name": "PJL Carpentry",
+    "trade": "Carpentry, decking and flooring",
+    "city": "Riddells Creek, VIC",
+    "serviceArea": [
+      "Macedon Ranges",
+      "Sunbury",
+      "Beveridge",
+      "Donnybrook",
+      "Craigieburn"
+    ],
+    "phone": "0490 018 991"
+  },
+  "logo": {
+    "initials": "PJL",
+    "tagline": "Carpentry · Macedon Ranges",
+    "svg": "/assets/logos/pjl-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#ad4a2c",
+    "dark": "#161412",
+    "accent": "#ec9468"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "PJL Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Macedon Ranges & surrounds",
+    "headline": "Decking and carpentry in Riddells Creek.",
+    "subhead": "Merbau, spotted gum and composite decks, hardwood and floating floors, and renovations across the Macedon Ranges, Sunbury and Craigieburn. Tell us about the job and get a quote.",
+    "trustLine": [
+      "Hardwood & composite decks",
+      "Floors, no job too small",
+      "Repairs to renovations"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New deck",
+      "Hardwood or floating floor",
+      "Bathroom or kitchen update",
+      "Repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the PJL Carpentry assistant. Thinking about a new deck, floors or a reno? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Bringing your ideas to life.",
+    "body": "PJL Carpentry is based in Riddells Creek in the Macedon Ranges, working across the shire and out to Sunbury, Beveridge, Donnybrook and Craigieburn. From repairs to renovations, decks to floors, they're here to bring your ideas to life.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Classic hardwood or modern composite decks."
+      },
+      {
+        "title": "Floors",
+        "body": "Hardwood and floating floors."
+      },
+      {
+        "title": "Renovations",
+        "body": "Bathrooms, kitchens and living spaces."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A good deck starts with a carpenter who turns up.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send photos and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Timber prices that change mid-job."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Summer's gone before the deck is finished."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Uneven boards and gappy floors."
+      }
+    ],
+    "bridge": "You need a local carpenter who knows his timbers and finishes the job properly."
+  },
+  "solutions": {
+    "headline": "Decks, floors and renovations.",
+    "services": [
+      {
+        "title": "Decking",
+        "body": "All types of classic decking, from merbau and spotted gum to modern composite.",
+        "photo": "deck"
+      },
+      {
+        "title": "Flooring",
+        "body": "Hardwood flooring and floating floors, and no job is too small.",
+        "photo": "tile"
+      },
+      {
+        "title": "Renovations",
+        "body": "Home updates and repairs in bathrooms, kitchens and living spaces.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0490 018 991."
+      },
+      {
+        "title": "Quote",
+        "body": "Timber options and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Careful carpentry, start to finish."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Macedon Ranges calls PJL.",
+    "themes": [
+      {
+        "title": "Timber know-how",
+        "body": "Merbau, spotted gum and composite."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Riddells Creek."
+      },
+      {
+        "title": "No job too small",
+        "body": "From a floor repair to a full reno."
+      },
+      {
+        "title": "Wide coverage",
+        "body": "Macedon Ranges to Craigieburn."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got an idea for your place?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "All of the Macedon Ranges, plus Sunbury, Beveridge, Donnybrook, Craigieburn and surrounds."
+    },
+    {
+      "q": "Hardwood or composite decking?",
+      "a": "Both. PJL builds classic merbau and spotted gum decks as well as modern composite."
+    },
+    {
+      "q": "Do you do small flooring jobs?",
+      "a": "Yes. Hardwood and floating floors, and no job is too small."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to PJL Carpentry, you get a text and email confirmation, and they follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
