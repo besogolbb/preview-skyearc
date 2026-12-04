@@ -27,8 +27,8 @@
   "hero": {
     "eyebrow": "Small job specialist · Beechworth",
     "headline": "Carpentry and maintenance in Beechworth.",
-    "subhead": "Carpentry, decks, pergolas, carports, sheds, plastering, tiling and steel fabrication for homes, businesses and farms. Tell Steve about the job and get a free estimate.",
-    "primaryCta": "Get a free estimate",
+    "subhead": "Carpentry, decks, pergolas, carports, sheds, plastering, tiling and steel fabrication for homes, businesses and farms. Tell Steve about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
     "trustLine": [
       "Home, business & farm",
       "Period & modern homes",
@@ -45,7 +45,7 @@
       "Shed or steel fabrication"
     ]
   },
-  "skyeGreeting": "G'day, I'm the Pound Creek assistant. Got a deck, a repair, a reno or a shed in mind? Tell me a bit about it and I'll help you get a free estimate.",
+  "skyeGreeting": "G'day, I'm the Pound Creek assistant. Got a deck, a repair, a reno or a shed in mind? Tell me a bit about it and I'll help you get a free quote.",
   "about": {
     "headline": "Construct. Renovate. Renew. Fabricate.",
     "body": "Pound Creek Constructions started in inner-suburban Melbourne, specialising in carpentry and associated trades, and is now based in Beechworth after a tree change. Steve has first-hand experience with period and contemporary homes, from re-stumping and framing to plaster, cabinets, tiling and steel work.",
@@ -63,7 +63,7 @@
         "body": "Maintenance and small works."
       }
     ],
-    "closing": "Call Steve or send a few details for a free estimate."
+    "closing": "Call Steve or send a few details for a free quote."
   },
   "problems": {
     "headline": "Small jobs deserve a real tradesman too.",
@@ -115,7 +115,7 @@
         "body": "Use the form or call 0429 007 009."
       },
       {
-        "title": "Free estimate",
+        "title": "Free quote",
         "body": "A look at the job and a clear price."
       },
       {
@@ -152,8 +152,8 @@
   "realReviews": [],
   "finalCta": {
     "headline": "Got a job that needs doing?",
-    "body": "Send a few details or pick a time to talk it through. You'll get a free estimate before any work is booked.",
-    "cta": "Get a free estimate",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
     "microcopy": "No job too small. No pressure."
   },
   "faq": [
@@ -171,11 +171,11 @@
     },
     {
       "q": "Are you licensed and insured?",
-      "a": "Ask when you request your estimate and Steve will send the details for your job."
+      "a": "Ask when you request your quote and Steve will send the details for your job."
     },
     {
       "q": "What happens after I send a request?",
-      "a": "Your details come straight to Pound Creek Constructions, you get a text and email confirmation, and Steve follows up with your free estimate."
+      "a": "Your details come straight to Pound Creek Constructions, you get a text and email confirmation, and Steve follows up with your free quote."
     }
   ],
   "embeds": {
