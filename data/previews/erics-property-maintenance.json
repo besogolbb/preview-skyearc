@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://ericspropmaintenance.wixsite.com/propertymaintenance (checked 2026-12-04): free Wix one-page site, slate blue #3d5975 / #1e2d3b with yellow #edcd1f. 'COMMERCIAL', 'NO JOB TOO BIG OR TOO SMALL'. Services: Colourbond/Laserlite Sheeting, Garage/Shed Clearance, Gutter Cleaning/Maintenance, Flyscreen/Patio Repairs, Pergolas Installation/Removals, Furniture Assembly, Painting, Tree Lopping, Shadecloth, Roof Repairs, Carpentry Work, Kitchen/Bathroom Strip outs/Redesign, Small Demolition, Soakwells, 'And many more jobs'. 'GENERAL QUALITY PROPERTY MAINTENANCE'. 'Around the clock contact. Call anytime for Inquiries And we will be with you ASAP! For Free Inquiries and Quotes SMS/MOBILE: 0414 282 142 PHONE: 9309 3290 EMAIL: ericbonney69@gmail.com'. 'End of Lease Clean-up Jobs', 'Commercial Scale Jobs', '10% Discount For Pensioners'. About: 'Eric Bonney is an all-rounder Handyman with over 30 years of professional experience! ... Eric's Property Maintenance is fully insured and police cleared with nearly 14 years as a registered business ... If you or your business are located North of the river in Perth, Eric will have you covered in the fixing, building, demolishing and restructuring of any of your property needs. Just call, text or email anytime and a free quote will get you started.'",
+    "listing": "Google Business Profile 'Eric's Property Maintenance' (2026-12-04, user's Chrome): 2 Henty Loop, Woodvale WA 6026, +61 8 9309 3290, website = the Wix site, shows 'Claim this business' (unclaimed). Its only review is a 5-star rating with no text from 'Eric Bonney' himself (8 years ago), so no rating is shown. google = null.",
+    "brand": "From their own site: slate blue #3d5975 and #1e2d3b with yellow #edcd1f. primary = their #3d5975 (white 7.3:1), dark = their #1e2d3b (white 14.1:1), accent = their yellow #edcd1f (8.9:1 on dark)."
+  },
+  "gap": "The Google listing is still unclaimed, its only review is Eric's own rating from 8 years ago, and the site is a free Wix page listing 14 services with no photos of the work.",
+  "market": "AU",
+  "company": {
+    "name": "Eric's Property Maintenance",
+    "trade": "Handyman and property maintenance",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Woodvale",
+      "Perth north of the river"
+    ],
+    "phone": "0414 282 142",
+    "credential": "Fully insured & police cleared"
+  },
+  "logo": {
+    "initials": "E",
+    "tagline": "Property Maintenance · Perth",
+    "svg": "/assets/logos/erics-property-maintenance.svg"
+  },
+  "brand": {
+    "primary": "#3d5975",
+    "dark": "#1e2d3b",
+    "accent": "#edcd1f"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Eric's Property Maintenance",
+  "google": null,
+  "hero": {
+    "eyebrow": "Over 30 years experience · North of the river",
+    "headline": "Handyman and maintenance in Perth.",
+    "subhead": "Pergolas, roof repairs, Colorbond and Laserlite sheeting, carpentry, gutters, painting, strip-outs and soakwells for homes and businesses north of the river. Call, text or send a few details and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Fully insured & police cleared",
+      "10% off for pensioners",
+      "No job too big or small"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pergola, sheeting or shadecloth",
+      "Roof or gutter repairs",
+      "Carpentry or painting",
+      "Strip-out or small demolition",
+      "Clean-up or clearance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Eric's Property Maintenance assistant. Got a pergola, a roof repair or a list of odd jobs? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "An all-rounder you can rely on.",
+    "body": "Eric Bonney is an all-rounder handyman with over 30 years of professional experience. Eric's Property Maintenance is fully insured and police cleared, and covers homes and businesses north of the river in Perth for fixing, building, demolishing and restructuring, from a flyscreen repair to commercial-scale jobs.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, pergolas and odd jobs."
+      },
+      {
+        "title": "Landlords",
+        "body": "End of lease clean-up jobs."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial-scale maintenance."
+      }
+    ],
+    "closing": "Call or text Eric anytime for a free quote."
+  },
+  "problems": {
+    "headline": "The odd jobs shouldn't need five different tradies.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back about the smaller jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quick fix that turns into a big bill."
+      },
+      {
+        "title": "No-shows & missed timelines",
+        "body": "Waiting around for someone who never turns up."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Rushed repairs that need doing again."
+      }
+    ],
+    "bridge": "You need one insured, experienced all-rounder who gets there ASAP and does it properly."
+  },
+  "solutions": {
+    "headline": "Outdoor, repairs and maintenance.",
+    "services": [
+      {
+        "title": "Pergolas, sheeting & shadecloth",
+        "body": "Pergola installations and removals, Colorbond and Laserlite sheeting, shadecloth, and flyscreen and patio repairs.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Roofs, gutters & carpentry",
+        "body": "Roof repairs, gutter cleaning and maintenance, carpentry work, painting and furniture assembly.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Strip-outs, clearances & soakwells",
+        "body": "Kitchen and bathroom strip-outs, small demolition, garage and shed clearance, tree lopping and soakwells.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell Eric about the job",
+        "body": "Use the form, or call or text 0414 282 142."
+      },
+      {
+        "title": "Free quote",
+        "body": "A look at the job and a clear price."
+      },
+      {
+        "title": "The work",
+        "body": "Done properly, big or small."
+      },
+      {
+        "title": "Final check",
+        "body": "A look over it with you before Eric packs up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the northern suburbs call Eric.",
+    "themes": [
+      {
+        "title": "Over 30 years",
+        "body": "Professional all-rounder experience."
+      },
+      {
+        "title": "Insured & cleared",
+        "body": "Fully insured and police cleared."
+      },
+      {
+        "title": "Pensioner discount",
+        "body": "10% off for pensioners."
+      },
+      {
+        "title": "Any size job",
+        "body": "From odd jobs to commercial scale."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "Free quote. No job too big or too small."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Homes and businesses north of the river in Perth. Tell us your suburb when you request a quote."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes. Eric's Property Maintenance is fully insured and police cleared."
+    },
+    {
+      "q": "Do you offer a pensioner discount?",
+      "a": "Yes. Pensioners get 10% off."
+    },
+    {
+      "q": "Do you take commercial jobs?",
+      "a": "Yes. Commercial-scale jobs and end of lease clean-ups, as well as home repairs."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Eric, you get a text and email confirmation, and he follows up with your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
