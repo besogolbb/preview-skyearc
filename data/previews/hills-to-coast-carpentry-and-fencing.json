@@ -1,0 +1,184 @@
+{
+  "_sources": {
+    "website": "https://hillstocoastcf.wixsite.com/hillstocoastcf (home + service pages fence-installation and low-impact-mobile-fencing; checked 2026-12-04): free Wix site with Wix Bookings service pages, black and white. 'CREATING YOUR VISION. Custom Carpentry & Fencing Services. Hills to Coast Carpentry & Fencing, located in Adelaide Hills, South Australia, specializes in custom carpentry and fencing services. We are dedicated to bringing your unique ideas to life, no matter the project size.' Services: Custom Carpentry, Fence Installation, Outdoor hardscape and garden cages, Shed mezzanine, Second fix carpentry, Cladding, Low-impact mobile fencing, Dirt works. Low-impact mobile fencing: 'Walk in / out and boat access fencing services ... designed to minimize environmental disturbance, especially in sensitive or protected areas such as national parks, wildlife reserves, and wilderness trails ... Our team is experienced and holds the relevant qualifications to undertake rural terrestrial and aquatic operations ... equipped to perform fencing installation via boat in remote or water-access-only locations ... committed to the Leave No Trace principles'. Fence Installation page lists the service as a '1 hr 30 min' booking. Contact: Adelaide Hills, SA; 0400091551; hillstocoastCF@gmail.com. 'Durable fences that stand the test of time' is Wix template text and is NOT used.",
+    "listing": "No Google Business Profile found (2026-12-04, user's Chrome): Maps search for 'Hills to Coast Carpentry & Fencing' jumps to 'Country 2 Coast Carpentry' (a different business). google = null.",
+    "brand": "No brand colours (black-and-white Wix template) and no listing photo: brand omitted, defaults apply."
+  },
+  "gap": "There's no Google Business Profile, so a search for Hills to Coast brings up 'Country 2 Coast Carpentry' instead, and the site books fence installation like a '1 hr 30 min' appointment rather than asking about the job.",
+  "market": "AU",
+  "company": {
+    "name": "Hills to Coast Carpentry & Fencing",
+    "trade": "Custom carpentry and fencing",
+    "city": "Adelaide Hills, SA",
+    "serviceArea": [
+      "Adelaide Hills",
+      "Adelaide"
+    ],
+    "phone": "0400 091 551"
+  },
+  "logo": {
+    "initials": "H",
+    "tagline": "Carpentry & Fencing · Adelaide Hills",
+    "svg": "/assets/logos/hills-to-coast-carpentry-and-fencing.svg"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Hills to Coast",
+  "google": null,
+  "hero": {
+    "eyebrow": "Creating your vision · Adelaide Hills",
+    "headline": "Carpentry and fencing in the Adelaide Hills.",
+    "subhead": "Custom carpentry, fence installation, cladding, shed mezzanines, garden cages and low-impact fencing for sensitive and remote sites, no matter the project size. Tell us about the job and get a quote.",
+    "trustLine": [
+      "Custom carpentry",
+      "Walk-in & boat-access fencing",
+      "Leave No Trace"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Fence installation",
+      "Custom carpentry",
+      "Cladding or second fix",
+      "Shed mezzanine or garden cage",
+      "Low-impact or remote fencing"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Hills to Coast assistant. Need a fence, some custom carpentry or fencing on a remote site? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Bringing your ideas to life, whatever the size.",
+    "body": "Hills to Coast Carpentry & Fencing is based in the Adelaide Hills and specialises in custom carpentry and fencing. The team also does low-impact mobile fencing for sensitive areas like national parks, wildlife reserves and wilderness trails, walking in or working by boat on remote and water-access-only sites, following Leave No Trace principles.",
+    "cards": [
+      {
+        "title": "Homes",
+        "body": "Fences, cladding and custom carpentry."
+      },
+      {
+        "title": "Properties",
+        "body": "Shed mezzanines, garden cages and dirt works."
+      },
+      {
+        "title": "Sensitive sites",
+        "body": "Walk-in and boat-access fencing."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Good fencing starts with someone who listens.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send the details and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that changes once the posts go in."
+      },
+      {
+        "title": "Hard-to-reach sites",
+        "body": "Nobody wants the job without vehicle access."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Lines that wander and gates that drag."
+      }
+    ],
+    "bridge": "You need a team that takes any size job, including the ones a truck can't reach."
+  },
+  "solutions": {
+    "headline": "Carpentry, fencing and remote sites.",
+    "services": [
+      {
+        "title": "Fence installation",
+        "body": "A variety of fencing styles and materials, for privacy and curb appeal.",
+        "photo": "fence"
+      },
+      {
+        "title": "Custom & second fix carpentry",
+        "body": "Custom carpentry, second fix, cladding, shed mezzanines, outdoor hardscape and garden cages.",
+        "photo": "deck"
+      },
+      {
+        "title": "Low-impact mobile fencing",
+        "body": "Walk-in, walk-out and boat-access fencing for national parks, reserves, trails and water-access-only sites.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 0400 091 551."
+      },
+      {
+        "title": "Quote",
+        "body": "Materials, access and a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Careful work, leaving no trace."
+      },
+      {
+        "title": "Final check",
+        "body": "A walkthrough of the finished job."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Hills call Hills to Coast.",
+    "themes": [
+      {
+        "title": "Custom work",
+        "body": "Your ideas, brought to life."
+      },
+      {
+        "title": "Remote ready",
+        "body": "Walk-in and boat-access fencing."
+      },
+      {
+        "title": "Leave No Trace",
+        "body": "Care for sensitive environments."
+      },
+      {
+        "title": "Any size",
+        "body": "No matter the project size."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a fence or a build in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What is low-impact mobile fencing?",
+      "a": "Fence installation designed to minimise disturbance in sensitive areas like national parks, wildlife reserves and wilderness trails, by cutting vehicle and foot traffic."
+    },
+    {
+      "q": "Can you fence sites without vehicle access?",
+      "a": "Yes. The team can walk in and out, and can install fencing by boat in remote or water-access-only locations."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "The Adelaide Hills and beyond. Tell us where the job is when you request a quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the details for your job."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to Hills to Coast, you get a text and email confirmation, and they follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
