@@ -1,0 +1,211 @@
+{
+  "_sources": {
+    "website": "https://dccarpentry19.wixsite.com/my-site redirects to https://www.dc-carpentry.org/ (Wix, checked 2026-12-05). Home page is only a contact block: 2500 Morris St, Philadelphia PA; dccarpentry19@gmail.com; 215-292-2697; '© 2022 by D & C Carpentry. Proudly created with Wix.com'. Services page: Residential Construction (town homes, single family, multi-family, apartment buildings of four floors or less); Stairs & Railings; Porches & Decks; Commercial Construction (offices, hotels, retail centers); Bathroom Remodeling (bathtubs, showers, tile, sinks, vanities, toilets, flooring, towel bars). Expertise: pre-construction, scheduling, estimating & budgeting, quality control, safety management, subcontractor management, as-built documentation. 'Built to Last': frame, windows, doors, stair installations, decks, roof decks. About: 'Since 2012, founder Devair Braga has built homes and buildings across Pennsylvania, New Jersey, Delaware, and New York. In 2019, he brought that experience together to launch D&C Carpentry. D&C Carpentry is a fully insured construction company ... From permits to final decisions, our team is with you every step of the way'.",
+    "listing": "Google Maps 'D&C Carpentry' (user's Chrome, 2026-12-05): 5.0 from 6 reviews, Carpenter, +1 215-292-2697, 'Online estimates', website button links to the old dccarpentry19.wixsite.com URL. Two reviews with text (Brendan, Christopher Colona), four star-only. A second duplicate listing with the same phone has no reviews.",
+    "brand": "Taken from their website palette (Wix, checked 2026-12-05): warm taupe #9a8a78 / brown #6b5e4e, charcoal #262626, light stone #e0d6cc. No logo colours online."
+  },
+  "gap": "Their Google listing still sends people to the old free Wix address, and the home page is only a contact block: no services, project photos or reviews, and the form doesn't ask what the job is.",
+  "market": "US",
+  "company": {
+    "name": "D & C Carpentry",
+    "trade": "Carpentry and construction",
+    "city": "Philadelphia, PA",
+    "serviceArea": [
+      "Philadelphia",
+      "Pennsylvania",
+      "New Jersey",
+      "Delaware"
+    ],
+    "phone": "215-292-2697",
+    "credential": "Fully insured"
+  },
+  "logo": {
+    "initials": "DC",
+    "tagline": "Carpentry · Philadelphia",
+    "svg": "/assets/logos/d-and-c-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#6b5e4e",
+    "dark": "#262626",
+    "accent": "#e0d6cc"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "D & C Carpentry",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 6,
+    "profileUrl": "https://www.google.com/maps/place/D%26C+Carpentry/@40.4826448,-77.2024542,7z/data=!4m6!3m5!1s0x89c6b5adfb6881e7:0xbc0bd4b9c4cadaf6!8m2!3d40.4826448!4d-77.2024542!16s%2Fg%2F11jmq01vzk"
+  },
+  "hero": {
+    "eyebrow": "Fully insured · Philadelphia",
+    "headline": "Carpentry and construction in Philadelphia.",
+    "subhead": "Stairs and railings, porches and decks, bathroom remodels and new residential builds, from permits to final decisions. Tell us about the job and get an estimate.",
+    "primaryCta": "Get an estimate",
+    "trustLine": [
+      "Fully insured",
+      "Building since 2012",
+      "Residential & commercial"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Stairs & railings",
+      "Porch or deck",
+      "Bathroom remodel",
+      "New construction",
+      "Commercial"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the D & C Carpentry assistant. Planning stairs, a porch or deck, a bathroom or a new build? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "With you from permits to final decisions.",
+    "body": "Founder Devair Braga has built homes and buildings across Pennsylvania, New Jersey, Delaware and New York since 2012, and launched D & C Carpentry in 2019. The team is fully insured and builds and improves residential and commercial spaces to match each client's vision.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Stairs, porches, decks and bathrooms."
+      },
+      {
+        "title": "New builds",
+        "body": "Town homes and single or multi-family homes."
+      },
+      {
+        "title": "Businesses",
+        "body": "Offices, hotels and retail centers."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "A good build starts with a straight answer.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You reach out to several companies and wait."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "An estimate that grows once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A porch or bathroom that drags on for weeks."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Stairs and railings that don't feel solid."
+      }
+    ],
+    "bridge": "You need one team that plans it, prices it fairly and builds it to last."
+  },
+  "solutions": {
+    "headline": "Built to last, inside and out.",
+    "services": [
+      {
+        "title": "Stairs & railings",
+        "body": "Stair installations and railings in a range of sizes and styles, made to suit your home.",
+        "photo": "stairs"
+      },
+      {
+        "title": "Porches & decks",
+        "body": "Sturdy porches, decks and roof decks, built to plan with the right materials.",
+        "photo": "deck"
+      },
+      {
+        "title": "Bathrooms & new construction",
+        "body": "Bathroom remodels (tubs, showers, tile, vanities, flooring) and residential builds up to four floors.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Plan. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 215-292-2697."
+      },
+      {
+        "title": "Estimate",
+        "body": "Scope, budget and schedule up front."
+      },
+      {
+        "title": "The build",
+        "body": "Quality control and a safe, tidy site."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Every detail checked before handover."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Philadelphia calls D & C.",
+    "themes": [
+      {
+        "title": "Experience",
+        "body": "Building across four states since 2012."
+      },
+      {
+        "title": "Fully insured",
+        "body": "Covered on every job."
+      },
+      {
+        "title": "Start to finish",
+        "body": "From permits to final decisions."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "A clear estimate before work starts."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Brendan",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Had them come and removed and replace a small back porch and stairs from my door. Very prompt, very fair about price and quality seems to be A+."
+    },
+    {
+      "author": "Christopher Colona",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "after reaching out to several companies this one was the best for what I needed done. Professionalism all the way!!!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a build or repair in mind?",
+    "body": "Send a few details or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "cta": "Get an estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of work do you take on?",
+      "a": "Stairs and railings, porches and decks, roof decks, bathroom remodels, framing, windows and doors, plus residential and commercial construction."
+    },
+    {
+      "q": "Can you replace an old porch and steps?",
+      "a": "Yes. Porch and stair replacements are a regular job. Send a photo with your request to speed up the estimate."
+    },
+    {
+      "q": "Do you handle permits?",
+      "a": "The team works with you from permits to final decisions. Ask about your project when you request an estimate."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes, D & C Carpentry is fully insured."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to D & C Carpentry, you get a text and email confirmation, and they follow up to arrange your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
