@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://kylejohnsonremodeling.godaddysites.com/ (single page, checked 2026-12-05): 'THE ONE MAN SHOW GETS IT DONE! KYLE JOHNSON REMODELING'. About: 'Hello, my name is Kyle Johnson, the founder of Kyle Johnson Remodeling. I'm a one man show ... from remodeling my entire house a few years ago, to doing little projects throughout the neighborhood, to doing timely kitchen remodels. Since I started this business back in 2008, I have had one goal, to provide the best quality work at an affordable price ... I specialize in kitchen remodels, decks, finished basements, bathrooms, and hand built storage space. I am accredited, licensed, bonded, and insured with a degree in Construction Management from UW-Platteville.' Contact: 414-550-5502, kylejohnsonremodeling@gmail.com, Instagram @kylejohnsonremodeling. 'I grew up in Milwaukee ... I currently live in Menomonee Falls and I do work in the area.' © 2021, Powered by GoDaddy. No contact form.",
+    "listing": "No Google Business Profile found (user's Chrome, 2026-12-05): Maps search 'Kyle Johnson Remodeling Menomonee Falls' shows only competitors (Cheesehead Construction, Kowalske Kitchen & Bath, etc.). google = null.",
+    "brand": "Taken from their GoDaddy site: black with deep red #7f0909 and red #e04a4a; red lightened to #ec6a6a for contrast on dark."
+  },
+  "gap": "There's no Google Business Profile, so a Menomonee Falls search shows only competitors, and the site has no form at all: just a phone number and email at the bottom of one page.",
+  "market": "US",
+  "company": {
+    "name": "Kyle Johnson Remodeling",
+    "trade": "Kitchen, bath and deck remodeling",
+    "city": "Menomonee Falls, WI",
+    "serviceArea": [
+      "Menomonee Falls",
+      "Milwaukee area"
+    ],
+    "phone": "414-550-5502",
+    "credential": "Licensed, bonded and insured"
+  },
+  "logo": {
+    "initials": "KJ",
+    "tagline": "Remodeling · Menomonee Falls",
+    "svg": "/assets/logos/kyle-johnson-remodeling.svg"
+  },
+  "brand": {
+    "primary": "#9b1c1c",
+    "dark": "#1b1b1b",
+    "accent": "#ec6a6a"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Kyle Johnson Remodeling",
+  "google": null,
+  "hero": {
+    "eyebrow": "Licensed, bonded & insured · Since 2008",
+    "headline": "Kitchen, bath and deck remodeling in Menomonee Falls.",
+    "subhead": "Kitchens, bathrooms, decks, finished basements and hand-built storage from a one-man show who gets it done. Tell us about your project and get an estimate.",
+    "trustLine": [
+      "Licensed, bonded & insured",
+      "Remodeling since 2008",
+      "Construction Management degree"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Bathroom",
+      "Deck",
+      "Finished basement",
+      "Built-in storage"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Kyle Johnson Remodeling assistant. Thinking about a kitchen, bathroom, deck or basement? Tell me a bit about it and I'll help you get an estimate.",
+  "about": {
+    "headline": "The one man show gets it done.",
+    "body": "Kyle Johnson started Kyle Johnson Remodeling in 2008 with one goal: the best quality work at an affordable price. He grew up in Milwaukee, lives in Menomonee Falls, holds a degree in Construction Management from UW-Platteville, and is licensed, bonded and insured.",
+    "cards": [
+      {
+        "title": "Kitchens & baths",
+        "body": "Timely remodels, done properly."
+      },
+      {
+        "title": "Basements & storage",
+        "body": "Finished basements and hand-built storage."
+      },
+      {
+        "title": "Decks",
+        "body": "Outdoor space for Wisconsin summers."
+      }
+    ],
+    "closing": "Call or send a few details for an estimate."
+  },
+  "problems": {
+    "headline": "A remodel shouldn't take over your life.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You leave a message and wait for days."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "An estimate that grows mid-project."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for months."
+      },
+      {
+        "title": "Revolving crews",
+        "body": "A new face every day, and nobody in charge."
+      }
+    ],
+    "bridge": "You need one person who prices it fairly, shows up and finishes on time."
+  },
+  "solutions": {
+    "headline": "Kitchens, baths, decks and basements.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "Timely kitchen remodels, from layout to the final fixture.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathrooms",
+        "body": "Bathroom remodels with tile, fixtures and finish work.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Decks, basements & storage",
+        "body": "New decks, finished basements and hand-built storage space.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Talk. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Kyle about it",
+        "body": "Use the form or call 414-550-5502."
+      },
+      {
+        "title": "Estimate",
+        "body": "Quality work at an affordable price."
+      },
+      {
+        "title": "The build",
+        "body": "Kyle on the job, start to finish."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Every detail checked before he leaves."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Falls calls Kyle.",
+    "themes": [
+      {
+        "title": "One point of contact",
+        "body": "The person you call does the work."
+      },
+      {
+        "title": "Trained",
+        "body": "Construction Management, UW-Platteville."
+      },
+      {
+        "title": "Covered",
+        "body": "Licensed, bonded and insured."
+      },
+      {
+        "title": "Local",
+        "body": "Milwaukee born, Menomonee Falls based."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a remodel in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a clear estimate before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of projects do you take on?",
+      "a": "Kitchen remodels, bathrooms, decks, finished basements and hand-built storage, plus smaller projects around the neighborhood."
+    },
+    {
+      "q": "Is it really just you?",
+      "a": "Yes. Kyle Johnson Remodeling is a one man show, so the person you talk to is the person doing the work."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Menomonee Falls and the Milwaukee area."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. Kyle is accredited, licensed, bonded and insured."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Kyle, you get a text and email confirmation, and he follows up to arrange your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
