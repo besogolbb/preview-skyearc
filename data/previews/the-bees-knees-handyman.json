@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://thebeeskneeshandyman.godaddysites.com/ (home, about-us, services; checked 2026-12-05). Banner: 'Contact us for a FREE quote! LICENSE #SPB12021-00626', 916.346.2418, Instagram @tbk_handyman, tbkhandymanservices@gmail.com. Hero: 'Handyman with quality and pride'. Services, each with 'Call to set up a free quote': Pressure washing (commercial or residential, 'No job too small or too big', house, driveways, shopping centers, gas stations); Fence repair (full replacement / fence correction / new construction); Gutter repair / roof cleaning; Flooring (laminate/vinyl, hardwood, engineered hardwood). About: 'Licensed Handyman- LICENSE #SPB12021-00626 ... We do it all! Window Tinting available ... Individualized Repair Options. I will come out and inspect any job and provide a free quote. **Deposit may be required depending on distance'. 'I will beat any quote' is their claim and is NOT used on the page. © 2023, Powered by GoDaddy.",
+    "listing": "No Google Business Profile found (user's Chrome, 2026-12-05): Maps searches for 'The Bees Knees Handyman Sacramento' and for 916-346-2418 return other businesses (an Australian 'Bees Knees Handyman', Sacramento competitors) or nothing. google = null.",
+    "brand": "Taken from their GoDaddy site: black/near-black #1b1b1b with mustard gold #a98400 / #8a6c00, brightened for contrast (gold buttons with dark text). Hex-nut mark echoes the bee/honeycomb name and the handyman trade."
+  },
+  "gap": "There's no Google Business Profile, so a Sacramento search shows competitors, and every service on the site says 'Call to set up a free quote' with no way to send the job details or photos.",
+  "market": "US",
+  "company": {
+    "name": "The Bees Knees Handyman",
+    "trade": "Handyman and repairs",
+    "city": "Sacramento, CA",
+    "serviceArea": [
+      "Sacramento"
+    ],
+    "phone": "916.346.2418",
+    "credential": "Licensed handyman"
+  },
+  "logo": {
+    "initials": "BK",
+    "tagline": "Handyman · Sacramento",
+    "svg": "/assets/logos/the-bees-knees-handyman.svg"
+  },
+  "brand": {
+    "primary": "#d9a600",
+    "dark": "#1b1b1b",
+    "accent": "#f2c230",
+    "primaryInk": "#151515"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Bees Knees",
+  "google": null,
+  "hero": {
+    "eyebrow": "Licensed handyman · Sacramento",
+    "headline": "Handyman work in Sacramento, done with pride.",
+    "subhead": "Fence repair, pressure washing, gutter repair and roof cleaning, flooring and window tinting. No job too small or too big: tell us about it and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Licensed handyman",
+      "Free quotes",
+      "Residential & commercial"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Job type",
+    "options": [
+      "Fence repair",
+      "Pressure washing",
+      "Gutters or roof cleaning",
+      "Flooring",
+      "Window tinting or other"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm The Bees Knees Handyman assistant. Need a fence fixed, something pressure washed or new flooring? Tell me about the job and I'll help you get a free quote.",
+  "about": {
+    "headline": "Quality and pride on every fix.",
+    "body": "The Bees Knees Handyman is a licensed Sacramento handyman who can fix just about anything, from fences and gutters to floors. Every job gets an inspection and a free quote, with repair options that suit you.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Fences, gutters, floors and repairs."
+      },
+      {
+        "title": "Driveways & homes",
+        "body": "Pressure washing that brings it back."
+      },
+      {
+        "title": "Businesses",
+        "body": "Shopping centers and gas stations too."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Small jobs deserve a real answer too.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back for the small stuff."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that changes once they show up."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "The fence keeps leaning while you wait."
+      },
+      {
+        "title": "Sloppy finishing",
+        "body": "Floors that lift and gates that drag."
+      }
+    ],
+    "bridge": "You need one handyman who takes the job, quotes it honestly and does it right."
+  },
+  "solutions": {
+    "headline": "One call for the jobs around your place.",
+    "services": [
+      {
+        "title": "Fence repair",
+        "body": "Full replacement, fence correction and new construction.",
+        "photo": "fence"
+      },
+      {
+        "title": "Pressure washing, gutters & roofs",
+        "body": "Houses, driveways and commercial sites washed, plus gutter repair and roof cleaning.",
+        "photo": "siding"
+      },
+      {
+        "title": "Flooring",
+        "body": "Laminate, vinyl, hardwood and engineered hardwood, laid properly.",
+        "photo": "tile"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Ask. Inspect. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the job",
+        "body": "Use the form or call 916.346.2418."
+      },
+      {
+        "title": "Inspection",
+        "body": "We come out and take a look."
+      },
+      {
+        "title": "Free quote",
+        "body": "Repair options and an honest price."
+      },
+      {
+        "title": "Job done",
+        "body": "Finished professionally, with pride."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sacramento calls The Bees Knees.",
+    "themes": [
+      {
+        "title": "Licensed",
+        "body": "A licensed handyman on every job."
+      },
+      {
+        "title": "Free quotes",
+        "body": "Inspection and quote at no charge."
+      },
+      {
+        "title": "Honest advice",
+        "body": "Straight talk on the price you've got."
+      },
+      {
+        "title": "Any size",
+        "body": "No job too small or too big."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details and a photo, or pick a time to talk. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What jobs do you take on?",
+      "a": "Fence repair and new fences, pressure washing, gutter repair and roof cleaning, flooring and window tinting. If it needs fixing, ask."
+    },
+    {
+      "q": "Are quotes free?",
+      "a": "Yes. The Bees Knees will come out, inspect the job and give you a free quote. A deposit may be required depending on distance."
+    },
+    {
+      "q": "Do you do commercial pressure washing?",
+      "a": "Yes, residential and commercial: houses, driveways, shopping centers and gas stations."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes, The Bees Knees Handyman is licensed (license #SPB12021-00626)."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to The Bees Knees Handyman, you get a text and email confirmation, and they follow up to set up your free quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
