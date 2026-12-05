@@ -1,0 +1,206 @@
+{
+  "_sources": {
+    "website": "https://mkopras.wixsite.com/ml-custom-carpentry redirects to https://www.mlcustomcarpentry.com/ (Wix, checked 2026-12-05). Home: 'ML Custom Carpentry, a Personalized Construction Experience ... The highest quality standards are met in every project I take on with attention to detail at its core. I've been working in construction since 2017 for a variety of contractors.' Services: Tile Work, Bathroom Remodels, Deck Framing & Installation, Finish Work, Kitchen Remodels, Custom Woodwork, Flooring, Windows & Doors (also Stairways and Dumpster Rental pages). 'Just because it isn't listed doesn't mean I can't help you ... if not I'd be happy to recommend someone from my network'. Get a Quote page is a single free-text box. Contact: mlcustomcarpentry22@gmail.com, 608-636-4234. Locations: Verona, Belleville, New Glarus, Monroe, Monticello, Mount Horeb, Blue Mounds, Waunakee, Middleton, Madison, Fitchburg, Sauk, Sun Prairie, Stoughton, Oregon & surrounding. Owner signs as Matteo.",
+    "listing": "Google Maps 'ML Custom Carpentry' (user's Chrome, 2026-12-05): 5.0 from 2 reviews, Carpenter, +1 608-636-4234, website mlcustomcarpentry.com, service area drawn around Madison. One review with text (Vanessa, Local Guide), one star-only (Giovanni Bianchi).",
+    "brand": "Website is plain black/white (no brand). Sampled from their listing photo (grey plank floor with an oak stair rail), not an official brand; confirm with the owner: oak #7a5230, dark #2f2a24, light oak #c9b48f."
+  },
+  "gap": "The quote page is a single empty text box with no questions about the job, and nothing on the home page lets a visitor send project details or photos.",
+  "market": "US",
+  "company": {
+    "name": "ML Custom Carpentry",
+    "trade": "Custom carpentry and remodeling",
+    "city": "Verona, WI",
+    "serviceArea": [
+      "Verona",
+      "Madison",
+      "Middleton",
+      "Fitchburg",
+      "Mount Horeb",
+      "Sun Prairie",
+      "Stoughton",
+      "Oregon"
+    ],
+    "phone": "608-636-4234"
+  },
+  "logo": {
+    "initials": "ML",
+    "tagline": "Custom Carpentry · Southern Wisconsin",
+    "svg": "/assets/logos/ml-custom-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#7a5230",
+    "dark": "#2f2a24",
+    "accent": "#c9b48f"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "ML Custom Carpentry",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/ML+Custom+Carpentry/@43.0314429,-89.3796929,11z/data=!4m6!3m5!1s0x64687c372bdd43ef:0x54c9ba4f0fea5960!8m2!3d43.031443!4d-89.3796929!16s%2Fg%2F11zkshxrvw"
+  },
+  "hero": {
+    "eyebrow": "A personalized construction experience",
+    "headline": "Custom carpentry around Verona and Madison.",
+    "subhead": "Tile, flooring, bathroom and kitchen remodels, decks, finish work and custom woodwork, with attention to detail at the core. Tell us about your project and get a quote.",
+    "trustLine": [
+      "Building since 2017",
+      "Attention to detail",
+      "Pet friendly"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Bathroom or kitchen remodel",
+      "Tile or flooring",
+      "Deck",
+      "Finish work or custom woodwork",
+      "Windows, doors or stairs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the ML Custom Carpentry assistant. Planning a remodel, new flooring, a deck or some custom woodwork? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Your vision, built with care.",
+    "body": "ML Custom Carpentry is run by Matteo, who has worked in construction since 2017 for a range of contractors. That variety means one person who understands tile, framing, finish work and remodels, and who will point you to someone trusted if a job isn't the right fit.",
+    "cards": [
+      {
+        "title": "Remodels",
+        "body": "Bathrooms and kitchens, start to finish."
+      },
+      {
+        "title": "Floors & tile",
+        "body": "Flooring and tile work done right."
+      },
+      {
+        "title": "Custom pieces",
+        "body": "Woodwork, trim, closets and barn doors."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Work in your home should feel personal.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You describe the job and hear nothing."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote you can't be sure is fair."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A remodel that keeps slipping."
+      },
+      {
+        "title": "Uneven finishing",
+        "body": "Trim gaps and tile lines that wander."
+      }
+    ],
+    "bridge": "You need one carpenter who listens, prices it fairly and sweats the details."
+  },
+  "solutions": {
+    "headline": "Carpentry, remodels and the finishing touches.",
+    "services": [
+      {
+        "title": "Bathroom & kitchen remodels",
+        "body": "Remodels shaped around how you use the room, with tile work included.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Flooring & tile",
+        "body": "New floors and tile, laid level with clean lines.",
+        "photo": "tile"
+      },
+      {
+        "title": "Decks, finish work & custom woodwork",
+        "body": "Deck framing and installation, trim, windows, doors, stairways and custom pieces.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Talk. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about the project",
+        "body": "Use the form or call 608-636-4234."
+      },
+      {
+        "title": "Quote",
+        "body": "A clear, fair price for your vision."
+      },
+      {
+        "title": "The build",
+        "body": "Careful work with attention to detail."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Every detail checked with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Southern Wisconsin calls ML.",
+    "themes": [
+      {
+        "title": "Personal",
+        "body": "Your home, your vision, one point of contact."
+      },
+      {
+        "title": "Wide experience",
+        "body": "Construction since 2017, across trades."
+      },
+      {
+        "title": "Detail first",
+        "body": "High standards on every project."
+      },
+      {
+        "title": "Dependable",
+        "body": "Shows up and follows through."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Vanessa",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Appreciate the update, Matteo! Great craftsmanship and very dependable⭐️ Matteo is also a pet friendly contractor."
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a project in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of projects do you take on?",
+      "a": "Tile, flooring, bathroom and kitchen remodels, deck framing and installation, finish work, custom woodwork, windows, doors and stairways."
+    },
+    {
+      "q": "What if my job isn't on the list?",
+      "a": "Ask anyway. If it's not a fit, Matteo is happy to recommend someone from his network."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Verona, Madison, Middleton, Fitchburg, Mount Horeb, Belleville, New Glarus, Monroe, Sun Prairie, Stoughton, Oregon and surrounding towns."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask when you request your quote and they'll send the details for your project."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details come straight to ML Custom Carpentry, you get a text and email confirmation, and they follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
