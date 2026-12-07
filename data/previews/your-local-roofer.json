@@ -1,0 +1,213 @@
+{
+  "_sources": {
+    "website": "https://www.yourlocalroofernc.com/ (Wix, checked 2026-12-07): 'Serving Greater Charlotte North Carolina Area', '704.249.7585', services: New Roof ('some of the industry's best roof warranties'), Roof Repair, Skylights (VELUX brand), Storm Damage ('work directly with your insurance company'), Gutters (seamless), Ventilation (attic insulation). Address Hartis Grove Church Road, Indian Trail, NC 28079. Hours Mon-Fri 8am-8pm, Sat 9am-7pm, Sun closed. 'REQUEST QUOTE' form at the bottom of the page whose intro still reads 'Our team is here to support you in enhancing your affiliate marketing approach' (template text). Instagram @your.localroofer.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Your Local Roofer, 5.0 from 17 reviews, roofing contractor, Indian Trail, 'Identifies as women-owned'. Owner post: metal porch roof replacement, 'We're based in Indian Trail and serve the Charlotte area. Your Local Roofer We've Got You Covered.' Topic chips: family business 4, skylight repair 2, meticulous work 2, roof repair for storm & wind damage 2, clean-up 2, honesty 2, roof inspection 2. Reviews by Babs Prust, Tammy Wright and William Kruidenier copied verbatim (5 stars, full text).",
+    "brand": "Taken from their Wix site: blue #2b5672 and amber #e99a05; navy #14283a as dark."
+  },
+  "gap": "The only form sits at the very bottom of the page, and its intro still has leftover template text about 'affiliate marketing', so a homeowner ready to ask for a roof quote meets a form that doesn't look like it's for them.",
+  "market": "US",
+  "company": {
+    "name": "Your Local Roofer",
+    "trade": "Roofing, skylights and gutters",
+    "city": "Charlotte, NC",
+    "serviceArea": [
+      "Indian Trail",
+      "Charlotte",
+      "Greater Charlotte area"
+    ],
+    "phone": "704-249-7585"
+  },
+  "logo": {
+    "initials": "Y",
+    "tagline": "Roofing · Greater Charlotte",
+    "svg": "/assets/logos/your-local-roofer.svg"
+  },
+  "brand": {
+    "primary": "#2b5672",
+    "dark": "#14283a",
+    "accent": "#e99a05"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Your Local Roofer",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 17,
+    "profileUrl": "https://www.google.com/maps/place/Your+Local+Roofer/@35.0457683,-80.6787355,17z/data=!4m8!3m7!1s0x2eb852080dbea89b:0xc0cf3b048bc7f26!8m2!3d35.0457683!4d-80.6787355!9m1!1b1!16s%2Fg%2F11zgvhn8f4"
+  },
+  "hero": {
+    "eyebrow": "Family-run · Indian Trail, NC",
+    "headline": "New roofs and roof repairs around Charlotte.",
+    "subhead": "A family-run roofer based in Indian Trail: new roofs, repairs, storm damage, skylights and seamless gutters. Tell Alex about your roof and get a quote.",
+    "trustLine": [
+      "Family-run & women-owned",
+      "VELUX skylights",
+      "Works with your insurer"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak / roof repair",
+      "New roof",
+      "Storm damage",
+      "Skylight",
+      "Gutters or ventilation"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Your Local Roofer assistant. Got a leak, storm damage or a roof that's ready for replacing? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "We've got you covered.",
+    "body": "Your Local Roofer is a family-run, women-owned roofing business based in Indian Trail and serving the Greater Charlotte area. Alex and the crew handle everything from a single repair to a full new roof, plus skylights, gutters and attic ventilation.",
+    "cards": [
+      {
+        "title": "New roofs",
+        "body": "Options backed by strong warranties."
+      },
+      {
+        "title": "After a storm",
+        "body": "Help working with your insurance company."
+      },
+      {
+        "title": "Upgrades",
+        "body": "Skylights, gutters and ventilation."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A roof problem needs someone who answers.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody comes out to look at the leak."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A replacement price that keeps changing."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Weeks before anyone gets on the roof."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and old shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local roofer who inspects properly, explains it honestly and cleans up."
+  },
+  "solutions": {
+    "headline": "Roofs, repairs and the details around them.",
+    "services": [
+      {
+        "title": "New roofs",
+        "body": "A wide range of roof installation options, with some of the industry's best warranties.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Roof repair & storm damage",
+        "body": "Repairs after weather or poor installs, working directly with your insurance company.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Skylights, gutters & ventilation",
+        "body": "VELUX skylights and solar tubes, seamless gutters and attic insulation.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Roof. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 704-249-7585."
+      },
+      {
+        "title": "Inspection",
+        "body": "Alex checks the whole roof and explains it."
+      },
+      {
+        "title": "The work",
+        "body": "Regular updates while the crew is on site."
+      },
+      {
+        "title": "Clean-up",
+        "body": "The yard left tidy when we finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Charlotte calls Your Local Roofer.",
+    "themes": [
+      {
+        "title": "Family-run",
+        "body": "A women-owned family business."
+      },
+      {
+        "title": "Rated",
+        "body": "5.0 on Google from 17 reviews."
+      },
+      {
+        "title": "Honest advice",
+        "body": "Thorough inspections, straight answers."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Indian Trail."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Babs Prust",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Your Local Roofers is the best family owned business I have ever worked with. Communication is the top with updates every 3 hours during the installation of my new roof. They are very detailed oriented and clean up is good. Alex and team are a delight to work with. I feel very good about recommending them and confident I got a beautiful, functional new roof over my head for years to come."
+    },
+    {
+      "author": "Tammy Wright",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "If you want to support a local business that genuinely cares about its neighbors, call Alex at Your Local Roofer. He is professional, honest, and completely thorough from start to finish. He went above and beyond to help me out with my roofing needs. I highly recommend him to anyone in Charlotte and surrounding areas looking for quality workmanship."
+    },
+    {
+      "author": "William Kruidenier",
+      "rating": 5,
+      "date": "2 months ago",
+      "text": "Same-day visit from Alex for roof inspection and minor repairs. He also cleaned my gutters and gave a good price to install gutter leaf guard screens which he will install in two weeks. Very happy with the service and Alex's attention to detail."
+    }
+  ],
+  "finalCta": {
+    "headline": "Worried about your roof?",
+    "body": "Send a few details and photos, or pick a time for an inspection. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Indian Trail, Charlotte and the Greater Charlotte area."
+    },
+    {
+      "q": "Can you help with storm damage and insurance?",
+      "a": "Yes. We work directly with your insurance company on storm damage roof claims."
+    },
+    {
+      "q": "Do you install skylights?",
+      "a": "Yes. Skylights and solar tubes, using VELUX brand products."
+    },
+    {
+      "q": "What else do you do besides roofs?",
+      "a": "Seamless gutters, gutter guards and attic ventilation and insulation."
+    },
+    {
+      "q": "What are your hours?",
+      "a": "Monday to Friday 8am to 8pm, and Saturday 9am to 7pm."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
