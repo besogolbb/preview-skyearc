@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://kunzecarpentry.wixsite.com/kunze (free Wix subdomain, checked 2026-12-07): 'Kunze Carpentry is a locally ran Construction business, Servicing the Illawarra and all surrounding areas with our broad range of services and highest quality of work at the most competitive prices. We take pride in working closely with our clients from start to finish.' 'Request a FREE quote'. Services page: door installation / opening enlargements (front entry, internal/external, bifold, cavity sliders, removing walls to open up living areas), project management (owner builders), new home fix-outs, internal renovations, flooring installation, awnings & carports, renovations, decks, retaining walls, complete bathroom, cladding, timber framing, extensions, concrete forming & finishing, handyman jobs, patching & plastering, windows (removal/replacement, on-site fabrication of commercial-style windows/doors), roofing incl. skylights and whirlybirds. Contact: kunze.carpentry@gmail.com, +61 401 624 304. Quote form is on a separate page.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Kunze Carpentry, 36 Simpson Parade, Albion Park NSW 2527, +61 401 624 304, 2.0 from 2 reviews (5 years old; one says nobody answered or called back). Rating deliberately not shown on the preview; google = null.",
+    "brand": "Taken from their Wix site: orange #f15a24 and slate #20303c. Orange deepened to #c2461a for white text, lightened to #f5895a as accent on slate."
+  },
+  "gap": "The site runs on a free Wix address with a 'built on Wix' banner, the quote form sits on a separate page, and the only Google review with text is about a call that never got a reply: missed calls have nowhere to go.",
+  "market": "AU",
+  "company": {
+    "name": "Kunze Carpentry",
+    "trade": "Carpentry and construction",
+    "city": "Illawarra, NSW",
+    "serviceArea": [
+      "Albion Park",
+      "Illawarra",
+      "Surrounding areas"
+    ],
+    "phone": "0401 624 304"
+  },
+  "logo": {
+    "initials": "K",
+    "tagline": "Carpentry & Construction · Illawarra",
+    "svg": "/assets/logos/kunze-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#c2461a",
+    "dark": "#20303c",
+    "accent": "#f5895a"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Kunze Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Local carpentry & construction · Illawarra",
+    "headline": "Carpentry and renovations across the Illawarra.",
+    "subhead": "Doors, decks, extensions, bathrooms and fix-outs from a local Albion Park crew that works with you from start to finish. Tell us about the job and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Locally run",
+      "Framing to fix-out",
+      "Free quotes"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Doors / opening up walls",
+      "Deck, awning or carport",
+      "Renovation or bathroom",
+      "Extension or framing",
+      "Handyman job"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Kunze Carpentry assistant. Got a door, deck, reno or extension in mind? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Working closely with you, start to finish.",
+    "body": "Kunze Carpentry is a locally run construction business servicing the Illawarra and surrounding areas. From a new front door to a full extension, the crew brings a broad range of skills and high quality work at competitive prices.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Doors, decks, bathrooms and renos."
+      },
+      {
+        "title": "Owner builders",
+        "body": "Project management and fix-outs."
+      },
+      {
+        "title": "Bigger builds",
+        "body": "Framing, extensions and cladding."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Finding a chippy who calls back shouldn't be this hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You leave a message and never hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that grows once walls come out."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tradies who start, then disappear."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and dust left for you."
+      }
+    ],
+    "bridge": "You need one local crew that answers, prices it clearly and sees it through."
+  },
+  "solutions": {
+    "headline": "From doors to full extensions.",
+    "services": [
+      {
+        "title": "Doors & opening up walls",
+        "body": "Entry, internal, bifold and cavity slider doors, and walls removed to open up living areas.",
+        "photo": "door"
+      },
+      {
+        "title": "Renovations & bathrooms",
+        "body": "Internal renovations, complete bathrooms, flooring, patching and plastering.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Decks, awnings & extensions",
+        "body": "Decks, awnings, carports, framing, cladding and extensions.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0401 624 304."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price before we start."
+      },
+      {
+        "title": "The build",
+        "body": "Working closely with you throughout."
+      },
+      {
+        "title": "Handover",
+        "body": "Checked with you, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Illawarra calls Kunze.",
+    "themes": [
+      {
+        "title": "Local",
+        "body": "Based in Albion Park."
+      },
+      {
+        "title": "Broad skills",
+        "body": "Framing, fix-out, roofing and more."
+      },
+      {
+        "title": "Competitive",
+        "body": "Quality work at sharp prices."
+      },
+      {
+        "title": "Hands-on",
+        "body": "Close contact from start to finish."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "The Illawarra and surrounding areas, from our base in Albion Park."
+    },
+    {
+      "q": "What kind of jobs do you take on?",
+      "a": "Doors and openings, renovations, complete bathrooms, flooring, decks, awnings, carports, retaining walls, cladding, framing, extensions, concrete forming, windows, roofing and handyman jobs."
+    },
+    {
+      "q": "Do you work with owner builders?",
+      "a": "Yes. Project management for owner builders, plus new home fix-outs."
+    },
+    {
+      "q": "Are quotes free?",
+      "a": "Yes. Send your details with the form or give us a call to set up your free quote."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the Kunze team, you get a text and email confirmation, and we follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
