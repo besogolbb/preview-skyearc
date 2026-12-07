@@ -1,0 +1,208 @@
+{
+  "_sources": {
+    "website": "https://rsos.com.au/ (WordPress, checked 2026-12-07). Home (updated 2023): 'Phillip Island and the Bass Coast's Premier Landscape and Construction service'; 'locally owned and operated business, based in Cowes, Phillip Island. Servicing all areas of the Bass Coast (including Wonthaggi, San Remo, Ventnor, Woolamai, Inverloch, Leongatha and beyond), Lawrence and his team have more than 50 years of experience across all aspects of landscaping, maintenance, and construction project management.' 'RSOS is fully insured ... all employees hold the necessary Occupational Health and Safety certifications and relevant qualifications.' Footer still says 'Perth Australia', gallery lists Perth suburbs, construction page says 'Landscaping in Perth' (2015 copy). Contact: 0438 340 383, lawrence@rsos.com.au. Services: /decking/ (supply and install all types and sizes of decking, guidance on which decking suits the house and landscape), /construction/ (hard landscaping: paving, brick blockwork, feature stonework, concrete/exposed aggregate, timber decking/pergolas, driveways/pathways, timberworks, water features, limestone walls; soft landscaping: waterwise reticulation, garden lighting, planting, lawn installation, mulching, waste removal), /design/ (on-site consultation with the director, second visit for photos/measurements/levels, draft concept plan, changes before final construction plan), /project-management/ (manage the end-to-end process: bookings, daily management of other trades, through to billing). Only enquiry path: a basic name/email/subject/message form on /contact-us/. No 'free quote' wording published.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Rock Solid Outdoor Solutions, category Landscaper, pin in the Bass Coast area of Victoria (-38.485, 145.464), phone +61 438 340 383 (matches website), 5.0 from 2 reviews. Review by Kimberley Brown (5 stars, 3 years ago) used verbatim; the other review has no text.",
+    "brand": "From their own logo and site CSS on rsos.com.au: lime/leaf green (#a0ce4e, #54770f) and sandstone tan lettering with dark brown outlines. Primary #54770f (site's dark green), dark #2b2218 (logo outline brown), accent #d4bc94 (logo sandstone)."
+  },
+  "gap": "The site's only enquiry path is a bare contact form on a separate page, there is no quote button anywhere up top, and it still says 'Perth Australia' in the footer and on old service pages although the business is now based in Cowes on Phillip Island, so Bass Coast locals can't tell they're in the right place.",
+  "market": "AU",
+  "company": {
+    "name": "Rock Solid Outdoor Solutions",
+    "trade": "Decking, landscaping and outdoor construction",
+    "city": "Phillip Island, VIC",
+    "serviceArea": [
+      "Cowes",
+      "Phillip Island",
+      "San Remo",
+      "Wonthaggi",
+      "Inverloch",
+      "Leongatha",
+      "Bass Coast"
+    ],
+    "phone": "0438 340 383",
+    "credential": "Fully insured"
+  },
+  "logo": {
+    "initials": "RS",
+    "tagline": "Outdoor Solutions · Phillip Island",
+    "svg": "/assets/logos/rock-solid-outdoor-solutions.svg"
+  },
+  "brand": {
+    "primary": "#54770f",
+    "dark": "#2b2218",
+    "accent": "#d4bc94"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Rock Solid",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Rock+Solid+Outdoor+Solutions/@-38.4850678,145.4637609,10z/data=!4m8!3m7!1s0x6ad5ed7af51651bd:0x1da45d8bfb610f5c!8m2!3d-38.4850678!4d145.463761!9m1!1b1!16s%2Fg%2F11s1xhttkh"
+  },
+  "hero": {
+    "eyebrow": "Decking & landscaping · Phillip Island",
+    "headline": "Decks and outdoor living built for Phillip Island.",
+    "subhead": "Timber decking, paving, stonework and full landscape builds from a locally owned crew based in Cowes. Tell us about your backyard and Lawrence will get back to you with a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Based in Cowes",
+      "Fully insured",
+      "Design to handover"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Timber deck or pergola",
+      "Paving, walls or stonework",
+      "Garden, lawn or reticulation",
+      "Full landscape design & build",
+      "Maintenance"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Rock Solid Outdoor Solutions assistant. Thinking about a new deck, paving or a full backyard makeover? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Your outdoor area is another room of the house.",
+    "body": "Rock Solid Outdoor Solutions is locally owned and operated, based in Cowes and servicing all of the Bass Coast. Lawrence and his team have more than 50 years of experience across landscaping, maintenance and construction project management.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Decks, paving and new gardens."
+      },
+      {
+        "title": "Full backyard builds",
+        "body": "Designed, then every trade managed."
+      },
+      {
+        "title": "Commercial sites",
+        "body": "Landscaping and regular maintenance."
+      }
+    ],
+    "closing": "Call 0438 340 383 or send a few details to get started."
+  },
+  "problems": {
+    "headline": "A backyard project shouldn't turn into a second job.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send an enquiry and hear nothing."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No clear plan, so the price keeps moving."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Juggling trades that never line up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Spoil and offcuts left in the yard."
+      }
+    ],
+    "bridge": "You need one local team that plans it properly, manages the trades and sees it through."
+  },
+  "solutions": {
+    "headline": "From the first sketch to the last plank.",
+    "services": [
+      {
+        "title": "Timber decking & pergolas",
+        "body": "All types and sizes of decking supplied and installed, with advice on which timber suits your house and landscape.",
+        "photo": "deck"
+      },
+      {
+        "title": "Paving, walls & hard landscaping",
+        "body": "Paving, brick blockwork, feature stonework, exposed aggregate, driveways, pathways, limestone walls and water features.",
+        "photo": "driveway"
+      },
+      {
+        "title": "Design & project management",
+        "body": "On-site consultation with the director, a concept plan you can change, and the whole build managed for you.",
+        "photo": "pergola"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Plan. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "On-site consult",
+        "body": "Walk the yard with the director."
+      },
+      {
+        "title": "Concept plan",
+        "body": "Measured up and drawn for you to tweak."
+      },
+      {
+        "title": "The build",
+        "body": "Trades booked and managed for you."
+      },
+      {
+        "title": "Handover",
+        "body": "A finished space ready to use."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Bass Coast calls Rock Solid.",
+    "themes": [
+      {
+        "title": "Local",
+        "body": "Based in Cowes, working right across the Bass Coast."
+      },
+      {
+        "title": "Experienced",
+        "body": "More than 50 years across the team."
+      },
+      {
+        "title": "Fully insured",
+        "body": "OH&S certified, qualified staff."
+      },
+      {
+        "title": "One point of contact",
+        "body": "Design, trades and billing managed for you."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kimberley Brown",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Absolutely recommend. Great team of staff and very professional. We have used Rock Solid for all sorts of landscaping and regular garden maintenance jobs both commercially and domestically, and we continually get compliments of how wonderful our properties look, thanks to their attention to detail and consistency."
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready to use your backyard properly?",
+    "body": "Send a few details and photos of the space, or pick a time to talk it through. You'll have a clear quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "All of the Bass Coast from our base in Cowes, including Phillip Island, San Remo, Ventnor, Woolamai, Wonthaggi, Inverloch, Leongatha and beyond."
+    },
+    {
+      "q": "What decking do you install?",
+      "a": "All types and sizes. We'll walk you through which decking suits your house and landscape before you decide."
+    },
+    {
+      "q": "Can you design the whole backyard?",
+      "a": "Yes. It starts with an on-site consultation with the director, then a second visit to measure up for a concept plan you can change before the final construction plan is agreed."
+    },
+    {
+      "q": "Do you manage the other trades?",
+      "a": "Yes. Our project management service handles bookings, the daily management of other trades and billing, so you're not juggling it all yourself."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Lawrence and the team, you get a text and email confirmation, and we follow up to arrange a site visit and quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
