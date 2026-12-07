@@ -1,0 +1,214 @@
+{
+  "_sources": {
+    "website": "https://binsguttercleaning.com.au/Roof-repair-repointing.html and the homepage (checked 2026-12-07): not responding. User's Chrome shows an error page; curl to https and http times out after 20 s (DNS resolves to 43.250.142.33). No Wayback Machine snapshots for either URL (availability API empty, /web/ lookups 404). Business name 'Bin's Professional Roof Repair & Gutter Cleaning' and the roof repair & repointing page taken from the outreach sheet row.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): Bin's Gutter Cleaning and Solar Panels Bird Proofing, category Gutter cleaning service, 5.0 from 112 reviews, phone +61 406 565 650, website binsguttercleaning.com.au, service-area business pinned in Melbourne's west (no street address). Hours Mon-Fri 7am-6pm, Sat-Sun 9am-5pm. Topic chips: solar panel cleaning 21, before and after photos 10, tile replacement 7, roof repair 5, pigeon nest removal 5, solar panel bird proofing 4, bird mesh installation 3, skylight cleaning 3, site cleanliness 2. Reviews mention gutter cleaning and downpipe flushing, cracked/broken tile replacement, a leak fixed, and one says 'he can help with roof repairs, pointing, and other maintenance'. Reviews used verbatim: G (5 months ago), JoJo and Bailey (8 months ago), Luckshan D (10 months ago).",
+    "brand": "No brand online (site down). Sampled from their listing cover photo (worker in orange hi-vis on dark solar panels): hi-vis orange deepened to #bd4a12 for white text, panel slate darkened to #18202a, lighter orange #ef7a3c as accent. Sampled from their listing photo, not an official brand; confirm with the owner."
+  },
+  "gap": "The website binsguttercleaning.com.au doesn't load at all, so 112 five-star Google reviews point people to a dead link with no way to request a quote except phoning.",
+  "market": "AU",
+  "company": {
+    "name": "Bin's Professional Roof Repair & Gutter Cleaning",
+    "trade": "Roof repair, gutter cleaning and solar bird proofing",
+    "city": "Melbourne, VIC",
+    "serviceArea": [
+      "Melbourne",
+      "Victoria"
+    ],
+    "phone": "0406 565 650"
+  },
+  "logo": {
+    "initials": "B",
+    "tagline": "Roof Repair & Gutters · Melbourne",
+    "svg": "/assets/logos/bins-professional-roof-repair-gutter-cleaning.svg"
+  },
+  "brand": {
+    "primary": "#bd4a12",
+    "dark": "#18202a",
+    "accent": "#ef7a3c"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Bin's",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 112,
+    "profileUrl": "https://www.google.com/maps/place/Bin%27s+Gutter+Cleaning+and+Solar+Panels+Bird+Proofing/@-37.8683009,144.8882292,10z/data=!4m8!3m7!1s0x6e40efd5246842e1:0xa821c1cae62c6015!8m2!3d-37.868301!4d144.8882292!9m1!1b1!16s%2Fg%2F11xf5mpbwr"
+  },
+  "hero": {
+    "eyebrow": "Roof repairs, gutters & bird proofing · Melbourne",
+    "headline": "Roof repairs and gutter cleaning across Melbourne.",
+    "subhead": "Cracked tiles replaced, pointing, gutters cleaned and downpipes flushed, plus bird proofing and cleaning for your solar panels. Tell us what's going on up there and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Roof & gutters in one visit",
+      "Before & after photos",
+      "Open 7 days"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Roof repair or pointing",
+      "Cracked or broken tiles",
+      "Gutter cleaning",
+      "Solar panel bird proofing",
+      "Solar panel cleaning"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Bin's Professional Roof Repair & Gutter Cleaning assistant. Cracked tiles, blocked gutters or pigeons under the solar panels? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "One crew for the whole roof.",
+    "body": "Bin and his crew look after Melbourne roofs from the gutters up: cleaning gutters and flushing downpipes, replacing cracked tiles, pointing and repairs, and keeping birds out from under solar panels. Customers often get before and after photos of the work.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Tiles, leaks, gutters and pointing."
+      },
+      {
+        "title": "Solar owners",
+        "body": "Bird proofing and panel cleaning."
+      },
+      {
+        "title": "Two-storey homes",
+        "body": "The roofs you'd rather not climb."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Roof jobs shouldn't turn into a waiting game.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ring around and nobody calls back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A gutter clean that grows on the day."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Weeks of waiting while it keeps leaking."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Leaves and broken tile left on the lawn."
+      }
+    ],
+    "bridge": "You need one local crew that turns up on time, fixes what it finds and shows you the photos."
+  },
+  "solutions": {
+    "headline": "From the gutters to the ridge.",
+    "services": [
+      {
+        "title": "Roof repairs & pointing",
+        "body": "Cracked and broken tiles replaced, pointing, leaks tracked down and fixed.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Gutter cleaning",
+        "body": "Gutters cleaned out and downpipes flushed so the water runs where it should.",
+        "photo": "tilemoss"
+      },
+      {
+        "title": "Solar panel bird proofing",
+        "body": "Pigeon nests removed, bird mesh fitted around the panels, and the panels washed.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0406 565 650."
+      },
+      {
+        "title": "Quote",
+        "body": "A clear price before we start."
+      },
+      {
+        "title": "The job",
+        "body": "Gutters, tiles and panels sorted."
+      },
+      {
+        "title": "Photos",
+        "body": "Before and after shots of the work."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Melbourne calls Bin.",
+    "themes": [
+      {
+        "title": "Rated 5.0",
+        "body": "From 112 Google reviews."
+      },
+      {
+        "title": "All in one",
+        "body": "Gutters, tiles and solar panels."
+      },
+      {
+        "title": "Shows the work",
+        "body": "Before and after photos of the job."
+      },
+      {
+        "title": "Open 7 days",
+        "body": "Weekdays 7 to 6, weekends 9 to 5."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "G",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Bin and his crew were fantastic. Great communication from start to finish; very professional and friendly. Workmanship was top notch, managing to fix all bird related issues on our roof(and even the leak!) with almost invisible bird netting. Gutters were thoroughly cleaned and they ensured all drainage pipes were working as intended. Pricing was very fair and great value considering all the work that was done. Highly recommended and endorsed."
+    },
+    {
+      "author": "JoJo and Bailey",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "Binay was fantastic. He turned up on time, cleaned the gutters and flushed the downpipes properly, and even took the extra step of replacing some damaged tiles for us. We really appreciate the care he put into the job. Highly recommended."
+    },
+    {
+      "author": "Luckshan D",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Bin and his brother did our bird proofing this morning and we’re really happy with the result. They were punctual, professional, and the work was done to a high standard. They even washed our solar panels and repaired a few cracked roof tiles for free. The price was also very fair. Highly recommend."
+    }
+  ],
+  "finalCta": {
+    "headline": "Something up on the roof?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Homes across Melbourne. Send your suburb with the form and we'll confirm."
+    },
+    {
+      "q": "What hours do you work?",
+      "a": "Monday to Friday 7am to 6pm, and Saturday and Sunday 9am to 5pm."
+    },
+    {
+      "q": "Can you fix tiles while you're cleaning the gutters?",
+      "a": "Yes. Cracked or broken tiles, pointing and other roof repairs can be done on the same visit, and you'll see before and after photos."
+    },
+    {
+      "q": "How do you stop pigeons nesting under solar panels?",
+      "a": "We remove the nests and debris, fit bird mesh around the panels and can wash the panels while we're up there."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Bin, you get a text and email confirmation, and we follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
