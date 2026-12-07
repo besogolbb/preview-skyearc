@@ -1,0 +1,214 @@
+{
+  "_sources": {
+    "website": "https://qualityroofingofga.wixsite.com/qualityroofing (Wix free site, checked 2026-12-07): 'Quality Roofing & Repairs Of Georgia, 770-489-5887, 12841 Veteran Memorial Hwy, Douglasville, GA 30134.' 'a leading and reputable Roofing Company serving the Atlanta area. We take a comprehensive approach to project management, providing our clients with a wide range of services to cover their needs. Contact us today to learn more about what we can offer you and to receive your free estimate.' Email Qualityroofingofga@gmail.com. The only form on the site is a 'Come work with us' job application; there is no quote form. 'Meet the Owner' shows a magazine feature: 'When Melissa Shoffner opened Quality Roofing of GA, her goal was clear: build a woman-owned company rooted in experience, integrity, and faith'; family-owned, Melissa's sister and daughter work in the office; residential and commercial roofing; ad panel: 'Licensed, insured, and family-run', 'Over 25 years of expertise, commercial and residential experience'. Gallery shows shingle and metal roofs.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'Quality Roofing of Georgia', roofing contractor, +1 770-489-5887, website qualityroofingofga.wixsite.com. 5.0 from 4 reviews. Reviews used verbatim: Laura S, Clay Leathers, Mrs. Sandy Michaud (all 8 months ago).",
+    "brand": "Taken from their logo: blue house mark (#1d67cd, deepened to #1d5fbf) with orange chevrons (#f39c2a as accent), and the site's dark slate #0f181f as dark."
+  },
+  "gap": "The free Wix site has no quote form at all (the only form is a job application) and no call-to-action over the hero photo, so homeowners have to find the phone number or email in the footer.",
+  "market": "US",
+  "company": {
+    "name": "Quality Roofing & Repairs of Georgia",
+    "trade": "Roofing and repairs",
+    "city": "Douglasville, GA",
+    "serviceArea": [
+      "Douglasville",
+      "Atlanta area"
+    ],
+    "phone": "770-489-5887"
+  },
+  "logo": {
+    "initials": "Q",
+    "tagline": "Roofing & Repairs · Douglasville, GA",
+    "svg": "/assets/logos/quality-roofing-and-repairs-of-georgia-llc.svg"
+  },
+  "brand": {
+    "primary": "#1d5fbf",
+    "dark": "#0f181f",
+    "accent": "#f39c2a"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Quality Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 4,
+    "profileUrl": "https://www.google.com/maps/place/Quality+Roofing+of+Georgia/@33.7434736,-84.6923296,12z/data=!4m6!3m5!1s0x88f5270dc11bea3d:0xe70e5cc9d8b3090d!8m2!3d33.7434736!4d-84.6923296!16s%2Fg%2F11z20v_lrj?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family-run roofing · Douglasville & Atlanta",
+    "headline": "Roofing and repairs you can trust in Douglasville.",
+    "subhead": "A woman-owned, family-run roofing company serving the Atlanta area, for homes and businesses. Tell us what your roof needs and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Woman-owned & family-run",
+      "Licensed & insured",
+      "Residential & commercial"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Roof replacement",
+      "Siding, soffits or water damage",
+      "Inspection",
+      "Commercial roofing"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Quality Roofing & Repairs of Georgia assistant. Got a leak, storm damage or a roof that's due for replacing? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Faith, family and roofs built to last.",
+    "body": "Melissa Shoffner built Quality Roofing of GA as a woman-owned company rooted in experience, integrity and faith. Her sister and daughter run the office, so you talk to people who care about the outcome, not a revolving door of reps.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, replacements and storm damage."
+      },
+      {
+        "title": "Landlords & brokers",
+        "body": "Roofs and repairs across rentals."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial and metal roofing."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "After a storm, everyone's a roofer.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Crews that vanish after storm season."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Estimates that change mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Jobs dragged out for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and debris left behind."
+      }
+    ],
+    "bridge": "You need a local family company that's still here next year, prices it fairly and cleans up."
+  },
+  "solutions": {
+    "headline": "Roofs and repairs across the Atlanta area.",
+    "services": [
+      {
+        "title": "Roof replacement",
+        "body": "New shingle and metal roofs for homes and commercial buildings.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Roof repairs",
+        "body": "Leaks, storm damage and worn areas found and fixed properly.",
+        "photo": "framing"
+      },
+      {
+        "title": "Repairs & renovations",
+        "body": "Siding, soffits, water damage and interior work, right through to finished basements.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 770-489-5887."
+      },
+      {
+        "title": "Free estimate",
+        "body": "We look at the roof and explain what we find."
+      },
+      {
+        "title": "The job",
+        "body": "Installed carefully, no shortcuts."
+      },
+      {
+        "title": "Clean up",
+        "body": "Checked with you, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Atlanta families call Quality.",
+    "themes": [
+      {
+        "title": "Family-run",
+        "body": "Melissa, her sister and her daughter."
+      },
+      {
+        "title": "Experienced",
+        "body": "Over 25 years of expertise."
+      },
+      {
+        "title": "Licensed & insured",
+        "body": "Residential and commercial."
+      },
+      {
+        "title": "Here to stay",
+        "body": "Built on word of mouth and repeat customers."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Laura S",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "As a property managing Broker, I have worked with the Quality team for over 20 years. They've assisted me and my clients with everything from roof repairs and installations to complete renovations. My clients are happy! And I am too because Quality has done great work at reasonable prices, with attention to detail. They are highly recommended!"
+    },
+    {
+      "author": "Clay Leathers",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "Thank you to James and Quality Roofing of Georgia for the job you did finishing our basement.  The work quality was great, the workers were professional, and they cleaned up all of the construction mess.  The job was completed on time and on budget.  Thank you Clay and Valerie Leathers"
+    },
+    {
+      "author": "Mrs. Sandy Michaud",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "James of Quality Roofing recently repaired a roof on a rental property.  His team did great work, including repairing siding, soffits and water damage.  Would highly recommend!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a leak or storm damage?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Douglasville and serve homes and businesses across the Atlanta area."
+    },
+    {
+      "q": "Are your estimates free?",
+      "a": "Yes. Call, email or use the form and we'll give you a free estimate."
+    },
+    {
+      "q": "Do you do commercial roofing?",
+      "a": "Yes. We handle residential and commercial roofing, including metal roofs."
+    },
+    {
+      "q": "Can you fix the damage around the roof too?",
+      "a": "Yes. Our team repairs siding, soffits and water damage, and takes on interior repairs and renovations."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes, we're licensed and insured. Ask and we'll send the details with your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
