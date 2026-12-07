@@ -1,0 +1,201 @@
+{
+  "_sources": {
+    "website": "https://spiveyterry64.wixsite.com/spivey (Wix free site, checked 2026-12-07): 'A to Z Handyman Services, Wilmington, NC. No Job To Small. FREE ESTIMATES. Owner-Terry Spivey. Contact-910-386-6414. Facebook www.facebook.com/terry.spivey.351. E-Mail SpiveyTerry64@gmail.com.' Services: deck repair, plumbing services, gutter cleaning, yard cleanup, furniture assembly, painting, door installation, drywall repair and installation, fan installation and repair, drain cleaning, cabinet refacing, home security system and repair, curtain hanging, driveway pressure washing, 'Among Other Repair Tasks. To much to list give me a call with what you have in mind'. One page of text on a jellyfish background; no form.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'A to Z Handyman Services', handyman, +1 910-470-1010, pin north of Wilmington (34.386, -77.684), opens 7 AM, 5.0 from 1 review. The review (Stephen Mincey, 4 days ago) names Terry, confirming it's the same business. The listing phone differs from the site's 910-386-6414; the page uses the listing number (newer). Confirm with Terry.",
+    "brand": "Taken from their site: red title text (deepened to #c8382f), the yellow 'FREE ESTIMATES' (#f4b43c as accent) and the deep blue background (#0e2a3a as dark). Not an official brand; confirm with the owner."
+  },
+  "gap": "The website is a single free Wix page of coloured text over a jellyfish background with a phone number and email, and no form, so homeowners have to call during the day or write an email to get an estimate.",
+  "market": "US",
+  "company": {
+    "name": "A to Z Handyman Services",
+    "trade": "Handyman and home repairs",
+    "city": "Wilmington, NC",
+    "serviceArea": [
+      "Wilmington"
+    ],
+    "phone": "910-470-1010"
+  },
+  "logo": {
+    "initials": "AZ",
+    "tagline": "Handyman Services · Wilmington, NC",
+    "svg": "/assets/logos/a-to-z-handyman-services.svg"
+  },
+  "brand": {
+    "primary": "#c8382f",
+    "dark": "#0e2a3a",
+    "accent": "#f4b43c"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "A to Z Handyman",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 1,
+    "profileUrl": "https://www.google.com/maps/place/A+to+Z+Handyman+Services/@34.38563,-77.6843395,15z/data=!4m6!3m5!1s0x8c47576d0dc672e1:0x16adc6d6a652ae60!8m2!3d34.38563!4d-77.6843395!16s%2Fg%2F11p2rd4bdr?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Handyman & home repairs · Wilmington",
+    "headline": "No job too small for your Wilmington home.",
+    "subhead": "Terry Spivey handles the repairs, installs and odd jobs on your list, from a sticking door to a worn-out deck. Tell us what needs doing and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Owner does the work",
+      "No job too small",
+      "Free estimates"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repairs & installs",
+      "Deck or exterior",
+      "Painting or cabinets",
+      "Plumbing or drains",
+      "A list of odd jobs"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the A to Z Handyman Services assistant. Got a repair, an install or a list of odd jobs? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "One handyman for the whole list.",
+    "body": "A to Z Handyman Services is Terry Spivey's business, and Terry is the one who shows up. From hanging curtains and assembling furniture to repairing drywall and decks, there's no job too small.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, installs and upkeep."
+      },
+      {
+        "title": "Busy families",
+        "body": "The odd-job list, done in one visit."
+      },
+      {
+        "title": "Landlords",
+        "body": "Fixes between tenants."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "Small jobs pile up fast.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Nobody wants the small jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "No idea what it'll cost."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Booked, then nobody turns up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and offcuts left behind."
+      }
+    ],
+    "bridge": "You need one local handyman who takes the small jobs, shows up and does them right."
+  },
+  "solutions": {
+    "headline": "From A to Z around the house.",
+    "services": [
+      {
+        "title": "Repairs & installs",
+        "body": "Doors, drywall, ceiling fans, curtains, furniture assembly and home security systems.",
+        "photo": "door"
+      },
+      {
+        "title": "Decks & exterior",
+        "body": "Deck repair, gutter cleaning, yard cleanup and driveway pressure washing.",
+        "photo": "deck"
+      },
+      {
+        "title": "Painting & cabinets",
+        "body": "Interior painting, cabinet refacing, plumbing fixes and drain cleaning.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Estimate. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 910-470-1010."
+      },
+      {
+        "title": "Free estimate",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The job",
+        "body": "Terry does the work, start to finish."
+      },
+      {
+        "title": "Clean up",
+        "body": "Checked with you, left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Wilmington calls Terry.",
+    "themes": [
+      {
+        "title": "No job too small",
+        "body": "The little fixes other trades skip."
+      },
+      {
+        "title": "One call",
+        "body": "Repairs, installs and outdoor work."
+      },
+      {
+        "title": "Owner on site",
+        "body": "You deal with Terry directly."
+      },
+      {
+        "title": "Careful work",
+        "body": "Finished properly, down to the caulking."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Stephen Mincey",
+      "rating": 5,
+      "date": "4 days ago",
+      "text": "Very pleased with the shower door install.\nBonus points for the great caulking job. Also Thanjs for adjusting the sliding glass door.\nI highly recommend Terry.\nThanks again for a great job!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a list of jobs that need doing?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Wilmington, NC and work on homes around the area. Send your address and we'll confirm."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job is too small, from hanging curtains and assembling furniture to fixing a door."
+    },
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. Tell us what you need and you'll get a free estimate before any work is booked."
+    },
+    {
+      "q": "Can you do several jobs in one visit?",
+      "a": "Yes. Send the whole list and we'll price it together and plan the visit around it."
+    },
+    {
+      "q": "What if my job isn't on your list?",
+      "a": "There's too much to list. Call or send a message with what you have in mind and Terry will let you know."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
