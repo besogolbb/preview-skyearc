@@ -1,0 +1,213 @@
+{
+  "_sources": {
+    "website": "https://www.tkjdcontracting.com/ (Wix, '©2021 by TKJD Contracting', checked 2026-12-07): 'Pride in Detail', 'We have been operating in Hampton Roads since 2012 ... We specialize in high quality decks, fences, and other outdoor structures. We also offer helical pile installation services. We are licensed and insured', 'We provide 3d Renderings to show clients what their project will look like when completed', 'TKJD Contracting installs helical piles in-house as an efficient alternative to concrete footings', 'Owners Travis Klink and Joshua Donald joined forces in 2012'. Contact: tkjd.contracting@gmail.com, 757-777-7055, Virginia Beach. 'WOLF PROS' page (Wolf decking). Contact section at the bottom: 'Have a project in mind? Give us a call or email today' with a minimal form.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): TKJD Contracting, 5.0 from 22 reviews, phone +1 757-777-7055. Topic chips: craftsmanship 9, attention to detail 6, design and detail 5, stairs 4, deck replacement 4, screen porch 3, polite crew 3, quality materials 3. Reviews by spiegelma, Meredith Cramer and Eric Zerneke copied verbatim (5 stars, full text).",
+    "brand": "Taken from their Wix site: charcoal #202021, blue #2b5672 and teal #059cb4 / #2cddf9. Teal deepened to #08788c for white text; #2cddf9 accent on charcoal."
+  },
+  "gap": "The page is mostly an Instagram feed, and the only way to start a project is a bare contact box at the very bottom ('give us a call or email'), with no way to say what you want built or send a photo.",
+  "market": "US",
+  "company": {
+    "name": "TKJD Contracting",
+    "trade": "Decks, fences and outdoor structures",
+    "city": "Hampton Roads, VA",
+    "serviceArea": [
+      "Virginia Beach",
+      "Hampton Roads"
+    ],
+    "phone": "757-777-7055",
+    "credential": "Licensed and insured"
+  },
+  "logo": {
+    "initials": "TK",
+    "tagline": "Decks & Outdoor Structures · Hampton Roads",
+    "svg": "/assets/logos/tkjd-contracting.svg"
+  },
+  "brand": {
+    "primary": "#08788c",
+    "dark": "#202021",
+    "accent": "#2cddf9"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "TKJD Contracting",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 22,
+    "profileUrl": "https://www.google.com/maps/place/TKJD+Contracting/@36.8160294,-76.3298189,9z/data=!4m8!3m7!1s0x4a850728f5f0e399:0xc59a2f9087ad4024!8m2!3d36.8160294!4d-76.3298189!9m1!1b1!16s%2Fg%2F11q4bcvcv9"
+  },
+  "hero": {
+    "eyebrow": "Pride in detail · Since 2012",
+    "headline": "Custom decks and outdoor structures in Hampton Roads.",
+    "subhead": "Decks, porches, fences and outdoor structures, designed in 3D before a board is cut and built on helical piles installed in-house. Tell Travis and Josh about your project and get a quote.",
+    "trustLine": [
+      "Licensed & insured",
+      "3D design renderings",
+      "Helical piles in-house"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New deck",
+      "Deck replacement",
+      "Porch / screen porch",
+      "Fence",
+      "Helical piles only"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the TKJD Contracting assistant. Thinking about a new deck, a porch or a fence? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Render to reality.",
+    "body": "Owners Travis Klink and Joshua Donald joined forces in 2012 and have been building across Hampton Roads ever since. TKJD designs and builds decks, fences and outdoor structures, shows you a 3D rendering first, and installs helical piles in-house instead of waiting on concrete footings.",
+    "cards": [
+      {
+        "title": "Deck owners",
+        "body": "Replacements and multi-level rebuilds."
+      },
+      {
+        "title": "Porch & yard",
+        "body": "Porches, stairs, fences and structures."
+      },
+      {
+        "title": "Tricky sites",
+        "body": "Helical piles where access is limited."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A deck is a big investment. It should feel like one.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Builders who never come back with a number."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Footings and extras added after the start."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Crews who disappear when it rains."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Gaps, wobbly rails and rushed stairs."
+      }
+    ],
+    "bridge": "You need a crew that designs it with you, shows up every day and sweats the details."
+  },
+  "solutions": {
+    "headline": "Decks, fences and outdoor structures.",
+    "services": [
+      {
+        "title": "Decks & porches",
+        "body": "New decks, deck replacements, porches and stairs, built with quality materials.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fences & outdoor structures",
+        "body": "Fences and outdoor structures designed around your yard.",
+        "photo": "fence"
+      },
+      {
+        "title": "3D design & helical piles",
+        "body": "A 3D rendering before you commit, and helical piles installed in-house instead of concrete footings.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Render. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell us the idea",
+        "body": "Use the form or call 757-777-7055."
+      },
+      {
+        "title": "3D rendering",
+        "body": "See the finished project before it's built."
+      },
+      {
+        "title": "The build",
+        "body": "Travis, Josh and the crew on site daily."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Every detail checked with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Hampton Roads calls TKJD.",
+    "themes": [
+      {
+        "title": "Craftsmanship",
+        "body": "The top theme in their Google reviews."
+      },
+      {
+        "title": "Design first",
+        "body": "3D renderings for every project."
+      },
+      {
+        "title": "Faster footings",
+        "body": "Helical piles, no concrete curing time."
+      },
+      {
+        "title": "Rated",
+        "body": "5.0 on Google from 22 reviews."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "spiegelma",
+      "rating": 5,
+      "date": "6 months ago",
+      "text": "We would hire TKJD again without question. Our new deck exceeded expectations, from our first design meeting to completion the professionalism, craftsmanship and attention to detail was remarkable. The team was a pleasure to work with, no detail was too small, no request unanswered. A great experience from start to finish."
+    },
+    {
+      "author": "Meredith Cramer",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Travis and Josh built our porch from the ground up. It has exceeded our expectations to say the least. We gave Josh a lot of creative control and are so glad we did! The porch is beautifully designed, spacious, and made of the highest quality materials.  In addition, all the workers were timely, considerate, diligent, and reliable. What’s more - they were all so friendly! Even neighbors commented on how pleasant the workers were. I can never say enough about TKJD and the incredible work they do. Thank you!!!"
+    },
+    {
+      "author": "Eric Zerneke",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "We hired Travis and Josh @TKJD for a BIG job. Three level deck with complete demolition and new build with a very large first floor deck raised partially over the water’s edge. We could not be happier with the quality of the workmanship, the communications, the professionalism, and the experienced advice and guidance. The team was there every day until the job was completed, even in inclement weather. They’re great to work with and a local business very much worth supporting. We highly recommend TKJD and would gladly use their services again."
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a deck or porch in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a clear quote, and a 3D rendering, before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What do you build?",
+      "a": "High quality decks, porches, stairs, fences and other outdoor structures, plus helical pile installation."
+    },
+    {
+      "q": "What is a helical pile?",
+      "a": "A steel pile screwed into the ground as an alternative to concrete footings: no curing time, no formwork, little mess, and it can be installed year-round in tight spaces."
+    },
+    {
+      "q": "Can I see the design before you build?",
+      "a": "Yes. TKJD provides 3D renderings so you can see what the project will look like when it's finished."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. TKJD Contracting is licensed and insured."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Virginia Beach and the Hampton Roads area."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
