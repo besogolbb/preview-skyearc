@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "website": "https://www.nickshandyman.com.au/ (Squarespace, checked 2026-12-07): hero is a block of 'Why hire us?' text with a small 'Request quote' button. 'We're a professional family business established in the Sutherland Shire, and we specialise in a vast range of handyman services, plus economical renovations and make overs.' 'reliable, honest, punctual, efficient, fully insured'. 'Contact us for a FREE quote.' 'No call out fees.' 'We don't add extra fees on materials.' 'Personal friendly service with old school business values.' Meta: 'based in the Sutherland Shire and serving St George and Inner Western Sydney'. FAQ: hours 8am to 5pm, weekends on request; areas 'All over Sydney'; 'hourly rates and fixed pricing'; 'Over 20 years of renovation experience'; 'we like to take the jobs nobody else wants'; 'Our quotes are free'; 'turn up on time, complete the work to your satisfaction, and clean up after ourselves'. Services list: decking (construction, composite, sealing & finishing), balustrading, handrails, stairs, doors (installation, replacement, repairs, frames), architraves, skirting, custom furniture and built-ins, kitchen renovations, flat pack kitchens, benchtops, splashbacks, bathroom and vanity installation, tiling and regrouting, fencing & gates, timber retaining walls, window & door repairs, lock repairs, basic plastering, odd jobs. Contact: 0455 363 020, nickshandyman66@gmail.com. Logo reads 'EST. 2010' (not used in copy).",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): Nick's Handyman Services, Sutherland Shire, 5.0 from 31 reviews, phone +61 455 363 020, website nickshandyman.com.au. Topic chips: workmanship 9, friendliness 8, deck work 6, punctuality 5, fair pricing 3, cleanliness 3. Reviews used verbatim: Rosanne Costin (a month ago), Ash F (2 years ago), Peter Robinson (3 years ago).",
+    "brand": "Taken from their site and logo: logo red #e8302a (deepened to #cf2f28 for white text), button orange-red #ec5c39 as accent, site charcoal #202020 as dark."
+  },
+  "gap": "The homepage hero is a wall of 'Why hire us?' text with one small 'Request quote' button and no quote form above the fold, so a 5.0-rated handyman relies on visitors scrolling or ringing during 8 to 5.",
+  "market": "AU",
+  "company": {
+    "name": "Nicks Handyman Services",
+    "trade": "Handyman, carpentry and decking",
+    "city": "Sutherland Shire, NSW",
+    "serviceArea": [
+      "Sutherland Shire",
+      "St George",
+      "Inner West Sydney"
+    ],
+    "phone": "0455 363 020"
+  },
+  "logo": {
+    "initials": "N",
+    "tagline": "Handyman & Carpentry · Sutherland Shire",
+    "svg": "/assets/logos/nicks-handyman-services.svg"
+  },
+  "brand": {
+    "primary": "#cf2f28",
+    "dark": "#202020",
+    "accent": "#ec5c39"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Nicks Handyman",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 31,
+    "profileUrl": "https://www.google.com/maps/place/Nick%27s+Handyman+Services,+Sutherland+Shire/@-34.0091585,151.077091,11z/data=!4m8!3m7!1s0x6b12c708d1ff0481:0x1c443e5323a0bc!8m2!3d-34.0091585!4d151.077091!9m1!1b1!16s%2Fg%2F11kprft4sl"
+  },
+  "hero": {
+    "eyebrow": "Family handyman & carpentry · Sutherland Shire",
+    "headline": "Decks, carpentry and odd jobs across the Sutherland Shire.",
+    "subhead": "A family business established in the Shire, taking on the jobs nobody else wants, from a rotted gate to a full deck rebuild. Tell us what needs doing and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Family business",
+      "Fully insured",
+      "No call-out fees"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck build or repair",
+      "Doors, stairs or handrails",
+      "Kitchen or bathroom makeover",
+      "Fence or gate",
+      "Odd jobs & repairs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Nicks Handyman Services assistant. Got a deck, door or list of odd jobs that needs sorting? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Old school service, done properly.",
+    "body": "Nicks Handyman Services is a family business established in the Sutherland Shire, serving St George and the Inner West too. With over 20 years of renovation experience, Nick works with you, gives straight advice and delivers practical, cost effective results.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Decks, doors and odd jobs."
+      },
+      {
+        "title": "Makeovers",
+        "body": "Kitchens, bathrooms and tiling."
+      },
+      {
+        "title": "Landlords",
+        "body": "Repairs across your properties."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Getting small jobs done shouldn't be this hard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody wants the small jobs."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Call-out fees and marked-up materials."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Tradies who never turn up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and dust left behind."
+      }
+    ],
+    "bridge": "You need one local handyman who turns up on time, prices it clearly and cleans up after."
+  },
+  "solutions": {
+    "headline": "From odd jobs to full deck rebuilds.",
+    "services": [
+      {
+        "title": "Decking",
+        "body": "New decks, composite decking, rebuilds, repairs, sealing and finishing.",
+        "photo": "deck"
+      },
+      {
+        "title": "Doors & carpentry",
+        "body": "Door installation and repairs, stairs, handrails, balustrading, architraves and custom built-ins.",
+        "photo": "door"
+      },
+      {
+        "title": "Kitchen & bathroom makeovers",
+        "body": "Economical renovations, flat pack kitchens, benchtops, splashbacks, vanities and tiling.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0455 363 020."
+      },
+      {
+        "title": "Free quote",
+        "body": "Hourly or fixed price, your choice."
+      },
+      {
+        "title": "The job",
+        "body": "On time, done to a professional standard."
+      },
+      {
+        "title": "Clean up",
+        "body": "Checked with you, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Shire calls Nick.",
+    "themes": [
+      {
+        "title": "Experienced",
+        "body": "Over 20 years in renovations."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "Materials at cost, no call-out fee."
+      },
+      {
+        "title": "Punctual",
+        "body": "Turns up when he says he will."
+      },
+      {
+        "title": "Workmanship",
+        "body": "The top theme in his Google reviews."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Rosanne Costin",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Nick is amazing!  He responded to my online quote request sent on a Friday afternoon on Friday night, inspected on Saturday morning and completed the job by Monday afternoon.  He was extremely low-cost and very kind helping my 94-year old father.  Highly recommended."
+    },
+    {
+      "author": "Ash F",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Nick ripped out and rebuilt our back deck. His carpentry  skills were fantastic and the workmanship was top notch.  I would highly recommend  Nick if you’re looking to redo or build a deck!"
+    },
+    {
+      "author": "Peter Robinson",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Nick replaced a gate that had rotted after only a few years. He did a great job and very quickly after I accepted his quote. His quote was the best of three I obtained. Nick always kept in contact. He always did what he said he would do and at the time he said he would do it. I would certainly recommend Nick for any home maintenance jobs."
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a job that needs doing?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in the Sutherland Shire and also work across St George and the Inner West of Sydney."
+    },
+    {
+      "q": "What hours do you work?",
+      "a": "Standard hours are 8am to 5pm, Monday to Friday. Weekends are available on request."
+    },
+    {
+      "q": "How do you price a job?",
+      "a": "Hourly rates or a fixed price, depending on the job and what suits you. Quotes are free, there's no call-out fee, and materials are passed on at cost."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. Odd jobs are our speciality, from lock and window repairs to hanging mirrors, along with the jobs nobody else wants."
+    },
+    {
+      "q": "How do I pay?",
+      "a": "We don't accept cheques and don't have card or EFTPOS facilities, so ask about payment options when you get your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
