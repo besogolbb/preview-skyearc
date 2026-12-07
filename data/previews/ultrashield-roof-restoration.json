@@ -1,0 +1,215 @@
+{
+  "_sources": {
+    "facebook": "https://www.facebook.com/UltrashieldRoofRestoration/ (user's Chrome, checked 2026-12-07): 'Ultrashield Roof Restoration Pty Ltd specialists in roof restoration. Our four coat system is the be…' (intro cut off), 26 Birkenhead Cr, Forest Lake, Brisbane QLD 4078, link ultrashieldroofrestoration.com.au, '86% recommend (5 reviews)'. A 2020 post describes it as 'a family business'. Profile photo shows a royal-blue ute wrap with an orange logo.",
+    "website": "ultrashieldroofrestoration.com.au (checked 2026-12-07) now shows an unrelated roofing advice blog ('Expert advice on roof maintenance and repair', blog posts, no phone, no form), so the business effectively has no working website.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'Ultrashield Roof Restoration', roofing contractor, 26 Birkenhead Cres, Forest Lake QLD 4078, +61 404 951 745, website facebook.com. 4.1 from 9 reviews. Reviews used verbatim: Tom Vowell (11 months ago), Michelle Frawley (a year ago), Carolyn Butchard (6 years ago). Note: the newest review (edited a month ago) is a detailed 1-star complaint about ceiling repair work.",
+    "brand": "Taken from their ute wrap in the Facebook profile photo: royal blue #1f4fa8 (primary), deep navy #0f1e3d (dark) and logo orange #f28c28 (accent). Not an official brand file; confirm with the owner."
+  },
+  "gap": "The domain on their Facebook page now shows an unrelated roofing blog with no phone or form, and the Google listing links to Facebook, so Brisbane homeowners with a leak have no website to send job details through.",
+  "market": "AU",
+  "company": {
+    "name": "Ultrashield Roof Restoration",
+    "trade": "Roof restoration and repairs",
+    "city": "Forest Lake, QLD",
+    "serviceArea": [
+      "Forest Lake",
+      "Brisbane"
+    ],
+    "phone": "0404 951 745"
+  },
+  "logo": {
+    "initials": "U",
+    "tagline": "Roof Restoration · Brisbane",
+    "svg": "/assets/logos/ultrashield-roof-restoration.svg"
+  },
+  "brand": {
+    "primary": "#1f4fa8",
+    "dark": "#0f1e3d",
+    "accent": "#f28c28"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Ultrashield",
+  "google": {
+    "rating": 4.1,
+    "reviewCount": 9,
+    "profileUrl": "https://www.google.com/maps/place/Ultrashield+Roof+Restoration/@-27.6320179,152.9545434,17z/data=!4m6!3m5!1s0x6b9144705588fb5f:0x4a0d72f0b73df872!8m2!3d-27.6320179!4d152.9545434!16s%2Fg%2F12lkcwb51?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family roof restoration · Brisbane",
+    "headline": "Roof restorations that last in Forest Lake.",
+    "subhead": "A family business restoring and repairing Brisbane roofs with a four-coat system, plus fast help when a leak turns up. Tell us about your roof and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Family business",
+      "Four-coat system",
+      "Restoration specialists"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Restoration",
+      "Repaint",
+      "Inspection",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Ultrashield Roof Restoration assistant. Got a leak, or a tired roof that needs restoring? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Roof restoration specialists, family run.",
+    "body": "Ultrashield Roof Restoration is a family business based in Forest Lake. Dan and the team restore, repaint and repair roofs across Brisbane, explain what the roof actually needs and don't oversell.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Faded, tired roofs brought back."
+      },
+      {
+        "title": "Leaks after rain",
+        "body": "Fast repairs when it counts."
+      },
+      {
+        "title": "Before selling",
+        "body": "A roof that looks brand new."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A leaking roof can't wait.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Every roofer booked out after rain."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Upsold on work you don't need."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Waiting days while it keeps leaking."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Overspray and debris left behind."
+      }
+    ],
+    "bridge": "You need a local roofer who turns up when promised, explains what's needed and does it properly."
+  },
+  "solutions": {
+    "headline": "Restore, repaint, repair.",
+    "services": [
+      {
+        "title": "Roof restoration",
+        "body": "Full restorations with a four-coat system to bring a tired roof back.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Leak repairs",
+        "body": "Leaks found and fixed fast, with straight advice on what the roof needs.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Roof repainting",
+        "body": "Cleaning and repainting that keeps the roof looking new for years.",
+        "photo": "tilemoss"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Restore. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0404 951 745."
+      },
+      {
+        "title": "Your quote",
+        "body": "What the roof needs, nothing more."
+      },
+      {
+        "title": "The job",
+        "body": "Updates as the work goes along."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "Checked with you, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Brisbane calls Ultrashield.",
+    "themes": [
+      {
+        "title": "Family business",
+        "body": "Based in Forest Lake."
+      },
+      {
+        "title": "No overselling",
+        "body": "Straight advice on what's needed."
+      },
+      {
+        "title": "Fast response",
+        "body": "Out quickly when a leak turns up."
+      },
+      {
+        "title": "Lasting results",
+        "body": "Restorations that still look new."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Tom Vowell",
+      "rating": 5,
+      "date": "11 months ago",
+      "text": "Dan was super helpful with a roof repair. Came around quickly and was reliable and turned up when he said he would.\n\nDid a fantastic job and communicated well through the whole thing, keeping me upto speed with any updates as we went along.\n\nHighly recommended will be using Dan for all future roofing works."
+    },
+    {
+      "author": "Michelle Frawley",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Daniel was awesome. With all the rain we've had lately we sprung a leak. I contacted a few Roof guys but all were not available. Daniel saw my post on the 4074 Community, reached out and came first thing in the morning. He has a wealth of knowledge, didn't oversell and overall a very friendly guy. I highly recommend him. Thanks"
+    },
+    {
+      "author": "Carolyn Butchard",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "They restored and repainted my roof about 7 years ago and it still looks brand new. Their service and communication is second to none. I highly recommend Daniel and his team"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a leak or a tired roof?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Forest Lake and work on roofs across Brisbane. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "What is a four-coat restoration?",
+      "a": "It's our restoration system: the roof is prepared and coated in layers rather than a single quick spray. We'll explain each step with your quote."
+    },
+    {
+      "q": "Can you come quickly for a leak?",
+      "a": "Call or send photos and we'll get out as soon as we can, often first thing the next morning."
+    },
+    {
+      "q": "Do I need a full restoration or just a repair?",
+      "a": "We'll inspect it and tell you straight. If a repair will do the job, that's what we'll quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
