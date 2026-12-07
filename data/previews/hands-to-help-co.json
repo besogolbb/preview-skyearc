@@ -1,0 +1,214 @@
+{
+  "_sources": {
+    "website": "https://dot.cards/hands2helpco (digital business card, checked 2026-12-07; the business's only website): 'Dann Hickman, HANDS 2 HELP CO LLC, Lead Carpenter/CEO, Richmond, VA'. Tags: carpentry, construction, general contractor, home remodel. Call +1 (804) 803-2838, email hands2helpco@gmail.com, Facebook, Instagram, TikTok links. Logo black on yellow. No services page, no form.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'Hands To Help Co LLC', contractor, +1 804-803-2838, website dot.cards, attributes 'Identifies as Black-owned' and 'LGBTQ+ friendly'. 5.0 from 46 reviews. Services named in reviews: closet doors, flooring, dishwasher install, bathroom door, deck stairs, deck repair, front porch and back deck stairs, handrails, railing posts, balusters, deck and gazebo. Reviews used verbatim: claire ruble (a month ago), Virginia Coley (5 months ago), Alan Simpson (a year ago).",
+    "brand": "Taken from their logo on the dot.cards page: yellow #f2c230 (primary, with dark ink since white fails on yellow) and near-black #1b1b1f as dark."
+  },
+  "gap": "The only website is a dot.cards digital business card with links to call, email and socials: no services, no photos of work and no quote form, despite 46 five-star Google reviews.",
+  "market": "US",
+  "company": {
+    "name": "Hands To Help Co",
+    "trade": "Carpentry, decks and home repairs",
+    "city": "Richmond, VA",
+    "serviceArea": [
+      "Richmond"
+    ],
+    "phone": "804-803-2838"
+  },
+  "logo": {
+    "initials": "H",
+    "tagline": "Carpentry & Repairs · Richmond, VA",
+    "svg": "/assets/logos/hands-to-help-co.svg"
+  },
+  "brand": {
+    "primary": "#f2c230",
+    "dark": "#1b1b1f",
+    "accent": "#f2c230",
+    "primaryInk": "#0b1626"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Hands To Help",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 46,
+    "profileUrl": "https://www.google.com/maps/place/Hands+To+Help+Co+LLC/data=!4m6!3m5!1s0x8696ecbb984b2b5:0xa09cba029edcc7d4!8m2!3d46.423669!4d-129.9427086!16s%2Fg%2F11kr5652rd?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Carpentry & home repairs · Richmond",
+    "headline": "Decks, doors and repairs done right in Richmond.",
+    "subhead": "Lead carpenter Dann Hickman rebuilds tired decks and stairs, hangs doors and works through your repair list, with clear communication from start to finish. Tell us what needs doing and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "5.0 from 46 Google reviews",
+      "Owner-led carpentry",
+      "Black-owned"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck or porch",
+      "Stairs or railings",
+      "Doors or flooring",
+      "Installs & repairs",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Hands To Help Co assistant. Got a deck, door or repair that needs doing? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "A carpenter with a heart for people.",
+    "body": "Hands To Help Co is led by Dann Hickman, lead carpenter and owner. Homeowners across Richmond call Dann for decks, stairs, doors and the repairs that pile up, and keep calling back for the next job.",
+    "cards": [
+      {
+        "title": "First-time buyers",
+        "body": "Doors, floors and installs."
+      },
+      {
+        "title": "Older homes",
+        "body": "Crumbling decks and porches rebuilt."
+      },
+      {
+        "title": "Homeowners on a budget",
+        "body": "Your idea, built at a fair price."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Good carpenters are hard to pin down.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting weeks to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Big-box install prices."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "No word on when they'll arrive."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Wobbly rails and rushed stairs."
+      }
+    ],
+    "bridge": "You need one carpenter who shows up when promised, prices it fairly and builds it right."
+  },
+  "solutions": {
+    "headline": "From deck stairs to closet doors.",
+    "services": [
+      {
+        "title": "Decks & porches",
+        "body": "Deck repairs and rebuilds, stairs, handrails, railing posts, balusters and gazebos.",
+        "photo": "deck"
+      },
+      {
+        "title": "Doors & flooring",
+        "body": "Interior and closet doors, bathroom doors and flooring repairs.",
+        "photo": "door"
+      },
+      {
+        "title": "Installs & remodeling",
+        "body": "Appliance installs like dishwashers, plus home remodeling and general repairs.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 804-803-2838."
+      },
+      {
+        "title": "Your quote",
+        "body": "A fair price for the work."
+      },
+      {
+        "title": "The job",
+        "body": "Texts when Dann's on the way."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "Checked with you, done right."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Richmond calls Dann.",
+    "themes": [
+      {
+        "title": "46 five-star reviews",
+        "body": "A 5.0 rating on Google."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "Often below other quotes, reviewers say."
+      },
+      {
+        "title": "Clear communication",
+        "body": "You always know when to expect Dann."
+      },
+      {
+        "title": "Fast, careful work",
+        "body": "Quick turnaround without cutting corners."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "claire ruble",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "I’m a first-time homebuyer and Hands2Help did all of the work I needed! They installed closet doors, fixed flooring, installed my dishwasher after it was delivered. All for a very reasonable price! Dann is very professional and I will absolutely be reaching out again if I ever need anything!!"
+    },
+    {
+      "author": "Virginia Coley",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Hands to Help did an AMAZING job with replacing my bathroom door. Dann (the owner) was incredibly kind and knowledgeable, and only charged me about half of what Lowes was going to charge me. He definitely has a heart for his work and for people. Do not hesitate to call Hands to Help for any home renovation needs. You won't regret it!"
+    },
+    {
+      "author": "Alan Simpson",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "We couldn’t be happier with Dann’s work on our aging front porch and back deck. He replaced the stairs and handrails on both, installed a new railing post, and added balusters to bring everything up to code. His communication was excellent from start to finish, and he completed the project incredibly quickly without sacrificing quality. On top of that, he was considerably more affordable than other carpenters we contacted for quotes. He deserves every one of his 5-star ratings!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a deck, door or repair in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Richmond, VA and work on homes around the area. Send your address and we'll confirm."
+    },
+    {
+      "q": "What kind of jobs do you take on?",
+      "a": "Carpentry and home repairs: decks, porches, stairs and railings, doors, flooring, appliance installs and remodeling."
+    },
+    {
+      "q": "Can you bring an old deck up to code?",
+      "a": "Yes. We replace worn stairs, handrails and posts and add balusters where they're needed."
+    },
+    {
+      "q": "I'm on a budget. Can you work with that?",
+      "a": "Tell us your idea and your budget, and we'll talk through what's possible before you get a quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
