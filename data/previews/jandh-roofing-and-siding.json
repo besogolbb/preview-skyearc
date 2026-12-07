@@ -1,0 +1,214 @@
+{
+  "_sources": {
+    "website": "https://www.roofingandsidingjh.com/ (Google Sites, checked 2026-12-07): 'We know roofing and siding. Serving Southern Ohio.' 'Call or email for a free quote.' 937-695-6057, roofingandsidingjh@gmail.com, Winchester, Ohio 45697, facebook.com/roofingandrepairs. Team page: 'Justin and Heather Shelton are the team that makes up J&H Roofing and Siding.' 'J&H started in 2019 when Justin left a small Cincinnati based roofing company to start his own business with his wife Heather.' 'Family owned and operated. Insured. Competitive pricing. Roofing. Siding. And more.' 'Call today for a free estimate!' Our Work page: 'Installation of siding over an existing deteriorated wood garage.' No form anywhere on the site.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): listed as 'J&H roofing and repairs', roofing contractor, 20046 OH-136, Winchester, OH 45697, +1 937-695-6057, open 24 hours, website roofingandsidingjh.com. 5.0 from 4 reviews; topic chip 'quality work 2'. Reviews used verbatim: Ainsley Camp (a year ago), Melody Stewart (2 years ago), Melinda Palmer (2 years ago).",
+    "brand": "Taken from their site: the red rule and red 'Contact Us' button (#e55355, deepened to #c4363a for white text, lightened to #ef7476 as accent) over the slate-grey shingle header (#292f35 as dark)."
+  },
+  "gap": "The website is three Google Sites pages with a phone number, an email address and a 'Contact Us' button, and no quote form anywhere, so a homeowner with a leak has to ring or write an email from scratch.",
+  "market": "US",
+  "company": {
+    "name": "J&H Roofing and Siding",
+    "trade": "Roofing and siding",
+    "city": "Winchester, OH",
+    "serviceArea": [
+      "Winchester",
+      "Southern Ohio"
+    ],
+    "phone": "937-695-6057"
+  },
+  "logo": {
+    "initials": "JH",
+    "tagline": "Roofing & Siding · Southern Ohio",
+    "svg": "/assets/logos/jandh-roofing-and-siding.svg"
+  },
+  "brand": {
+    "primary": "#c4363a",
+    "dark": "#292f35",
+    "accent": "#ef7476"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "J&H Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 4,
+    "profileUrl": "https://www.google.com/maps/place/J%26H+roofing+and+repairs/@38.9530186,-83.6519887,17z/data=!3m1!4b1!4m6!3m5!1s0x884133067af6f0b1:0xd987b96f541512e0!8m2!3d38.9530186!4d-83.6519887!16s%2Fg%2F11qmn2sjmw?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Family-owned roofing & siding · Southern Ohio",
+    "headline": "Roofing and siding done right in Winchester.",
+    "subhead": "Justin and Heather Shelton have run J&H since 2019, keeping Southern Ohio homes dry with honest advice and competitive pricing. Tell us what's going on with your roof or siding and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Family owned & operated",
+      "Insured",
+      "Competitive pricing"
+    ],
+    "photo": "siding"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak repair",
+      "Roof replacement",
+      "Siding",
+      "Inspection",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the J&H Roofing and Siding assistant. Got a leak, a worn-out roof or siding that needs replacing? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "A husband-and-wife crew that treats your home like theirs.",
+    "body": "Justin left a small Cincinnati roofing company in 2019 to start J&H with his wife Heather. A father of two, he knows how much it matters to keep your home a dry, safe place for your family, and he gives you straight options instead of a sales pitch.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Leaks, repairs and full replacements."
+      },
+      {
+        "title": "Older homes",
+        "body": "Rotten sheeting found and fixed properly."
+      },
+      {
+        "title": "Garages & outbuildings",
+        "body": "New siding over tired wood."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A roof problem is stressful enough.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Waiting days to hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Big-company quotes that don't add up."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Tarps left on for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local crew that tells you what they find, prices it fairly and cleans up after."
+  },
+  "solutions": {
+    "headline": "Roofs and siding for Southern Ohio homes.",
+    "services": [
+      {
+        "title": "Roof replacement",
+        "body": "Tear-off and new roof, with any rotten sheeting replaced before it goes back on.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Leak repairs",
+        "body": "Small leaks found and fixed, with honest options when there's more damage underneath.",
+        "photo": "framing"
+      },
+      {
+        "title": "Siding",
+        "body": "New siding for homes and garages, including over deteriorated wood.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 937-695-6057."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Justin looks it over and gives you options."
+      },
+      {
+        "title": "The job",
+        "body": "Done by the J&H crew, start to finish."
+      },
+      {
+        "title": "Clean up",
+        "body": "Checked with you, yard left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why neighbors call Justin.",
+    "themes": [
+      {
+        "title": "Family owned",
+        "body": "Justin and Heather, not a call center."
+      },
+      {
+        "title": "Straight answers",
+        "body": "Options and an honest opinion when you ask."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "Competitive prices on big and small jobs."
+      },
+      {
+        "title": "Quality work",
+        "body": "The top theme in their Google reviews."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Ainsley Camp",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Justin did an incredible job on our roof last year. We knew we had some small leaks, but when Justin took the shingles off, it revealed a beast. 80% of our sheeting was completely rotten, as well as our landing in front of the upstairs windows. Justin was a true professional and gave us options, and shared his opinion when we asked. I cannot imagine what a big company would have charged us for our roof replacement, but Justin was fair and helped us when we were in a tough spot. It was a HUGE job for a 2-man operation, but he delivered. I recommend J & H to everyone needing a roof replacement or repair. If you want someone who is going to do a great job and not try to bamboozle  you, call Justin!"
+    },
+    {
+      "author": "Melody Stewart",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "They did ours a couple of years ago and did an excellent job! I would recommend them to anyone very polite and cleans up very well."
+    },
+    {
+      "author": "Melinda Palmer",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Great quality work. I highly recommend their services"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a leak or a roof that's had its day?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Winchester, Ohio and serve homeowners across Southern Ohio. Not sure if you're in range? Send your address and we'll let you know."
+    },
+    {
+      "q": "Are your estimates free?",
+      "a": "Yes. Call, email or use the form and we'll look at the job and give you a free estimate."
+    },
+    {
+      "q": "What if you find more damage once the old roof is off?",
+      "a": "We'll show you what we found, explain your options and give you our honest opinion before going further."
+    },
+    {
+      "q": "Do you do siding as well as roofing?",
+      "a": "Yes. We install siding on homes and garages, including over existing deteriorated wood."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes, J&H is insured. Ask and we'll send the details with your estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
