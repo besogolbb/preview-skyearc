@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "website": "https://www.landrconstruction.net/ (Wix, checked 2026-12-07). Home: 'Built by Us. Trusted by You.' 'expert craftsmanship, dependable service, and custom construction solutions across Maryland. From full home builds to decks, roofing, concrete, and everything in between.' 'Licensed & Insured – MHIC #158210.' 'Locally owned and operated on Maryland's Eastern Shore.' Roofing block: 'Free Estimates', 'We can replace your roof in just 1 day', 'Serving Chestertown & the Eastern Shore', 'Call Now: 443-480-3778'. The hero's only action is a 'Contact Us' button; forms exist only on the Services and Contact pages. Services page: roofing (repairs & full replacements; shingle, metal & flat), concrete & flatwork (driveways, walkways, patios, slabs, sidewalks, steps, foundations), decks & patios (Trex & pressure-treated; railings, stairs, framing), fire pits & outdoor projects (custom firepits, outdoor kitchens & seating, hardscape), carpentry & general construction (framing, windows & doors, trim), new builds & additions (home additions; sheds, garages, full homes; permits, planning & execution). About: founded by two friends who grew up together on Maryland's Eastern Shore, Travis Larrimore (custom carpentry) and Paul Roberts (masonry and concrete); 'Free estimates and honest pricing'. Contact: Paul Roberts 443-480-3778, Travis Larrimore 443-480-3862, Landrconstruction2525@gmail.com, facebook.com/LandRConstruction2525. The site's 'beat any written roofing quote, guaranteed' offer is deliberately not repeated (no guarantees in preview copy).",
+    "listing": "Google Maps searched in the user's Chrome on 2026-12-07 ('L&R Construction Chestertown MD', 'L & R Construction 443-480-3778', 'L and R Construction roofing Chestertown Maryland'): no listing for this business; results were other L&R firms in VA, FL, DE, MO and NC. The site shows three testimonials, but they aren't Google reviews, so realReviews is empty and google is null.",
+    "brand": "Taken from their site header and logo: midnight navy #090526 as dark, cyan #23b1da as accent, cyan deepened to #1679a3 as primary for white button text."
+  },
+  "gap": "The homepage hero has a single 'Contact Us' button and no form; the quote forms are on the inner Services and Contact pages, and the business has no Google Business Profile, so Eastern Shore homeowners searching Maps don't find them at all.",
+  "market": "US",
+  "company": {
+    "name": "L&R Construction",
+    "trade": "Roofing, concrete, decks and construction",
+    "city": "Chestertown, MD",
+    "serviceArea": [
+      "Chestertown",
+      "Maryland's Eastern Shore"
+    ],
+    "phone": "443-480-3778",
+    "credential": "Licensed & insured, MHIC #158210"
+  },
+  "logo": {
+    "initials": "LR",
+    "tagline": "Construction · Eastern Shore, MD",
+    "svg": "/assets/logos/landr-construction.svg"
+  },
+  "brand": {
+    "primary": "#1679a3",
+    "dark": "#090526",
+    "accent": "#23b1da"
+  },
+  "assetFolder": "builders",
+  "assistantName": "L&R Construction",
+  "google": null,
+  "hero": {
+    "eyebrow": "Roofing, concrete & decks · Eastern Shore",
+    "headline": "Roofs, decks and concrete built right in Chestertown.",
+    "subhead": "Two Eastern Shore friends, one a carpenter and one a mason, building everything from new roofs and patios to full additions. Tell us about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "MHIC #158210",
+      "Licensed & insured",
+      "Locally owned"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Roofing",
+      "Concrete or patio",
+      "Deck or porch",
+      "Firepit or outdoor space",
+      "Addition or new build"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the L&R Construction assistant. Planning a new roof, a deck, a patio or an addition? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Carpentry and masonry under one roof.",
+    "body": "L&R was founded by Travis Larrimore and Paul Roberts, two friends who grew up together on Maryland's Eastern Shore. Travis brings years of custom carpentry, Paul specializes in masonry and concrete, and both stay hands-on with every project.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Roofs, decks, patios and repairs."
+      },
+      {
+        "title": "Growing families",
+        "body": "Additions, garages and sheds."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial roofing and concrete."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "One project shouldn't need five contractors.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow estimates",
+        "body": "Chasing crews who never call back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Numbers that grow once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Roofs and patios left half done."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Debris left across the yard."
+      }
+    ],
+    "bridge": "You need one local crew that handles the carpentry and the concrete, prices it honestly and finishes clean."
+  },
+  "solutions": {
+    "headline": "From a new roof to a full addition.",
+    "services": [
+      {
+        "title": "Roofing",
+        "body": "Repairs and full replacements in shingle, metal and flat roofing, often done in a single day.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Concrete & flatwork",
+        "body": "Driveways, patios, walkways, steps, slabs and stamped concrete.",
+        "photo": "driveway"
+      },
+      {
+        "title": "Decks & outdoor spaces",
+        "body": "Trex and pressure-treated decks, porches, pergolas, firepits and seating areas.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Plan. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 443-480-3778."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Honest pricing and a clear plan."
+      },
+      {
+        "title": "The build",
+        "body": "Travis and Paul on site, hands-on."
+      },
+      {
+        "title": "Walkthrough",
+        "body": "Checked with you, site left clean."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Eastern Shore calls L&R.",
+    "themes": [
+      {
+        "title": "Two trades, one crew",
+        "body": "Carpentry and masonry expertise together."
+      },
+      {
+        "title": "Licensed & insured",
+        "body": "Maryland MHIC #158210."
+      },
+      {
+        "title": "Local roots",
+        "body": "Founders who grew up on the Shore."
+      },
+      {
+        "title": "Honest pricing",
+        "body": "Free estimates, no corners cut."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a project on the Eastern Shore?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based around Chestertown and work across Maryland's Eastern Shore, for homeowners and businesses."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. L&R Construction is licensed and insured in Maryland, MHIC #158210."
+    },
+    {
+      "q": "How long does a roof replacement take?",
+      "a": "Many roof replacements are done in a single day. We'll give you a realistic timeline with your estimate."
+    },
+    {
+      "q": "Already have a written roofing quote?",
+      "a": "Send it over with your request. We'll look at the scope and give you our own price and recommendation."
+    },
+    {
+      "q": "Do you handle permits for additions?",
+      "a": "Yes. For additions, garages and new builds we take care of permits, planning and every stage of construction."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
