@@ -1,0 +1,217 @@
+{
+  "_sources": {
+    "website": "https://satterwhiteroofingcompany.com/ (checked 2026-12-07): 'family-owned company with over 55 years of combined experience serving the Pensacola Bay area', 'We offer free estimates on all residential and commercial roofing work', 'Available 24 Hours ... emergency repairs across the Pensacola Bay area', '(850) 332-8901', '3641 Menendez Dr Pensacola, FL 32503', areas: Milton, Gulf Breeze, Navarre, Pace; BBB Accredited Business A+ badge linking to bbb.org. Residential page: roof replacements, new roof construction, leak and repair services, preventative maintenance, roof inspections, Hurricane Preparedness Program, shingle and tile roofing; also Metal and Flat roof service pages. No quote form anywhere on the home page.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Satterwhite Roofing Company, LLC, 5.0 from 36 reviews, roofing contractor, 3641 Menendez Dr. Topic chips: decking 3, clean job site 2, locally owned 2, thorough job 2. Reviews by Carol Van Dresar, Barbara Thompson and KATE COX copied verbatim (5 stars, full text).",
+    "brand": "Taken from their site CSS and logo: crimson #d52349 and near-black #252122. Crimson deepened to #c81f43 for white text, lightened to #ec6a88 as accent on dark."
+  },
+  "gap": "There's no quote form on the site: the home page ends in a 'We Would Love to Hear From You' block with just an address, email and phone number, so after-hours storm leads have to call or email.",
+  "market": "US",
+  "company": {
+    "name": "Satterwhite Roofing Company, LLC",
+    "trade": "Residential and commercial roofing",
+    "city": "Pensacola, FL",
+    "serviceArea": [
+      "Pensacola",
+      "Milton",
+      "Gulf Breeze",
+      "Navarre",
+      "Pace"
+    ],
+    "phone": "(850) 332-8901"
+  },
+  "logo": {
+    "initials": "S",
+    "tagline": "Roofing · Pensacola",
+    "svg": "/assets/logos/satterwhite-roofing-company-llc.svg"
+  },
+  "brand": {
+    "primary": "#c81f43",
+    "dark": "#252122",
+    "accent": "#ec6a88"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "Satterwhite Roofing",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 36,
+    "profileUrl": "https://www.google.com/maps/place/Satterwhite+Roofing+Company,+LLC/@30.4520577,-87.2041689,17z/data=!4m8!3m7!1s0x2535753f0ec19a19:0xf259e92f5d014c3b!8m2!3d30.4520577!4d-87.2041689!9m1!1b1!16s%2Fg%2F11k5873_td"
+  },
+  "hero": {
+    "eyebrow": "Family-owned · 55+ years combined experience",
+    "headline": "Roof repairs and replacements in Pensacola.",
+    "subhead": "Family-owned roofers serving the Pensacola Bay area, with 24-hour emergency repairs when storms hit. Tell us about your roof and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Family-owned & local",
+      "24-hour emergency repairs",
+      "Free estimates"
+    ],
+    "photo": "rooftiles"
+  },
+  "quoteField": {
+    "label": "Roof need",
+    "options": [
+      "Leak / storm repair",
+      "Roof replacement",
+      "New roof",
+      "Inspection",
+      "Commercial / flat roof"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Satterwhite Roofing assistant. Got a leak, storm damage or a roof that's due for replacement? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Your trusted roofing experts in Pensacola.",
+    "body": "Satterwhite Roofing is a family-owned company with over 55 years of combined experience serving the Pensacola Bay area. From roof repairs and replacements to full installations, every residential and commercial project is handled with precision and care.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, replacements and new roofs."
+      },
+      {
+        "title": "After a storm",
+        "body": "Emergency repairs, day or night."
+      },
+      {
+        "title": "Businesses",
+        "body": "Commercial, flat and metal roofing."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "A leaking roof can't wait for a callback.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Roofers who never call back after a storm."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Rotten decking found and added mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A tarp on the roof for weeks."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Nails and shingles left in the yard."
+      }
+    ],
+    "bridge": "You need a local crew that answers, explains everything and cleans up properly."
+  },
+  "solutions": {
+    "headline": "Replacements, repairs and storm prep.",
+    "services": [
+      {
+        "title": "Roof replacements & new roofs",
+        "body": "Shingle, tile and metal roofs, from seamless replacements to new construction.",
+        "photo": "rooftiles"
+      },
+      {
+        "title": "Leak & storm repairs",
+        "body": "Swift leak and storm repairs, with 24-hour emergency response.",
+        "photo": "brokentiles"
+      },
+      {
+        "title": "Inspections & hurricane prep",
+        "body": "Inspections, preventative maintenance and a Hurricane Preparedness Program.",
+        "photo": "roofing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Inspect. Roof. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call (850) 332-8901."
+      },
+      {
+        "title": "Free estimate",
+        "body": "Everything explained before you decide."
+      },
+      {
+        "title": "The roof",
+        "body": "Scheduled, communicated and done right."
+      },
+      {
+        "title": "Clean-up",
+        "body": "The site left tidy when we finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Bay area calls Satterwhite.",
+    "themes": [
+      {
+        "title": "Family-owned",
+        "body": "Locally owned, 55+ years combined."
+      },
+      {
+        "title": "Always on",
+        "body": "Available 24 hours for emergencies."
+      },
+      {
+        "title": "Rated",
+        "body": "5.0 on Google from 36 reviews."
+      },
+      {
+        "title": "Accredited",
+        "body": "BBB Accredited Business."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Carol Van Dresar",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "I wholeheartedly recommend Satterwhite Roofing for residential roofing needs. As a locally owned company, they demonstrate dedication to service and employ an exceptional team, delivering outstanding results. Our comprehensive roofing project, which required stripping the roof deck and and replacing the plywood was handled with expertise. The transformation was truly remarkable. We extend our gratitude to Satterwhite Roofing for their exceptional work."
+    },
+    {
+      "author": "Barbara Thompson",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "Satterwhite Roofing was a pleasure to work with answering all my questions about product and scheduling concerns.  Our roof is beautiful and completed on schedule!  We are completely satisfied with Satterwhite Roofing & will be recommending them to our family & friends!!!"
+    },
+    {
+      "author": "KATE COX",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Satterwhite Roofing performed such excellent work over 20 years ago, there was no question in choosing Satterwhite Roofing to replace our roof again.  The Satterwhites responded quickly and our roof was completed soon after making the call, and upon completion the employees did a very good job cleaning up the worksite."
+    }
+  ],
+  "finalCta": {
+    "headline": "Worried about your roof?",
+    "body": "Send a few details and photos, or pick a time for an inspection. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Do you handle emergency repairs?",
+      "a": "Yes. The team is available 24 hours for storm damage, leaks and other emergency repairs across the Pensacola Bay area."
+    },
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. Satterwhite Roofing offers free estimates on all residential and commercial roofing work."
+    },
+    {
+      "q": "What types of roofs do you work on?",
+      "a": "Shingle, tile, metal and flat roofs, for homes and businesses, from repairs to full replacements and new construction."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Pensacola, Milton, Gulf Breeze, Navarre, Pace and the wider Pensacola Bay area."
+    },
+    {
+      "q": "Can you help me get ready for hurricane season?",
+      "a": "Yes. The Hurricane Preparedness Program, inspections and preventative maintenance help get your roof ready for extreme weather."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
