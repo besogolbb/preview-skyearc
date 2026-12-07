@@ -1,0 +1,216 @@
+{
+  "_sources": {
+    "website": "https://hammerchisel.com.au/ (Telstra site builder, checked 2026-12-07). Title 'High-Quality Carpentry Services in Brisbane and Redlands'. Hero: 'Premium Timber Decks & Outdoor Living Builders. We design and build large-scale outdoor living spaces, including custom timber decks, insulated patio roofs, and structural upgrades for homeowners across Hervey Bay and the Fraser Coast region.' No button or form in the hero. Services: custom decks, insulated patio roofs ('designed for comfort in Queensland conditions'), carports & covered structures; repairs & maintenance ('Full deck rebuilds and restorations'), sliding, stacking & bi-fold doors, renovations & structural changes. Why us: built right the first time, 'Licenced, Insured & Compliant', 'We turn up when we say we will', clean organised site. Two service cards still show template placeholder text ('Describe some quality or feature of the company…'). The Contact Us and Decking pages return 404. Footer: 'Hervey Bay, Queensland 4163', 'QBCC: 15 324 327 | ABN: 62 656 930 700'.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'Hammer & Chisel Carpentry', deck builder, +61 423 713 253, website hammerchisel.com.au, pin at Hervey Bay (-25.332, 152.714). 4.9 from 58 reviews. Reviews name Leighton (owner/lead), Jordan (on site) and Nicole (admin); one 3-year-old review mentions the Cleveland/Redlands area, so the business appears to have moved from Redlands to Hervey Bay. Reviews used verbatim: De an (3 months ago), Dawn Koene (a year ago), Bruce Dewar (edited 3 years ago).",
+    "brand": "Taken from their logo: gold lettering (#d8c46a, slightly deeper #c9b458 as primary with dark ink since white fails on gold) on black (#121212 as dark)."
+  },
+  "gap": "The homepage hero has no button or quote form, two service cards still show template placeholder text, and the Contact Us page returns a 404, so a 4.9-rated deck builder's site gives visitors no working way to request a quote.",
+  "market": "AU",
+  "company": {
+    "name": "Hammer & Chisel Carpentry",
+    "trade": "Decks, patios and outdoor living",
+    "city": "Hervey Bay, QLD",
+    "serviceArea": [
+      "Hervey Bay",
+      "Fraser Coast"
+    ],
+    "phone": "0423 713 253",
+    "credential": "QBCC licence 15324327"
+  },
+  "logo": {
+    "initials": "HC",
+    "tagline": "Decks & Outdoor Living · Hervey Bay",
+    "svg": "/assets/logos/hammer-and-chisel-carpentry.svg"
+  },
+  "brand": {
+    "primary": "#c9b458",
+    "dark": "#121212",
+    "accent": "#d8c46a",
+    "primaryInk": "#0b1626"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Hammer & Chisel",
+  "google": {
+    "rating": 4.9,
+    "reviewCount": 58,
+    "profileUrl": "https://www.google.com/maps/place/Hammer+%26+Chisel+Carpentry/@-25.3324982,152.7144665,15z/data=!4m6!3m5!1s0x6b916773ea19c471:0x9931dcfdca92945b!8m2!3d-25.3324982!4d152.7144665!16s%2Fg%2F11r1xzshmw?hl=en"
+  },
+  "hero": {
+    "eyebrow": "Decks & outdoor living · Hervey Bay",
+    "headline": "Timber decks and patios built right in Hervey Bay.",
+    "subhead": "Leighton and the Hammer & Chisel team design and build custom decks, insulated patio roofs and structural upgrades across the Fraser Coast. Tell us about your project and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "QBCC licensed",
+      "Built right the first time",
+      "Turn up when we say"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New deck",
+      "Deck repair or rebuild",
+      "Patio roof or carport",
+      "Sliding or bi-fold doors",
+      "Renovation or structural"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Hammer & Chisel Carpentry assistant. Planning a deck, a patio roof or some structural changes? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Carpentry that looks good and stands strong.",
+    "body": "Hammer & Chisel Carpentry builds outdoor living spaces and structural upgrades for homeowners across Hervey Bay and the Fraser Coast. Leighton and Jordan run the work on site and Nicole keeps the admin on track, so you get clear quotes and steady communication.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks, patio roofs and carports."
+      },
+      {
+        "title": "Tired decks",
+        "body": "Rebuilds and restorations."
+      },
+      {
+        "title": "Renovators",
+        "body": "Walls, beams and new doors."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A deck is only as good as what's underneath.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing builders for a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Quotes light on detail."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Crews who don't turn up."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Looks fine, built poorly."
+      }
+    ],
+    "bridge": "You need a licensed team that quotes in detail, turns up when they say and builds it properly."
+  },
+  "solutions": {
+    "headline": "Built for Queensland outdoor living.",
+    "services": [
+      {
+        "title": "Custom decks",
+        "body": "New timber decks, raised decks and pool areas, plus full deck rebuilds and restorations.",
+        "photo": "deck"
+      },
+      {
+        "title": "Patio roofs & carports",
+        "body": "Insulated patio roofs, gazebos, carports and covered structures for year-round use.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Doors & structural",
+        "body": "Sliding, stacking and bi-fold doors, wall removals, beams and structural upgrades.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0423 713 253."
+      },
+      {
+        "title": "Detailed quote",
+        "body": "Clear scope and price, in writing."
+      },
+      {
+        "title": "The build",
+        "body": "On time, site kept organised."
+      },
+      {
+        "title": "Handover",
+        "body": "Checked with you, site left clean."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Fraser Coast calls Hammer & Chisel.",
+    "themes": [
+      {
+        "title": "Built right",
+        "body": "Structural integrity first."
+      },
+      {
+        "title": "Licensed & insured",
+        "body": "QBCC 15324327, built to standard."
+      },
+      {
+        "title": "Reliable",
+        "body": "Turn up when we say we will."
+      },
+      {
+        "title": "4.9 on Google",
+        "body": "From 58 local reviews."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "De an",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Absolutely first-class from start to finish.\n\nLeighton and the team at Hammer & Chisel Carpentry recently rebuilt our front deck and I couldn’t be happier with the result.\n\nFrom the initial discussions right through to completion, the communication, workmanship and attention to detail were excellent. They turned up when they said they would, kept everything organised and took genuine pride in getting the job right.\n\nThe finished deck looks fantastic and the quality of the work speaks for itself.\n\nIt’s refreshing to deal with tradespeople who are professional, reliable and genuinely care about the end result. I wouldn’t hesitate to recommend Leighton and the Hammer & Chisel team.\n\nFirst-class workmanship and service. Five stars. ⭐⭐⭐⭐⭐"
+    },
+    {
+      "author": "Dawn Koene",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Absolutely highly recommend Hammer & Chisel! Leighton and the team did an amazing job with building a wall and fitting a custom sliding door to my office space. Their workmanship, communication and professionalism has definitely outclassed trades I’ve used previously. I’m extremely happy with the result and will be looking to have the H&C team back again to do other big projects very soon. Thanks again Hammer & Chisel."
+    },
+    {
+      "author": "Bruce Dewar",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Well! how good is this... To come back from our holidays to find a brand new deck. When we built the house we allowed for this fernery deck, water and all laid on, but somehow we never got around to it. So when the team from Hammer and Chisel refurbished some other decks, bridges and steps etc. We asked if they could fit this work in also. We are very pleased with all the work that they have done for us. Much appreciated kind regards Bruce."
+    }
+  ],
+  "finalCta": {
+    "headline": "Planning a deck or outdoor area?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We work across Hervey Bay and the Fraser Coast region. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Hammer & Chisel Carpentry holds QBCC licence 15324327 and is fully insured, with all work completed to Australian Standards."
+    },
+    {
+      "q": "Can you fix an old deck instead of replacing it?",
+      "a": "Often, yes. We do repairs, full rebuilds and restorations, and we'll tell you which makes sense once we've seen it."
+    },
+    {
+      "q": "Are your patio roofs insulated?",
+      "a": "We build insulated patio roofs designed for comfort in Queensland conditions, so the space works year-round."
+    },
+    {
+      "q": "Do you do work inside the house too?",
+      "a": "Yes. We install sliding, stacking and bi-fold doors and handle renovations and structural changes like wall removals."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
