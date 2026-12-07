@@ -1,0 +1,194 @@
+{
+  "_sources": {
+    "website": "https://keenlinefencing.com.au/ (checked 2026-12-07): does not load. DNS resolves (110.232.143.225) but the server never responds; curl times out and Claude in Chrome shows a browser error page. Wayback Machine CDX has no captures for keenlinefencing.com.au, so no archived brand or service copy exists.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): two listings named 'Keenline fencing and gates', both 'No reviews', open 24 hours, phone +61 439 469 937, website keenlinefencing.com.au. Main one: Fence contractor, service-area business with a drawn area running from Rockingham down through Port Kennedy, Baldivis and Mandurah. https://www.google.com/maps/place/Keenline+fencing+and+gates/data=!4m7!3m6!1s0x63ec5d7da6905699:0xd68f5b595d9f8ec9!8m2!3d-32.5314178!4d115.7243218!16s%2Fg%2F11zxk3pvvk . Second (General contractor): https://www.google.com/maps/place/Keenline+fencing+and+gates/data=!4m7!3m6!1s0xa06b996dbb4af33f:0xdebcba8e9e8d4ce7!8m2!3d-32.4911042!4d115.759858!16s%2Fg%2F11zxj_ml12 . No rating, so google = null. Listing photos (Sep 2026, looked at only, not saved) show dark Colorbond boundary fences incl. one stepped down a slope, a white slat front fence, and a black steel-framed fence with gate: these set the three services.",
+    "socials": "Instagram @keenlinefencingandgates (public meta, checked 2026-12-07): 'KeenLineFencingAndGates', 14 posts. Email keenlinefencing@gmail.com from the outreach sheet (not shown on the page).",
+    "brand": "No brand online (site down, no logo found). Sampled from their own listing cover photo (charcoal Colorbond fence on green lawn) with sample-brand.mjs: dark #262932 (fence), lawn green deepened to #55702a for white text, accent #a8b450. Sampled from their listing photo, not an official brand; confirm with the owner."
+  },
+  "gap": "Their website keenlinefencing.com.au doesn't load at all (the server never responds), and both Google listings send people to it with no reviews yet, so a homeowner who finds them has only a phone number to go on and nowhere to ask for a quote.",
+  "market": "AU",
+  "company": {
+    "name": "Keenline Fencing & Gates",
+    "trade": "Colorbond fencing and gates",
+    "city": "Rockingham, WA",
+    "serviceArea": [
+      "Rockingham",
+      "Port Kennedy",
+      "Baldivis",
+      "Mandurah"
+    ],
+    "phone": "0439 469 937"
+  },
+  "logo": {
+    "initials": "K",
+    "tagline": "Fencing & Gates · Rockingham",
+    "svg": "/assets/logos/keenline-fencing-gates.svg"
+  },
+  "brand": {
+    "primary": "#55702a",
+    "dark": "#262932",
+    "accent": "#a8b450"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Keenline Fencing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Local fence contractor · Rockingham to Mandurah",
+    "headline": "Colorbond fencing and gates in Rockingham.",
+    "subhead": "New Colorbond boundary fences, front fencing and gates, built straight and level even on sloping blocks. Tell us about the fence and we'll get back to you with a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Colorbond specialists",
+      "Rockingham to Mandurah",
+      "Fences & gates"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Colorbond boundary fence",
+      "Front or feature fence",
+      "Gate",
+      "Fence replacement",
+      "Not sure yet"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Keenline Fencing & Gates assistant. Need a new Colorbond fence, front fence or gate? Tell me a bit about the job and I'll help you get a quote.",
+  "about": {
+    "headline": "Fences and gates for the southern suburbs.",
+    "body": "Keenline Fencing & Gates builds Colorbond boundary fences, front fences and gates across Rockingham, Port Kennedy, Baldivis and down to Mandurah. One local crew, from first measure to the last panel.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "New or replacement boundary fences."
+      },
+      {
+        "title": "Neighbours sharing",
+        "body": "Dividing fences on the boundary."
+      },
+      {
+        "title": "Sloping blocks",
+        "body": "Stepped panels that stay level."
+      }
+    ],
+    "closing": "Call 0439 469 937 or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Getting a fence quoted shouldn't take weeks.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ring around and nobody gets back to you."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras for posts, footings and removal."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Booked in, then no one turns up."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Old sheets and concrete left in the yard."
+      }
+    ],
+    "bridge": "You need one local crew that answers, prices it clearly and gets the fence up."
+  },
+  "solutions": {
+    "headline": "Colorbond, front fences and gates.",
+    "services": [
+      {
+        "title": "Colorbond fencing",
+        "body": "Boundary and dividing fences in Colorbond, stepped neatly on sloping ground.",
+        "photo": "fence"
+      },
+      {
+        "title": "Front & feature fencing",
+        "body": "Slat and steel-framed front fences that finish off the street side of the house.",
+        "photo": "deck"
+      },
+      {
+        "title": "Gates",
+        "body": "Gates to match your new fence, hung square and swinging freely.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Measure. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0439 469 937."
+      },
+      {
+        "title": "Measure & quote",
+        "body": "A clear price before we start."
+      },
+      {
+        "title": "The build",
+        "body": "Posts set, panels in, lines checked."
+      },
+      {
+        "title": "Clean finish",
+        "body": "Walked through with you, site tidied."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Rockingham calls Keenline.",
+    "themes": [
+      {
+        "title": "Local",
+        "body": "Rockingham down to Mandurah."
+      },
+      {
+        "title": "Colorbond",
+        "body": "Boundary fences in Colorbond steel."
+      },
+      {
+        "title": "Straight lines",
+        "body": "Level panels, even on a slope."
+      },
+      {
+        "title": "Front & gates",
+        "body": "Slat front fences and steel-framed gates."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Need a new fence?",
+    "body": "Send a few details and photos of the fence line, or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Rockingham, Port Kennedy, Baldivis and down to Mandurah."
+    },
+    {
+      "q": "What kind of fencing do you do?",
+      "a": "Colorbond boundary and dividing fences, front and feature fences, and gates."
+    },
+    {
+      "q": "Can you fence a sloping block?",
+      "a": "Yes. Panels can be stepped down the slope so the top line stays neat."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Send your details and a few photos with the form, or call 0439 469 937, and we'll arrange a time to measure up."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the Keenline team, you get a text and email confirmation, and we follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
