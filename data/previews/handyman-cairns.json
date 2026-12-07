@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "facebook": "https://www.facebook.com/profile.php?id=100093420291621 (user's Chrome, checked 2026-12-07): 'Handyman Cairns', Home Improvement, 147 followers, 'repair, replacement, build, maintenance that need to be done in and around your House? Call me', Cairns, QLD, 'Not yet rated (0 reviews)'. Cover image: 'HANDYMAN REPAIRS & MAINTENANCE', 'ON TIME, SPOT ON, ON BUDGET', 'ALL AROUND THE HOUSE AND MORE', 'Alan Stark, MOBILE: 0422 959 606'. Posts: kitchen furniture moved from an old house and adapted (cupboards rearranged, worktop replaced); a sliding door replaced with a revolving door; rotted area removed and customer-supplied tiles laid with silicone around a bathtub. (A 200-year-old bathroom renovation post is marked as a project in Germany and isn't used.) Sheet email: yourhandymanincairns@gmail.com.",
+    "listing": "Google Maps (user's Chrome, checked 2026-12-07): 'your Handyman in Cairns', website facebook.com, no reviews and no phone listed, so google is null and realReviews is empty.",
+    "brand": "Taken from their Facebook cover: dark timber-board brown #2e2018 as dark, the red roof line deepened to #c32b26 as primary, and a light timber tan #d4a878 as accent. Not an official brand; confirm with the owner."
+  },
+  "gap": "The business runs on a personal-style Facebook profile with a phone number on the cover image, a Google listing with no phone or reviews, and no website or quote form, so Cairns homeowners searching for a handyman can't send job details.",
+  "market": "AU",
+  "company": {
+    "name": "Handyman Cairns",
+    "trade": "Handyman repairs and maintenance",
+    "city": "Cairns, QLD",
+    "serviceArea": [
+      "Cairns"
+    ],
+    "phone": "0422 959 606"
+  },
+  "logo": {
+    "initials": "H",
+    "tagline": "Repairs & Maintenance · Cairns",
+    "svg": "/assets/logos/handyman-cairns.svg"
+  },
+  "brand": {
+    "primary": "#c32b26",
+    "dark": "#2e2018",
+    "accent": "#d4a878"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Handyman Cairns",
+  "google": null,
+  "hero": {
+    "eyebrow": "Handyman repairs & maintenance · Cairns",
+    "headline": "All around the house and more in Cairns.",
+    "subhead": "Alan Stark handles the repairs, replacements, builds and maintenance in and around your home, from a stuck door to a kitchen refit. Tell us what needs doing and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "On time",
+      "Spot on",
+      "On budget"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Repairs & replacements",
+      "Doors & windows",
+      "Kitchen or bathroom",
+      "Outdoor & maintenance",
+      "A list of odd jobs"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Handyman Cairns assistant. Got a repair, a replacement or a list of jobs around the house? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "One handyman for the whole house.",
+    "body": "Handyman Cairns is Alan Stark. Repairs, replacements, builds and maintenance, inside and around your house, done on time, spot on and on budget. When the experts say it can't be done, Alan finds a way.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs and upkeep around the house."
+      },
+      {
+        "title": "New movers",
+        "body": "Kitchens and fittings adapted to fit."
+      },
+      {
+        "title": "Landlords",
+        "body": "Maintenance between tenants."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Small jobs shouldn't take months.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody gets back to you."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "The bill blows past the quote."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "Booked in, then nobody turns up."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Rushed work you have to redo."
+      }
+    ],
+    "bridge": "You need one local handyman who turns up on time, gets it spot on and keeps it on budget."
+  },
+  "solutions": {
+    "headline": "Repairs, replacements and builds.",
+    "services": [
+      {
+        "title": "Doors & repairs",
+        "body": "Doors that won't close, broken fittings and replacements, including the jobs others say can't be done.",
+        "photo": "door"
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "body": "Cupboards rearranged, worktops replaced, rot removed and tiles laid and sealed.",
+        "photo": "tile"
+      },
+      {
+        "title": "Around the house",
+        "body": "Builds and maintenance outside and in, so the whole list gets done in one go.",
+        "photo": "deck"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0422 959 606."
+      },
+      {
+        "title": "Your quote",
+        "body": "A clear price, on budget."
+      },
+      {
+        "title": "The job",
+        "body": "Alan turns up on time."
+      },
+      {
+        "title": "Done right",
+        "body": "Checked with you, spot on."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Cairns calls Alan.",
+    "themes": [
+      {
+        "title": "On time",
+        "body": "Turns up when booked."
+      },
+      {
+        "title": "Spot on",
+        "body": "Work done properly the first time."
+      },
+      {
+        "title": "On budget",
+        "body": "Practical fixes that save money."
+      },
+      {
+        "title": "Problem solver",
+        "body": "Finds a way when others say no."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a job around the house?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Cairns and work on homes around the area. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "What kind of jobs do you take on?",
+      "a": "Repairs, replacements, builds and maintenance in and around the house, from doors and fittings to kitchen and bathroom work."
+    },
+    {
+      "q": "Can you work with materials I've already bought?",
+      "a": "Yes. We regularly fit customer-supplied tiles, cabinets and fittings, and adapt them to the space."
+    },
+    {
+      "q": "Can you do several small jobs in one visit?",
+      "a": "Yes. Send the whole list and we'll price it together and plan the visit around it."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
