@@ -1,0 +1,212 @@
+{
+  "_sources": {
+    "website": "https://www.frediconstruction.com.au/ (checked 2026-12-07): 'Renown SA Builder Renovator', 'Home Handyman and Renovation Services in Adelaide', 'Servicing Adelaide and Metropolitan areas', 'ESTABLISHED 2005', 'Home Renovations & Extensions Don't Have to Be Expensive or Complicated!', 'We make Renovating a Stress Less Experience With Quality Results at Affordable Cost'. Services: Painting & Rendering, Gyprock & Plasterboard, Paving & Concreting, Building & Extensions, Bathrooms & Tiling, Plumbing, Kitchen Renovations (home or business premises). Footer: 'Based in Seaton, Adelade.', P: 0405 004 020, frediconstruction@gmail.com. Hero CTA is 'See Our Projects'; no quote form on the home page.",
+    "services": "https://www.frediconstruction.com.au/home-renovations/ (checked 2026-12-07): 'We do it all. From Demolition, Foundations, Framing, Gyprocking, Plumbing, Carpentry to Roofing and fitout of Kitchens and Bathrooms'. https://www.frediconstruction.com.au/kitchen-renovations/ (checked 2026-12-07): stages Consultation, Kitchen Design, Installation; 'Get a quote now!'. https://www.frediconstruction.com.au/bathroom-tiling-and-plumbing/ (checked 2026-12-07): bathroom tiling and plumbing incl. laundries and kitchens; tips on tile colour/size, porcelain/ceramic low maintenance.",
+    "contact": "https://www.frediconstruction.com.au/contact/ (checked 2026-12-07): generic enquiry form (Name, Email, Phone, Subject, Message), 'Seaton, Adelaide, SA', 'reliable builder or handyman in Adelaide'.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): 'Fredi Construction Home Renovations', 5.0 from 2 reviews, +61 405 004 020, website frediconstruction.com.au, topic chip 'great finish' (2). Reviews used verbatim: Kareem El Attar (5★, 3 years ago), Reuben Harwood (5★, 5 years ago).",
+    "brand": "Taken from their website/logo: amber #f9ad4a (logo, headings, buttons) and charcoal #3b4342 (logo, footer). Amber deepened to #a8621a for white button text; #f9ad4a kept as accent on charcoal."
+  },
+  "gap": "The home page hero only offers 'See Our Projects' with no quote form or quote button, and the only enquiry route is a generic name/subject/message form on a separate Contact page, so kitchen and bathroom enquiries have no quick way in.",
+  "market": "AU",
+  "company": {
+    "name": "Fredi Construction",
+    "trade": "Kitchen and bathroom renovations, extensions and handyman work",
+    "city": "Adelaide, SA",
+    "serviceArea": [
+      "Seaton",
+      "Adelaide",
+      "Adelaide metropolitan areas"
+    ],
+    "phone": "0405 004 020"
+  },
+  "logo": {
+    "initials": "F",
+    "tagline": "Renovations & Extensions · Adelaide",
+    "svg": "/assets/logos/fredi-construction.svg"
+  },
+  "brand": {
+    "primary": "#a8621a",
+    "dark": "#3b4342",
+    "accent": "#f9ad4a"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Fredi Construction",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 2,
+    "profileUrl": "https://www.google.com/maps/place/Fredi+Construction+Home+Renovations/@-35.000767,138.6111598,10z/data=!4m8!3m7!1s0x432a33ea020a8b7d:0x87f8bdbe4a99f864!8m2!3d-35.000767!4d138.6111598!9m1!1b1!16s%2Fg%2F11qgg9t8fq"
+  },
+  "hero": {
+    "eyebrow": "Home renovations & extensions · Seaton, Adelaide",
+    "headline": "Kitchen, bathroom and home renovations across Adelaide.",
+    "subhead": "Kitchens, bathrooms, extensions and handyman work from a Seaton-based builder established in 2005. Tell us about the job and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Established 2005",
+      "Demolition to fit-out",
+      "Adelaide metro"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen renovation",
+      "Bathroom, tiling or plumbing",
+      "Extension or building work",
+      "Paving or concreting",
+      "Painting, rendering or plaster",
+      "Handyman job"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Fredi Construction assistant. Planning a new kitchen, a bathroom reno, an extension or a smaller handyman job? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Renovating doesn't have to be expensive or complicated.",
+    "body": "Fredi Construction has been renovating Adelaide homes since 2005, from a base in Seaton. One team handles it all, from demolition, foundations and framing to plumbing, carpentry, roofing and the fit-out of kitchens and bathrooms.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Kitchens, bathrooms and renos."
+      },
+      {
+        "title": "Growing families",
+        "body": "Extensions that add the space."
+      },
+      {
+        "title": "Business premises",
+        "body": "Painting, plaster and tiling."
+      }
+    ],
+    "closing": "Call or send a few details to get a quote."
+  },
+  "problems": {
+    "headline": "A reno shouldn't mean chasing five different trades.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send an enquiry and hear nothing."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that climbs once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Trades who start, then don't come back."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Tiles and joins you notice every day."
+      }
+    ],
+    "bridge": "You need one local team that answers, prices it clearly and finishes it properly."
+  },
+  "solutions": {
+    "headline": "Kitchens, bathrooms and the rest of the house.",
+    "services": [
+      {
+        "title": "Kitchen renovations",
+        "body": "From consultation and design through to installation of your new kitchen.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Bathrooms, tiling & plumbing",
+        "body": "Bathroom tiling and plumbing, plus laundries and kitchens, with help choosing the right tiles.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Extensions & building work",
+        "body": "Extensions, framing, gyprock, painting, rendering, paving and concreting for home or business.",
+        "photo": "framing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0405 004 020."
+      },
+      {
+        "title": "Consult & quote",
+        "body": "We talk it through and price it."
+      },
+      {
+        "title": "The build",
+        "body": "One team from demo to fit-out."
+      },
+      {
+        "title": "Handover",
+        "body": "Walked through with you at the end."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Adelaide calls Fredi.",
+    "themes": [
+      {
+        "title": "Since 2005",
+        "body": "Renovating Adelaide homes for years."
+      },
+      {
+        "title": "One team",
+        "body": "Demolition, framing, plumbing and fit-out."
+      },
+      {
+        "title": "Great finish",
+        "body": "What both Google reviewers mention."
+      },
+      {
+        "title": "Affordable",
+        "body": "Quality results at affordable cost."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kareem El Attar",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "It was a pleasure to deal with FREDI his renovation on my bathroom was fantastic quality materials professional workmanship and a great finish .  He is honest reliable and trustworthy, overall I recommend Fredi for any renovation or construction work that you need."
+    },
+    {
+      "author": "Reuben Harwood",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Really pleased with the concrete work that Fredi did out the back of my place. Got the job done quick with no fuss and I'm pleased with the end result. Good price and good quality finish!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a reno in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "Adelaide and the metropolitan areas, from our base in Seaton."
+    },
+    {
+      "q": "What kind of jobs do you take on?",
+      "a": "Kitchen renovations, bathroom tiling and plumbing, laundries, extensions, framing, gyprock and plasterboard, painting and rendering, paving and concreting, and handyman work, for homes and business premises."
+    },
+    {
+      "q": "Can you handle the whole renovation?",
+      "a": "Yes. From demolition, foundations and framing to plumbing, carpentry, roofing and the fit-out of kitchens and bathrooms."
+    },
+    {
+      "q": "Can you help me choose bathroom tiles?",
+      "a": "Yes. We can help with tile colour, size and material choices, like low-maintenance porcelain or ceramic, so a small bathroom can feel bigger."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the Fredi Construction team, you get a text and email confirmation, and we follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
