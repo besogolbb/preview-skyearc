@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://jorgesremodeling.godaddysites.com/ (GoDaddy, checked 2026-12-07). Home: 'Call for a FREE Quote Today!', 'We are here to help you on your House or Business any remodeling inside or outside ... Feel free to Call us for a Free Estimate. 806 677-3223. 806 437-6423'. Services page: 'Jorge's remodeling is a local business in Amarillo TX. and surround that give best services and the best price', 'Remodels and Renovations ... Need a more functional kitchen ... Let's talk about a remodel', 'Repair Expertise ... From wood rot to storm damage'. Contact page: form, '1538 se 8th Ave', 'Monday - Friday: 8am - 5pm', Facebook 'Jorges Remodeling General Contractor Interior and Exterior'. About page: email 79rivasjorge@gmail.com, photo gallery. The 'accredited, licensed, bonded, and insured' line is GoDaddy template text, so it isn't used.",
+    "listing": "No Google Business Profile found (user's Chrome, 2026-12-07): Maps search 'Jorge's Remodeling Amarillo TX' shows a New Jersey 'Jorges Home Remodeling' (908 number) and local competitors. google = null.",
+    "brand": "Taken from their GoDaddy site: black hero, tan #e4cdba theme colour and a warm gold neon sign. Tan deepened to #8a5a36 for white text; gold #f0c75e as accent."
+  },
+  "gap": "There's no Google Business Profile, so an Amarillo remodeling search never shows Jorge's, and the home page only lists two phone numbers: the quote form is hidden on a separate Contact page.",
+  "market": "US",
+  "company": {
+    "name": "Jorge's Remodeling",
+    "trade": "Interior and exterior remodeling",
+    "city": "Amarillo, TX",
+    "serviceArea": [
+      "Amarillo",
+      "Surrounding areas"
+    ],
+    "phone": "806-677-3223"
+  },
+  "logo": {
+    "initials": "J",
+    "tagline": "Remodeling · Amarillo",
+    "svg": "/assets/logos/jorges-remodeling.svg"
+  },
+  "brand": {
+    "primary": "#8a5a36",
+    "dark": "#1f1d1a",
+    "accent": "#f0c75e"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Jorge's Remodeling",
+  "google": null,
+  "hero": {
+    "eyebrow": "Local remodeling · Interior & exterior",
+    "headline": "Remodeling and home repairs in Amarillo.",
+    "subhead": "Kitchens, renovations and repairs, inside or outside your home or business, from a local Amarillo contractor. Tell Jorge about your project and get a free quote.",
+    "primaryCta": "Get a free quote",
+    "trustLine": [
+      "Local to Amarillo",
+      "Interior & exterior",
+      "Free quotes"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen remodel",
+      "Renovation",
+      "Repairs (wood rot, storm)",
+      "Exterior work",
+      "Business / commercial"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Jorge's Remodeling assistant. Thinking about a remodel or a repair, inside or out? Tell me a bit about it and I'll help you get a free quote.",
+  "about": {
+    "headline": "Your idea is our project.",
+    "body": "Jorge's Remodeling is a local business in Amarillo and the surrounding area, taking on remodels, renovations and repairs, inside and outside, for homes and businesses. The aim is simple: the best quality work at the best price, with constant communication until the job is done.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Update a home you still love."
+      },
+      {
+        "title": "Storm & repair jobs",
+        "body": "Wood rot and storm damage fixed properly."
+      },
+      {
+        "title": "Businesses",
+        "body": "Remodeling inside or outside your space."
+      }
+    ],
+    "closing": "Call or send a few details for a free quote."
+  },
+  "problems": {
+    "headline": "Remodeling shouldn't be a guessing game.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You call around and nobody calls back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A price that grows once walls are open."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A kitchen out of action for months."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and debris left behind."
+      }
+    ],
+    "bridge": "You need a local contractor who stays in touch, prices it fairly and fixes the real problem."
+  },
+  "solutions": {
+    "headline": "Remodels, renovations and repairs.",
+    "services": [
+      {
+        "title": "Kitchen remodels",
+        "body": "A more functional kitchen for the chef of the house.",
+        "photo": "kitchen"
+      },
+      {
+        "title": "Renovations",
+        "body": "Outdated rooms brought up to date, inside or outside.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Repairs",
+        "body": "Wood rot and storm damage, repaired without covering up related problems.",
+        "photo": "siding"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Jorge about it",
+        "body": "Use the form or call 806-677-3223."
+      },
+      {
+        "title": "Free quote",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The work",
+        "body": "Updates from start to finish."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Checked with you before the job is closed."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Amarillo calls Jorge.",
+    "themes": [
+      {
+        "title": "Local",
+        "body": "Based in Amarillo, serving the area."
+      },
+      {
+        "title": "Inside & out",
+        "body": "Interior and exterior work."
+      },
+      {
+        "title": "In touch",
+        "body": "Constant communication until it's done."
+      },
+      {
+        "title": "Fair price",
+        "body": "Quality work at the best price."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a remodel or repair in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free quote before any work is booked.",
+    "cta": "Get a free quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of work do you do?",
+      "a": "Remodels, renovations and repairs, inside and outside, for homes and businesses: kitchens, updates, wood rot and storm damage."
+    },
+    {
+      "q": "Do you give free quotes?",
+      "a": "Yes. Call 806-677-3223 or 806-437-6423, or send your details with the form, for a free quote."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Amarillo and the surrounding area."
+    },
+    {
+      "q": "What are your hours?",
+      "a": "Monday to Friday, 8am to 5pm."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Jorge, you get a text and email confirmation, and he follows up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
