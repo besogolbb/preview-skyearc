@@ -1,0 +1,186 @@
+{
+  "_sources": {
+    "directory": "https://abdirectory.com.au/places/australia/new-south-wales/tamworth/carpentry-maintenance/jm-carpentry-roofing/ (checked 2026-12-07): 'Contact JM Carpentry & Roofing for all your carpentry work to metal roofing & maintenance – no job to big or small.' Tamworth NSW 2340, 0421 646 654, jamurison98@gmail.com, Facebook link. Listing flagged 'This place appears to have expired and may be removed soon.'",
+    "facebook": "https://www.facebook.com/profile.php?id=100063781676270 (user's Chrome, checked 2026-12-07): 'JM Carpentry&Roofing', Carpenter, 220 followers, 'Carpentry work to metal roofing, maintenance no job to big or small.' Tamworth NSW 2340, +61 421 646 654, 'Not yet rated (0 reviews)'. Posts: hiring experienced labourers or carpenters ('if you have a abn you can contract to us directly'), so the business has a team. Logo is a black-and-white hammer and tools mark.",
+    "listing": "Google Maps searched in the user's Chrome on 2026-12-07 ('JM Carpentry & Roofing Tamworth'): no listing (top result was an unrelated UK business). google is null and realReviews is empty.",
+    "brand": "Their only branding is black and white (Facebook logo and cover), with no Google listing photo to sample, so brand is omitted and the default palette applies."
+  },
+  "gap": "The business has a Facebook page and an expiring directory listing, with no website, no Google Business Profile and no quote form, so Tamworth homeowners searching for a carpenter or metal roofer don't find them.",
+  "market": "AU",
+  "company": {
+    "name": "JM Carpentry & Roofing",
+    "trade": "Carpentry, metal roofing and maintenance",
+    "city": "Tamworth, NSW",
+    "serviceArea": [
+      "Tamworth"
+    ],
+    "phone": "0421 646 654"
+  },
+  "logo": {
+    "initials": "JM",
+    "tagline": "Carpentry & Roofing · Tamworth",
+    "svg": "/assets/logos/jm-carpentry-and-roofing.svg"
+  },
+  "assetFolder": "roofing",
+  "assistantName": "JM Carpentry",
+  "google": null,
+  "hero": {
+    "eyebrow": "Carpentry & metal roofing · Tamworth",
+    "headline": "Carpentry and metal roofing done right in Tamworth.",
+    "subhead": "From carpentry work to new metal roofs and ongoing maintenance, no job is too big or small. Tell us what needs doing and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Carpentry + roofing",
+      "No job too big or small",
+      "Local Tamworth team"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Metal roofing",
+      "Roof repair",
+      "Carpentry",
+      "Maintenance",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the JM Carpentry & Roofing assistant. Got a roof, a carpentry job or some maintenance that needs doing? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "One team for the frame and the roof.",
+    "body": "JM Carpentry & Roofing is a Tamworth team that handles everything from carpentry work to metal roofing and maintenance. Big job or small, one crew can take it from the timber to the tin.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Repairs, roofs and maintenance."
+      },
+      {
+        "title": "Renovators",
+        "body": "Carpentry and new metal roofing."
+      },
+      {
+        "title": "Property owners",
+        "body": "Ongoing maintenance, sorted."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Two trades shouldn't mean two waits.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Chasing trades for a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Quotes that grow mid-job."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Roofer waiting on the carpenter."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and screws left behind."
+      }
+    ],
+    "bridge": "You need one local team that does the carpentry and the roof, quotes it clearly and cleans up after."
+  },
+  "solutions": {
+    "headline": "From carpentry to the roof.",
+    "services": [
+      {
+        "title": "Metal roofing",
+        "body": "New metal roofs and re-roofs, installed by the same team that does the carpentry underneath.",
+        "photo": "roofing"
+      },
+      {
+        "title": "Carpentry",
+        "body": "Carpentry work around the home, from framing and repairs to outdoor jobs.",
+        "photo": "deck"
+      },
+      {
+        "title": "Maintenance",
+        "body": "Roof and carpentry maintenance and repairs, no job too big or small.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0421 646 654."
+      },
+      {
+        "title": "Your quote",
+        "body": "A clear price before work starts."
+      },
+      {
+        "title": "The job",
+        "body": "Carpentry and roofing by one team."
+      },
+      {
+        "title": "Clean up",
+        "body": "Checked with you, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Tamworth calls JM.",
+    "themes": [
+      {
+        "title": "Two trades",
+        "body": "Carpentry and metal roofing together."
+      },
+      {
+        "title": "Any size job",
+        "body": "No job too big or small."
+      },
+      {
+        "title": "Local team",
+        "body": "Based in Tamworth."
+      },
+      {
+        "title": "Maintenance too",
+        "body": "Here after the job's done."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a roof or carpentry job?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Tamworth and work on homes around the area. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "Do you do both carpentry and roofing?",
+      "a": "Yes. We handle carpentry work through to metal roofing, so one team can take care of the whole job."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job is too big or small, including maintenance and repairs."
+    },
+    {
+      "q": "Can you look after ongoing maintenance?",
+      "a": "Yes. Tell us what needs looking after and we'll put together a quote."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
