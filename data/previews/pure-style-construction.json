@@ -1,0 +1,191 @@
+{
+  "_sources": {
+    "website": "https://purestyleconstruction.com/ (home, /about-us/, /contact-us/, checked 2026-12-07): 'Outdoor renovation specialists', 'Enquire Now'. Services list: Steel and Wood Patios; All Types of Pool Fencing; Timber Lined Patios; Shade Sails; Custom Design Bench Seats/Steps; Electrical Work for patios and Zip track blinds; Roof installation and Maintenance; Glosswood Lining and Feature claddings; Custom Outdoor Renovations; Ali Slat Gates, Privacy screens and Colorbond Fencing; Limestone Retaining Walls; All Aspects of Landscaping; Soakwells; Gutter and Down Pipe Replacement; Zip Track blinds and Awnings. Process: Design and Quote (can also help design: custom drawings, design consultation, detailed scope of work) / Planning & Approvals (detailed drawings, approvals, colour choices, product/material consult) / Installation (full end to end completion). About: 'can assist you in the complete design and Construction of your entertaining area', 'small business that take great pride in our work', 'known for giving a prompt and friendly service from start to finish', 'When small issues appear we always answer the phone and come back and rectify', 'fully insured company', domestic and commercial. Site states both 'over 20 years' and 'over 13 years', and 'over 100 5star reviews': conflicting / unverified, so not used. No phone, email or address anywhere on the site; the only contact is a 3-step form (9 required fields incl. budget bracket and install date) at the bottom of each page. Instagram @purestyle_construction linked.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Pure Style Construction, Home builder, 5 Varley Crest, Landsdale WA 6065, +61 422 308 143, website purestyleconstruction.com, open 24 hours. No rating and no Reviews tab on the listing, so google = null and no reviews used. https://www.google.com/maps/place/Pure+Style+Construction/@-31.7984386,115.8677787,17z/data=!3m1!4b1!4m6!3m5!1s0x2a32b300267f47f1:0x9da292c7ee1aa4b3!8m2!3d-31.7984386!4d115.8677787!16s%2Fg%2F11ms21y_n1",
+    "brand": "Their site is monochrome charcoal (#212121 / #313131) and grey. Hue taken from their own site photos (pool water blue, sample-brand on their homepage screenshot: #2ba0df): primary deepened to #1b78ae for white text, accent #3fb0e6 on charcoal #232425. Not an official brand colour; confirm with the owner."
+  },
+  "gap": "The website has no phone number, email or address anywhere: the only way to reach them is a 3-step, 9-field form at the bottom of the page that asks for a budget bracket and install date before a homeowner can even ask a question.",
+  "market": "AU",
+  "company": {
+    "name": "Pure Style Construction",
+    "trade": "Outdoor renovations, patios and fencing",
+    "city": "Perth, WA",
+    "serviceArea": [
+      "Landsdale",
+      "Perth"
+    ],
+    "phone": "0422 308 143"
+  },
+  "logo": {
+    "initials": "PS",
+    "tagline": "Patios, Fencing & Outdoor · Perth",
+    "svg": "/assets/logos/pure-style-construction.svg"
+  },
+  "brand": {
+    "primary": "#1b78ae",
+    "dark": "#232425",
+    "accent": "#3fb0e6"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "Pure Style Construction",
+  "google": null,
+  "hero": {
+    "eyebrow": "Outdoor renovation specialists · Landsdale, Perth",
+    "headline": "Colorbond fencing, patios and pool fencing across Perth.",
+    "subhead": "From Colorbond and pool fencing to steel and timber patios, one small crew designs, quotes and builds the whole outdoor area. Tell us about the job and we'll get back to you with a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Design, quote and build",
+      "Fully insured",
+      "Domestic & commercial"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Colorbond fencing or gates",
+      "Pool fencing",
+      "Patio or shade sail",
+      "Retaining wall or landscaping",
+      "Full outdoor renovation"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Pure Style Construction assistant. Thinking about a new fence, gate, patio or outdoor area? Tell me a bit about it and I'll help you get a quote sorted.",
+  "about": {
+    "headline": "The complete outdoor area, start to finish.",
+    "body": "Pure Style Construction is a small Perth business that takes great pride in its work. The team can help design your entertaining area, sort the drawings and approvals, and build it end to end, with prompt, friendly service the whole way.",
+    "cards": [
+      {
+        "title": "Fences & gates",
+        "body": "Colorbond, ali slat and pool fencing."
+      },
+      {
+        "title": "Entertaining areas",
+        "body": "Patios, shade sails and zip track blinds."
+      },
+      {
+        "title": "Whole backyards",
+        "body": "Retaining walls, landscaping and soakwells."
+      }
+    ],
+    "closing": "Call 0422 308 143 or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "A new fence or patio shouldn't mean chasing tradies.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You ask for a price and hear nothing back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras that show up once the posts go in."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Half a fence up, then the crew vanishes."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and spoil left all over the yard."
+      }
+    ],
+    "bridge": "You need one crew that designs it, prices it clearly and builds it end to end."
+  },
+  "solutions": {
+    "headline": "Fencing, patios and full outdoor builds.",
+    "services": [
+      {
+        "title": "Colorbond, ali slat & pool fencing",
+        "body": "All types of pool fencing, Colorbond fencing, ali slat gates and privacy screens.",
+        "photo": "fence"
+      },
+      {
+        "title": "Patios & shade",
+        "body": "Steel and wood patios, timber lined patios, shade sails, zip track blinds and awnings.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Gates, walls & landscaping",
+        "body": "Custom gates, limestone retaining walls, soakwells and all aspects of landscaping.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Design. Approve. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0422 308 143."
+      },
+      {
+        "title": "Design & quote",
+        "body": "Drawings and a detailed scope of work."
+      },
+      {
+        "title": "Planning & approvals",
+        "body": "Approvals, colours and materials sorted."
+      },
+      {
+        "title": "Installation",
+        "body": "Full end to end completion of the work."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Perth backyards go with Pure Style.",
+    "themes": [
+      {
+        "title": "One stop shop",
+        "body": "Fencing, patios, walls and landscaping."
+      },
+      {
+        "title": "Design help",
+        "body": "Custom drawings and colour choices."
+      },
+      {
+        "title": "Fully insured",
+        "body": "Residential, industrial and commercial."
+      },
+      {
+        "title": "Answers the phone",
+        "body": "Small issues come back and get fixed."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a fence or patio in mind?",
+    "body": "Send a few details and photos of the area, or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Where are you based?",
+      "a": "Landsdale, in Perth's northern suburbs."
+    },
+    {
+      "q": "What kind of fencing do you do?",
+      "a": "All types of pool fencing, Colorbond fencing, ali slat gates and privacy screens."
+    },
+    {
+      "q": "Can you help with the design?",
+      "a": "Yes. We can help with custom drawings, design, colour choices and a detailed scope of work before you commit."
+    },
+    {
+      "q": "Do you handle approvals?",
+      "a": "Yes. Detailed drawings and approvals are part of the planning step, along with product and material advice."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the Pure Style team, you get a text and email confirmation, and we follow up to talk through the job and your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
