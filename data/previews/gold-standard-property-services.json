@@ -1,0 +1,208 @@
+{
+  "_sources": {
+    "website": "https://www.goldstandardoh.com/ (Wix, checked 2026-12-07): 'Bringing 15 years of expertise', 'Where Quality Meets Reliability', 'Home Renovations & Property Services'. Services: Home Renovations (Kitchens, Bathrooms, Flooring, Drywall, Painting, Trim & Finish Carpentry), Exterior Improvements (Concrete, Patios, Deck Repair, Fencing, Drainage Solutions), Property Service (Maintenance Programs, Emergency Repairs, Rental Turnovers, Punch Lists, Moving Repairs), Estate Cleanouts (Property Preparation, House Cleanouts, Foreclosures, Hoarder Situations, Junk Removal). Meta: 'Get your free estimate!'. Contact: New Albany, Ohio, goldstandardpsoh@gmail.com, 614.800.3551. No form on the page.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Gold Standard Property Services, 5.0 from 4 reviews. Text reviews by David Rhodehamel and Gary Liston copied verbatim (5 stars, full text); the other two have no text.",
+    "brand": "Taken from their Wix site: dark brown #361a0c / #43311f with gold #ffd700 and orange #e98316. Gold deepened to #94650f for white text; #e8b730 accent on dark brown #2a1a0e."
+  },
+  "gap": "There's no quote form anywhere on the site: 'Let's Connect' just scrolls to an email address and phone number, so the free-estimate promise in their own search listing has nowhere to land.",
+  "market": "US",
+  "company": {
+    "name": "Gold Standard Property Services",
+    "trade": "Home renovations and property services",
+    "city": "New Albany, OH",
+    "serviceArea": [
+      "New Albany",
+      "Columbus area"
+    ],
+    "phone": "614-800-3551"
+  },
+  "logo": {
+    "initials": "GS",
+    "tagline": "Renovations & Property Services · New Albany",
+    "svg": "/assets/logos/gold-standard-property-services.svg"
+  },
+  "brand": {
+    "primary": "#94650f",
+    "dark": "#2a1a0e",
+    "accent": "#e8b730"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Gold Standard",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 4,
+    "profileUrl": "https://www.google.com/maps/place/Gold+Standard+Property+Services/@40.1194925,-82.9607335,10z/data=!4m8!3m7!1s0x4ee0989b8f7fa4d:0xce1dd2ba337c81de!8m2!3d40.1194925!4d-82.9607335!9m1!1b1!16s%2Fg%2F11z21qtr74"
+  },
+  "hero": {
+    "eyebrow": "15 years of expertise · New Albany, OH",
+    "headline": "Home renovations and property services in New Albany.",
+    "subhead": "Kitchens, bathrooms, patios, repairs and rental turnovers, done to a gold standard. Tell Shawn about your project and get a free estimate.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "15 years of expertise",
+      "Inside, outside & upkeep",
+      "Free estimates"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Kitchen or bathroom",
+      "Flooring, drywall or paint",
+      "Patio, concrete or fence",
+      "Repairs / punch list",
+      "Cleanout or turnover"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Gold Standard assistant. Planning a renovation, an outdoor project or a property clean-up? Tell me a bit about it and I'll help you get a free estimate.",
+  "about": {
+    "headline": "Where quality meets reliability.",
+    "body": "Gold Standard Property Services brings 15 years of expertise to home renovations, exterior improvements and property upkeep around New Albany and Columbus. Every project gets attention to detail, clear communication and workmanship built to last.",
+    "cards": [
+      {
+        "title": "Homeowners",
+        "body": "Kitchens, baths and finish work."
+      },
+      {
+        "title": "Landlords",
+        "body": "Rental turnovers and punch lists."
+      },
+      {
+        "title": "Estates & sales",
+        "body": "Cleanouts and property preparation."
+      }
+    ],
+    "closing": "Call or send a few details for a free estimate."
+  },
+  "problems": {
+    "headline": "Getting a property ready shouldn't take five contractors.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Contractors who never send the estimate."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A number that grows halfway through."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A rental sitting empty while work drags."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Debris left behind after the job."
+      }
+    ],
+    "bridge": "You need one responsive team that handles it all and does what it says, when it says."
+  },
+  "solutions": {
+    "headline": "Renovations, exteriors and property care.",
+    "services": [
+      {
+        "title": "Home renovations",
+        "body": "Kitchens, bathrooms, flooring, drywall, painting and trim carpentry.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Exterior improvements",
+        "body": "Concrete, patios, deck repair, fencing and drainage solutions.",
+        "photo": "driveway"
+      },
+      {
+        "title": "Property services & cleanouts",
+        "body": "Maintenance programs, emergency repairs, rental turnovers, punch lists and cleanouts.",
+        "photo": "door"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Talk. Estimate. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell Shawn about it",
+        "body": "Use the form or call 614-800-3551."
+      },
+      {
+        "title": "Free estimate",
+        "body": "A clear scope and price up front."
+      },
+      {
+        "title": "The work",
+        "body": "Done in the promised time frame."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Checked with you before we finish."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why New Albany calls Gold Standard.",
+    "themes": [
+      {
+        "title": "Experienced",
+        "body": "15 years of expertise."
+      },
+      {
+        "title": "One team",
+        "body": "Renovations, exteriors and upkeep."
+      },
+      {
+        "title": "Responsive",
+        "body": "Clear communication on every job."
+      },
+      {
+        "title": "Rated",
+        "body": "5.0 on Google."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "David Rhodehamel",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Used Gold Standard Property Services recently at a Columbus, Ohio property. Shawn was super responsive and did everything he said he’d do in the promised time frame. Highly recommend this company!"
+    },
+    {
+      "author": "Gary Liston",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "What a great company with great communication"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for your transformation?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a free estimate before any work is booked.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What kind of work do you take on?",
+      "a": "Home renovations (kitchens, bathrooms, flooring, drywall, painting, trim), exterior improvements (concrete, patios, deck repair, fencing, drainage) and property services."
+    },
+    {
+      "q": "Do you work with landlords and property managers?",
+      "a": "Yes. Maintenance programs, emergency repairs, rental turnovers, punch lists and moving repairs."
+    },
+    {
+      "q": "Do you do cleanouts?",
+      "a": "Yes. Estate and house cleanouts, foreclosures, hoarder situations, junk removal and property preparation."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "New Albany and the Columbus, Ohio area."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Shawn, you get a text and email confirmation, and he follows up to arrange your free estimate."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
