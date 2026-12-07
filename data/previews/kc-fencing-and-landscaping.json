@@ -1,0 +1,192 @@
+{
+  "_sources": {
+    "facebook": "https://www.facebook.com/profile.php?id=100083213138176 (user's Chrome, checked 2026-12-07): 'KC Fencing and Landscaping Pty Ltd', Fence & Gate Contractor, 370 followers, 'For all your fencing and landscaping needs. Specialise in glass fencing.' Location Cooranbong. +61 432 626 172, krisc.fencing@gmail.com, 4 Facebook reviews (not Google). Posts: 'Check out these Polaris soft close hinges. Hinged and latched to 316 stainless posts.' (24 Sept 2025), 'Simply a cut above the rest.', thanks to Tubby Signs for new signage, 'Last month's work in Watagan Park.' Photos show frameless glass pool fencing, black aluminium and slat fencing, and retaining/earthworks. Logo: green mark and text on a dark charcoal badge.",
+    "listing": "Google Maps searched in the user's Chrome on 2026-12-07 ('KC Fencing and Landscaping Cooranbong', 'KC Fencing 0432 626 172'): no listing; the first result was a different Cooranbong fencing company. google is null and realReviews is empty.",
+    "brand": "Taken from their logo: green #4cc760 as accent, deepened to #1e7f39 as primary for white button text, dark charcoal #16191c as dark."
+  },
+  "gap": "The business has only a Facebook page, with no website, no Google Business Profile and no quote form, so Lake Macquarie homeowners searching for glass pool fencing can't find or brief them outside Messenger.",
+  "market": "AU",
+  "company": {
+    "name": "KC Fencing and Landscaping",
+    "trade": "Glass fencing, fencing and landscaping",
+    "city": "Cooranbong, NSW",
+    "serviceArea": [
+      "Cooranbong",
+      "Watagan Park",
+      "Lake Macquarie"
+    ],
+    "phone": "0432 626 172"
+  },
+  "logo": {
+    "initials": "KC",
+    "tagline": "Fencing & Landscaping · Cooranbong",
+    "svg": "/assets/logos/kc-fencing-and-landscaping.svg"
+  },
+  "brand": {
+    "primary": "#1e7f39",
+    "dark": "#16191c",
+    "accent": "#4cc760"
+  },
+  "assetFolder": "fencing",
+  "assistantName": "KC Fencing",
+  "google": null,
+  "hero": {
+    "eyebrow": "Glass fencing & landscaping · Lake Macquarie",
+    "headline": "Glass pool fencing done properly in Cooranbong.",
+    "subhead": "Frameless glass pool fences, gates and boundary fencing, plus the landscaping around them, hinged and latched to 316 stainless posts. Tell us about your project and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Glass fencing specialists",
+      "316 stainless hardware",
+      "Fencing + landscaping"
+    ],
+    "photo": "fence"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Glass pool fencing",
+      "Boundary or side fence",
+      "Gates",
+      "Landscaping or retaining",
+      "Something else"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the KC Fencing and Landscaping assistant. Planning a pool fence, a new boundary fence or some landscaping? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Fencing and landscaping, finished together.",
+    "body": "KC Fencing and Landscaping specialises in glass fencing, and handles the boundary fences, gates and landscaping around it too. One local crew from Cooranbong, working across new estates like Watagan Park and the wider Lake Macquarie area.",
+    "cards": [
+      {
+        "title": "New pools",
+        "body": "Frameless glass around the pool."
+      },
+      {
+        "title": "New builds",
+        "body": "Boundary fencing and gates."
+      },
+      {
+        "title": "Backyard makeovers",
+        "body": "Fencing plus the landscaping."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Your pool's ready. The fence isn't.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Waiting weeks for a price."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Hardware and extras added later."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "The pool sits unusable."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Gates that drop and don't latch."
+      }
+    ],
+    "bridge": "You need one local crew that quotes clearly, uses quality hardware and finishes the fence and the yard together."
+  },
+  "solutions": {
+    "headline": "Glass, fencing and the yard around it.",
+    "services": [
+      {
+        "title": "Glass pool fencing",
+        "body": "Frameless glass panels on 316 stainless posts, with soft-close hinges and latches.",
+        "photo": "fence"
+      },
+      {
+        "title": "Fencing & gates",
+        "body": "Boundary, side and aluminium fencing with gates that swing and latch properly.",
+        "photo": "gate"
+      },
+      {
+        "title": "Landscaping & retaining",
+        "body": "Retaining, ground prep and landscaping to finish the job around your new fence.",
+        "photo": "driveway"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Measure. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0432 626 172."
+      },
+      {
+        "title": "Measure & quote",
+        "body": "A clear price with the hardware listed."
+      },
+      {
+        "title": "The build",
+        "body": "Fence, gates and landscaping done together."
+      },
+      {
+        "title": "Handover",
+        "body": "Gates checked, site left clean."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Lake Macquarie calls KC.",
+    "themes": [
+      {
+        "title": "Glass specialists",
+        "body": "Frameless glass is what we do best."
+      },
+      {
+        "title": "Quality hardware",
+        "body": "316 stainless posts, soft-close hinges."
+      },
+      {
+        "title": "One crew",
+        "body": "Fencing and landscaping together."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Cooranbong."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Planning a fence or a new pool?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Cooranbong and work across Lake Macquarie, including new estates like Watagan Park. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "What hardware do you use on glass fencing?",
+      "a": "Panels are hinged and latched to 316 marine-grade stainless posts, with soft-close hinges on the gates."
+    },
+    {
+      "q": "Can you do the landscaping as well?",
+      "a": "Yes. We handle fencing and landscaping, so the yard around your new fence can be finished in the same job."
+    },
+    {
+      "q": "Do you install boundary fences too?",
+      "a": "Yes. Along with glass, we install boundary, side and aluminium fencing and gates."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
