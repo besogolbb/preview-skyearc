@@ -1,0 +1,221 @@
+{
+  "_sources": {
+    "website": "https://www.fullerhandymanservice.com/ (Squarespace, checked 2026-12-07): 'family-owned and operated business serving the Bay Area since 1986. We expanded to serve the Central Valley in 2017. We provide quality work at a fair price ... free estimate', '(510) 657-7995', 'Appointments Available Monday - Friday, 8 a.m. - 4 p.m.', 'We offer free estimates if you need a proposal for a large or mid-sized job, or we're happy to provide work appointments on a time-and-materials basis', examples: new door, sheetrock patching, pictures hung, leaky faucet, appliances swapped, closet organizers, 'No Job Too Small'. Service areas: Fremont, Newark, Union City, Pleasanton, Dublin, Livermore, Tracy, Manteca and surrounding areas. 'California Contractors State License Board License #713035'. Contact form at the very bottom of the home page.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Fuller Handyman Service, 4.3 from 6 reviews, Handyman, +1 510-657-7995. Reviews by Pat H, Honey Keiser and A S copied verbatim (all 5 stars, full text).",
+    "brand": "Taken from their Squarespace site as rendered: navy #081b33 and red-orange #e54a35. Red darkened to #c2381f for white text, lightened to #ee6a55 as accent on navy."
+  },
+  "gap": "The only way to book online is a long form at the very bottom of the home page, below holiday news and a service-area list, so phone visitors have to scroll past everything to ask for an estimate.",
+  "market": "US",
+  "company": {
+    "name": "Fuller Handyman Service",
+    "trade": "Handyman and home repairs",
+    "city": "East Bay, CA",
+    "serviceArea": [
+      "Fremont",
+      "Newark",
+      "Union City",
+      "Pleasanton",
+      "Dublin",
+      "Livermore",
+      "Tracy",
+      "Manteca"
+    ],
+    "phone": "(510) 657-7995",
+    "credential": "CSLB License #713035"
+  },
+  "logo": {
+    "initials": "FH",
+    "tagline": "Handyman Service · East Bay",
+    "svg": "/assets/logos/fuller-handyman-service.svg"
+  },
+  "brand": {
+    "primary": "#c2381f",
+    "dark": "#081b33",
+    "accent": "#ee6a55"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Fuller Handyman Service",
+  "google": {
+    "rating": 4.3,
+    "reviewCount": 6,
+    "profileUrl": "https://www.google.com/maps/place/Fuller+Handyman+Service/@37.656355,-121.654139,10z/data=!4m6!3m5!1s0x808fc74d2028a053:0xa21a05dd0d7d9427!8m2!3d37.656355!4d-121.654139!16s%2Fg%2F1tpf7c7s"
+  },
+  "hero": {
+    "eyebrow": "Family-owned · Serving the Bay Area since 1986",
+    "headline": "Handyman and home repairs across the East Bay.",
+    "subhead": "From a leaky faucet to a new door, family-owned Fuller Handyman Service has looked after Bay Area homes since 1986. No job too small: tell us what needs doing.",
+    "primaryCta": "Get a free estimate",
+    "trustLine": [
+      "Family-owned since 1986",
+      "CSLB License #713035",
+      "Free estimates"
+    ],
+    "photo": "framing"
+  },
+  "quoteField": {
+    "label": "What do you need?",
+    "options": [
+      "Estimate for a bigger job",
+      "Work appointment (odd jobs)",
+      "Doors & hardware",
+      "Drywall & patching",
+      "Fixtures & appliances"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Fuller Handyman Service assistant. Got a to-do list or a bigger project around the house? Tell me what needs doing and I'll help you book an estimate or a work appointment.",
+  "about": {
+    "headline": "No job too small, since 1986.",
+    "body": "Fuller Handyman Service is a family-owned and family-operated business that has served the Bay Area since 1986 and the Central Valley since 2017. Quality work at a fair price, whether it's one big project or a list of odds and ends.",
+    "cards": [
+      {
+        "title": "To-do lists",
+        "body": "A dozen small jobs in one visit."
+      },
+      {
+        "title": "Bigger projects",
+        "body": "Free estimates for mid-sized and large jobs."
+      },
+      {
+        "title": "Home upkeep",
+        "body": "Seasonal maintenance before it becomes a repair."
+      }
+    ],
+    "closing": "Call, text or send a few details to get started."
+  },
+  "problems": {
+    "headline": "Small jobs shouldn't be hard to get done.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Nobody calls back for a small job."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "You don't know what an hour will cost."
+      },
+      {
+        "title": "No-shows & long waits",
+        "body": "A two-week wait for a leaky faucet."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Drywall dust left all over the house."
+      }
+    ],
+    "bridge": "You need one trusted crew that turns up, works through the list and leaves it tidy."
+  },
+  "solutions": {
+    "headline": "Repairs, installs and upkeep.",
+    "services": [
+      {
+        "title": "Doors, hardware & installs",
+        "body": "New doors swapped in, closet organizers, shelving and pictures hung.",
+        "photo": "door"
+      },
+      {
+        "title": "Repairs & patching",
+        "body": "Sheetrock patching, leaky faucets and bathroom fixture repairs.",
+        "photo": "tile"
+      },
+      {
+        "title": "Home maintenance",
+        "body": "Appliance swaps and seasonal upkeep, on a time-and-materials basis.",
+        "photo": "kitchen"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Plan. Fix. Done.",
+    "steps": [
+      {
+        "title": "Tell us what's needed",
+        "body": "Use the form, or call or text (510) 657-7995."
+      },
+      {
+        "title": "Estimate or appointment",
+        "body": "A free estimate, or time-and-materials for odd jobs."
+      },
+      {
+        "title": "The work",
+        "body": "Monday to Friday, 8 a.m. to 4 p.m."
+      },
+      {
+        "title": "All checked",
+        "body": "Every item on the list done before we leave."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the East Bay calls Fuller.",
+    "themes": [
+      {
+        "title": "Family-owned",
+        "body": "Family-run since 1986."
+      },
+      {
+        "title": "Licensed",
+        "body": "CSLB License #713035."
+      },
+      {
+        "title": "Fair pricing",
+        "body": "Quality work at a fair price."
+      },
+      {
+        "title": "Flexible",
+        "body": "Estimates or time-and-materials visits."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Pat H",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Dave did such a good job taking care of ten items, some small and some big repairs for me and they finished them in one day. I am completely satisfied with the jobs Dave had done for me. Dave earns my trust as a responsive Handyman and I hired him a few times already. Based on my experiences with Dave's repair jobs, I highly recommend Dave’s FULLER HANDYMAN SERVICE’."
+    },
+    {
+      "author": "Honey Keiser",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Fuller handyman service has done a flooring job and an HVAC job for us over the past year. They are experts in their craft and more importantly they care for you! Our family highly recommends Fuller Handyman Service.  Use them ...... you'll be glad you did!"
+    },
+    {
+      "author": "A S",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": "This is a small family run business that has been in business for 30 years. They are very responsive and it seems that no job is too small for them. I am very pleased with the quality of service provided at a fair price, and would definitely hire again."
+    }
+  ],
+  "finalCta": {
+    "headline": "Got a list of jobs around the house?",
+    "body": "Send the list and a few photos, or pick a time to talk it through. We'll suggest a free estimate or a work appointment, whichever suits the job.",
+    "cta": "Get a free estimate",
+    "microcopy": "No pressure. No job too small."
+  },
+  "faq": [
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job too small: we're happy to book a work appointment for a list of odds and ends that may only take a few minutes each."
+    },
+    {
+      "q": "How does pricing work?",
+      "a": "Mid-sized and large jobs get a free estimate. Smaller jobs can be done on a time-and-materials basis."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Fremont, Newark, Union City, Pleasanton, Dublin, Livermore, Tracy, Manteca and surrounding areas."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. California Contractors State License Board License #713035."
+    },
+    {
+      "q": "When are appointments available?",
+      "a": "Monday to Friday, 8 a.m. to 4 p.m. In-home appointments are available on request: call, text or email to schedule."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
