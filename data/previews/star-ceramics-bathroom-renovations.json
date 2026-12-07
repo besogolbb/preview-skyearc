@@ -1,0 +1,216 @@
+{
+  "_sources": {
+    "website": "https://www.starceramics.com.au/ was not loading on 2026-12-07 (connection error from curl, headless Chrome and the user's own Chrome). Facts taken from the last Wayback Machine capture, https://web.archive.org/web/20260814213840/https://www.starceramics.com.au/ (14 Aug 2026): 'Star Ceramics EST. 1999', 'Custom Bathroom Renovations in Sydney', 'Supplying & Building Budget-Friendly Residential Bathrooms Since 1999. Book a free on-site consultation today!', 'Book in a free renovation quotation', phones 02 9580 8777 and 0401 017 396, services: Bathroom Renovations, Bathroom Safety Modifications, Small Bathroom Renovations, Ensuite Renovations, Shower Repairs & Renovations, Toilet Repairs & Renovations; 'Our licensed professionals handle all trades including plumbing, tiling, and electrical work, with dedicated project management'; 'real material samples in our Hurstville showroom'; 'winners of the St George Local Business Awards in 2019'; 'NDIS Approved Service Provider'; projects in Connells Point, Sefton, Sylvania, Caringbah, Mortdale, Allawah, Penshurst.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): Star Ceramics - Bathroom Renovation Sydney, 4.9 from 111 reviews, 83a Hillcrest Ave, Hurstville NSW 2222, +61 2 9580 8777, open. Topic chips: helpful staff 31, tile selection 15, reliable team 13, on budget 11, showroom 9. Reviews by MJ Garcia - Hinton, Kirill Zaskalkin and Dmitry Baranovskiy copied verbatim (5 stars, full text).",
+    "brand": "Taken from the archived site's CSS: blue #2965e7. Deepened to #2457d0 for white text; navy #0f1f3d as dark; #7fa6f5 accent."
+  },
+  "gap": "Their website wasn't loading at all on 7 Dec 2026, so everyone clicking through from a 4.9-star, 111-review Google listing hits a browser error instead of a way to book a quote.",
+  "market": "AU",
+  "company": {
+    "name": "Star Ceramics Bathroom Renovations",
+    "trade": "Bathroom renovations",
+    "city": "Sydney, NSW",
+    "serviceArea": [
+      "Hurstville",
+      "St George",
+      "Sutherland Shire",
+      "Sydney"
+    ],
+    "phone": "02 9580 8777"
+  },
+  "logo": {
+    "initials": "SC",
+    "tagline": "Bathroom Renovations · Since 1999",
+    "svg": "/assets/logos/star-ceramics-bathroom-renovations.svg"
+  },
+  "brand": {
+    "primary": "#2457d0",
+    "dark": "#0f1f3d",
+    "accent": "#7fa6f5"
+  },
+  "assetFolder": "remodeling",
+  "assistantName": "Star Ceramics",
+  "google": {
+    "rating": 4.9,
+    "reviewCount": 111,
+    "profileUrl": "https://www.google.com/maps/place/Star+Ceramics+-+Bathroom+Renovation+Sydney/@-33.9720591,151.0948279,17z/data=!4m8!3m7!1s0x6b12b9a4209b41a1:0xeae914d4e1c06a31!8m2!3d-33.9720591!4d151.0948279!9m1!1b1!16s%2Fg%2F113k6qgp3"
+  },
+  "hero": {
+    "eyebrow": "Est. 1999 · Hurstville showroom",
+    "headline": "Bathroom renovations across Sydney.",
+    "subhead": "Complete bathrooms, ensuites and safety upgrades, designed with real samples in our Hurstville showroom and built by licensed trades. Book a free quote.",
+    "primaryCta": "Book a free quote",
+    "trustLine": [
+      "Since 1999",
+      "Hurstville showroom",
+      "NDIS approved provider"
+    ],
+    "photo": "kitchen"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Full bathroom",
+      "Ensuite",
+      "Small bathroom",
+      "Shower or toilet",
+      "Safety / NDIS upgrade"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the Star Ceramics assistant. Planning a new bathroom or ensuite? Tell me a bit about it and I'll help you book a free quote or a showroom visit.",
+  "about": {
+    "headline": "Sydney bathrooms, supplied and built since 1999.",
+    "body": "Star Ceramics has been supplying and building residential bathrooms since 1999. Design starts in the Hurstville showroom with real material samples, and licensed trades handle the plumbing, tiling and electrical, with project management from first week to last.",
+    "cards": [
+      {
+        "title": "Families",
+        "body": "Main bathrooms that work every day."
+      },
+      {
+        "title": "Ensuites",
+        "body": "Walk-in showers and high-end finishes."
+      },
+      {
+        "title": "Accessibility",
+        "body": "Safety modifications and NDIS upgrades."
+      }
+    ],
+    "closing": "Call or send a few details to book a free quote."
+  },
+  "problems": {
+    "headline": "A bathroom reno shouldn't leave you guessing.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Weeks waiting for a renovator to call back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A quote that grows once the tiles are off."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "One bathroom out of action for months."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Dust and offcuts left once the trades leave."
+      }
+    ],
+    "bridge": "You need one team that sets out the process up front and manages every trade."
+  },
+  "solutions": {
+    "headline": "Bathrooms, ensuites and safety upgrades.",
+    "services": [
+      {
+        "title": "Complete bathroom renovations",
+        "body": "Full bathrooms, small bathrooms and ensuites, designed and built end to end.",
+        "photo": "bathroom"
+      },
+      {
+        "title": "Tile selection & showroom design",
+        "body": "Choose tiles, fittings and finishes from real samples in the Hurstville showroom.",
+        "photo": "tile"
+      },
+      {
+        "title": "Shower, toilet & safety upgrades",
+        "body": "Shower and toilet repairs and renovations, plus bathroom safety modifications.",
+        "photo": "plumbing"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Consult. Design. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Book a free quote",
+        "body": "Use the form or call 02 9580 8777."
+      },
+      {
+        "title": "Showroom design",
+        "body": "Real samples, a clear plan, week by week."
+      },
+      {
+        "title": "The build",
+        "body": "Licensed trades, one project manager."
+      },
+      {
+        "title": "Handover",
+        "body": "Your new bathroom, checked with you."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Sydney calls Star Ceramics.",
+    "themes": [
+      {
+        "title": "Rated",
+        "body": "4.9 on Google from 111 reviews."
+      },
+      {
+        "title": "Experienced",
+        "body": "Building bathrooms since 1999."
+      },
+      {
+        "title": "Awarded",
+        "body": "St George Local Business Awards winner, 2019."
+      },
+      {
+        "title": "One team",
+        "body": "Plumbing, tiling and electrical managed for you."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "MJ Garcia - Hinton",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "After speaking with a few bathrooms places including Star Ceramics we decided to go with them. Patrick and his team renovated both our bathrooms, we're so happy with the end product.\nThis is our first time renovating bathrooms and the actual process was listed for us, from the first week to the last.\nAt all stages throughout the renovations we were able to text Patrick with any questions and for anything that needed attention."
+    },
+    {
+      "author": "Kirill Zaskalkin",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "We couldn’t be happier with our bathroom renovations. Patrick and his team were professional from start to finish, delivering exactly what we discussed with excellent attention to detail and consistently high-quality workmanship. Communication was clear and timely throughout the project, and we were never left in the dark about next steps or timing. We highly recommend Patrick and his team."
+    },
+    {
+      "author": "Dmitry Baranovskiy",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "We just finished our second bathroom renovation with Patrick and his team, and once again, we are beyond impressed. As returning customers, I really want to highlight the professionalism and high quality of work that Patrick consistently delivers. He’s honest, enthusiastic, and brings a “sure, we can do it” attitude to every project. If we ever have a third bathroom to renovate, I wouldn’t hesitate for a second to contact Patrick again. He’s simply the best, and I can’t recommend him enough!"
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for a new bathroom?",
+    "body": "Send a few details and photos, or book a time to visit the Hurstville showroom. You'll get a clear quote before any work is booked.",
+    "cta": "Book a free quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Where is your showroom?",
+      "a": "83a Hillcrest Ave, Hurstville NSW 2222, with real tile and fitting samples to choose from."
+    },
+    {
+      "q": "Do you manage all the trades?",
+      "a": "Yes. Licensed professionals handle plumbing, tiling and electrical work, with dedicated project management."
+    },
+    {
+      "q": "Do you do accessible bathrooms?",
+      "a": "Yes. Star Ceramics is an NDIS approved service provider and offers bathroom safety modifications."
+    },
+    {
+      "q": "Are quotes free?",
+      "a": "Yes. Book a free on-site consultation and renovation quote using the form or by calling 02 9580 8777."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Sydney, with recent projects across St George and the Sutherland Shire, including Connells Point, Sylvania, Caringbah, Mortdale, Allawah and Penshurst."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
