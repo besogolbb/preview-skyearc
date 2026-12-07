@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "facebook": "https://www.facebook.com/profile.php?id=100031704170668 (user's Chrome, checked 2026-12-07): 'Albury Custom Pergolas', Home Improvement, 272 followers, 'pergolas, decks, fences, gates, privacy screens, retaining walls, custom fabrication, welding repairs', +61 417 294 943, alburycustom@gmail.com, Albury NSW, 'Not yet rated (0 reviews)', 'Book now' button. Cover: 'Creating outdoor living areas', 'ALBURY CUSTOM PERGOLAS', '0417294943', 'Nathan McAuliffe, Owner/Operator' on dark timber. Recent posts: 'Our Silver Ash deck is now complete. Freshly oiled to keep those boards in top nic! Narrow boards mean more work…'; 'Back at our deck and pergola done late last year for some maintenance on the boards.'",
+    "listing": "Google Maps searched in the user's Chrome on 2026-12-07 ('Albury Custom Pergolas'): no listing; results were other Albury pergola builders. google is null and realReviews is empty.",
+    "brand": "Taken from their Facebook cover: dark timber brown #2b2219 as dark, a mid timber brown #7a5636 as primary and the cream lettering #e3d3b3 as accent. Not an official brand; confirm with the owner."
+  },
+  "gap": "The business runs only on a Facebook page, with no website and no Google Business Profile, so Albury homeowners searching Google for a pergola or deck builder don't find Nathan, and there's no way to send a quote request with photos and measurements.",
+  "market": "AU",
+  "company": {
+    "name": "Albury Custom Pergolas",
+    "trade": "Pergolas, decks and outdoor carpentry",
+    "city": "Albury, NSW",
+    "serviceArea": [
+      "Albury"
+    ],
+    "phone": "0417 294 943"
+  },
+  "logo": {
+    "initials": "A",
+    "tagline": "Pergolas & Decks · Albury",
+    "svg": "/assets/logos/albury-custom-pergolas.svg"
+  },
+  "brand": {
+    "primary": "#7a5636",
+    "dark": "#2b2219",
+    "accent": "#e3d3b3"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "Albury Custom Pergolas",
+  "google": null,
+  "hero": {
+    "eyebrow": "Pergolas, decks & outdoor living · Albury",
+    "headline": "Custom pergolas and decks built in Albury.",
+    "subhead": "Owner-operator Nathan McAuliffe creates outdoor living areas: pergolas, decks, fences and gates, plus custom fabrication and welding repairs. Tell us about your project and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "Owner-operated",
+      "Custom built",
+      "Carpentry + fabrication"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Pergola",
+      "Deck",
+      "Fence, gate or privacy screen",
+      "Retaining wall",
+      "Fabrication or welding"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the Albury Custom Pergolas assistant. Planning a pergola, a deck or a new fence? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Outdoor living areas, made to fit.",
+    "body": "Albury Custom Pergolas is run by owner-operator Nathan McAuliffe. Every pergola and deck is built for the space it's in, with the carpentry and steel fabrication done by the same person, and the timber looked after long after the job's finished.",
+    "cards": [
+      {
+        "title": "Entertainers",
+        "body": "Pergolas and decks for the backyard."
+      },
+      {
+        "title": "Privacy seekers",
+        "body": "Fences, gates and privacy screens."
+      },
+      {
+        "title": "Sloping blocks",
+        "body": "Retaining walls that level things out."
+      }
+    ],
+    "closing": "Call or send a few details for a quote."
+  },
+  "problems": {
+    "headline": "Off-the-shelf rarely fits your yard.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Builders who never get back to you."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Extras added once it's underway."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A backyard left half built."
+      },
+      {
+        "title": "Sloppy, uneven finishing",
+        "body": "Boards rushed and left unoiled."
+      }
+    ],
+    "bridge": "You need one local builder who designs it for your space, builds it properly and finishes the timber right."
+  },
+  "solutions": {
+    "headline": "Pergolas, decks and everything around them.",
+    "services": [
+      {
+        "title": "Pergolas",
+        "body": "Custom timber and steel pergolas built for your backyard and how you use it.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Decks",
+        "body": "New decks in hardwoods like Silver Ash, oiled and maintained to keep the boards in top nick.",
+        "photo": "deck"
+      },
+      {
+        "title": "Fences, gates & fabrication",
+        "body": "Fences, gates, privacy screens, retaining walls, custom fabrication and welding repairs.",
+        "photo": "gate"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Design. Build. Done.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0417 294 943."
+      },
+      {
+        "title": "Design & quote",
+        "body": "Built around your space and budget."
+      },
+      {
+        "title": "The build",
+        "body": "Nathan builds it, start to finish."
+      },
+      {
+        "title": "Finishing",
+        "body": "Oiled, checked and cleaned up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Albury calls Nathan.",
+    "themes": [
+      {
+        "title": "Owner-operated",
+        "body": "You deal with Nathan directly."
+      },
+      {
+        "title": "Custom work",
+        "body": "Built for your yard, not off the shelf."
+      },
+      {
+        "title": "Timber and steel",
+        "body": "Carpentry plus fabrication and welding."
+      },
+      {
+        "title": "Ongoing care",
+        "body": "Back for deck maintenance when it's due."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Planning an outdoor living area?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What areas do you cover?",
+      "a": "We're based in Albury and work on homes around the area. Send your suburb and we'll confirm."
+    },
+    {
+      "q": "Do you build steel as well as timber?",
+      "a": "Yes. Along with carpentry, we do custom fabrication and welding, including welding repairs."
+    },
+    {
+      "q": "What timber do you use for decks?",
+      "a": "We'll talk through the options with you. Recent decks have used hardwoods like Silver Ash, oiled to bring out the colour."
+    },
+    {
+      "q": "Do you maintain decks after they're built?",
+      "a": "Yes. We come back to re-oil and maintain decks and pergolas so the boards stay in good condition."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Ask and we'll send the details along with your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
