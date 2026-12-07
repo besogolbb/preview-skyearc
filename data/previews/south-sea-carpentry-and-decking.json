@@ -1,0 +1,216 @@
+{
+  "_sources": {
+    "website": "None. Instagram https://www.instagram.com/south_sea_decking (public profile meta, checked 2026-12-07): 'South Sea Decking', 6,062 followers, 535 posts; bio: '7 x National Award Winning Deck Builder', '2024 Winner Illawarra & Southcoast Business Award', 'TrexPro platinum installer', phone 0426831876. Google search (checked 2026-12-07): WoodEvo Spring-Summer 2025-26 magazine lists 'South Sea Carpentry | Woonona'. Sheet: email southseacarpentry@gmail.com, Facebook page. Owner named Tom Dillon in Google reviews. Pergolas (from the sheet's sub-niche) could not be verified publicly, so they are not claimed.",
+    "listing": "Google Maps (user's Chrome, 2026-12-07): South Sea Decking, category Deck builder, 85 Stephen Dr, Woonona NSW 2517, +61 426 831 876, website field = instagram.com, 5.0 from 56 reviews. Chips: composite deck 4, full renovation 5, planter boxes 3, newtechwood deck 2, front deck 2, efficient crew 4, tidiness 4, bench seat 2, easy to deal with 6, beautiful finish 2. Reviews mention knock-down deck rebuilds with full frame replacement and a spa set into the deck, deck restorations with frame correction, composite decking (Trex/TimberTech/NewTechWood), built-in bench seating, planter boxes, built-in BBQ with storage, retaining wall replacement, renovations and general/custom carpentry, coordinating all trades. Reviews used verbatim: Kay Edgenton (a year ago), Clint Murdoch (2 years ago), The Bunders! (8 months ago), all 5 stars.",
+    "brand": "No brand online (social-only). Sampled from their Google listing cover photo (curved timber bench and fire pit): timber orange #aa5317, dark brown #462a14, cream #efd3ae. Sampled from their listing photo, not an official brand; confirm with the owner."
+  },
+  "gap": "There is no website at all: the Google listing's website button opens Instagram, so 56 five-star reviews send people to a social profile where the only way to ask for a quote is a DM or a phone call.",
+  "market": "AU",
+  "company": {
+    "name": "South Sea Carpentry & Decking",
+    "trade": "Decking and carpentry",
+    "city": "Illawarra, NSW",
+    "serviceArea": [
+      "Woonona",
+      "Northern Illawarra",
+      "Illawarra"
+    ],
+    "phone": "0426 831 876",
+    "credential": "TrexPro Platinum installer"
+  },
+  "logo": {
+    "initials": "SS",
+    "tagline": "Decking & Carpentry · Illawarra",
+    "svg": "/assets/logos/south-sea-carpentry-and-decking.svg"
+  },
+  "brand": {
+    "primary": "#aa5317",
+    "dark": "#462a14",
+    "accent": "#efd3ae"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "South Sea",
+  "google": {
+    "rating": 5.0,
+    "reviewCount": 56,
+    "profileUrl": "https://www.google.com/maps/place/South+Sea+Decking/@-34.3386505,150.9002615,15z/data=!4m6!3m5!1s0x6b131fa866855fa9:0xe9760fc706158953!8m2!3d-34.3386505!4d150.9002615!16s%2Fg%2F11fn4f41gm"
+  },
+  "hero": {
+    "eyebrow": "Award-winning deck builder · Illawarra",
+    "headline": "Decks and custom carpentry across the Illawarra.",
+    "subhead": "New composite decks, full deck rebuilds and built-ins from Tom and the team in Woonona. Tell us about your backyard and we'll get back to you with a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "5.0 from 56 Google reviews",
+      "TrexPro Platinum installer",
+      "Based in Woonona"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "New deck",
+      "Deck rebuild or restoration",
+      "Bench seats, planters or built-ins",
+      "Retaining wall",
+      "Renovation or other carpentry"
+    ]
+  },
+  "skyeGreeting": "G'day, I'm the South Sea Carpentry & Decking assistant. Thinking about a new deck, a rebuild or some built-ins? Tell me a bit about it and I'll help you get a quote.",
+  "about": {
+    "headline": "Backyards built to be lived in.",
+    "body": "South Sea Carpentry & Decking is Tom Dillon and his crew, based in Woonona and building decks across the Illawarra. They're a 7 x national award-winning deck builder, the 2024 winner at the Illawarra & South Coast Business Awards and a TrexPro Platinum installer.",
+    "cards": [
+      {
+        "title": "New decks",
+        "body": "Composite decks, front and back."
+      },
+      {
+        "title": "Tired old decks",
+        "body": "Rebuilt from the frame up."
+      },
+      {
+        "title": "Full renovations",
+        "body": "Carpentry, with every trade coordinated."
+      }
+    ],
+    "closing": "Call 0426 831 876 or send a few details to get started."
+  },
+  "problems": {
+    "headline": "A new deck shouldn't come with a list of headaches.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "Messages that sit unanswered for weeks."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "Rotten framing found, and the price jumps."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "A half-built deck and no crew in sight."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and old boards left in the yard."
+      }
+    ],
+    "bridge": "You need one local crew that explains the job, sorts the surprises and leaves it tidy."
+  },
+  "solutions": {
+    "headline": "From the frame to the finishing touches.",
+    "services": [
+      {
+        "title": "New composite decks",
+        "body": "Front and back decks in composite boards, including Trex, TimberTech and NewTechWood.",
+        "photo": "deck"
+      },
+      {
+        "title": "Deck rebuilds & restorations",
+        "body": "Knock-down rebuilds, frame correction and full frame replacement, even with a spa set into the deck.",
+        "photo": "framing"
+      },
+      {
+        "title": "Built-ins & custom carpentry",
+        "body": "Bench seating, planter boxes, BBQ storage, retaining walls and renovation carpentry.",
+        "photo": "pergola"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Call. Quote. Build. Enjoy.",
+    "steps": [
+      {
+        "title": "Tell us about it",
+        "body": "Use the form or call 0426 831 876."
+      },
+      {
+        "title": "Site visit & quote",
+        "body": "Ideas talked through, a clear price."
+      },
+      {
+        "title": "The build",
+        "body": "Kept updated at every stage."
+      },
+      {
+        "title": "Handover",
+        "body": "Walked through it, site left tidy."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why the Illawarra calls South Sea.",
+    "themes": [
+      {
+        "title": "Award-winning",
+        "body": "7 x national award winner and 2024 Illawarra & South Coast Business Award winner."
+      },
+      {
+        "title": "Composite specialists",
+        "body": "TrexPro Platinum installer."
+      },
+      {
+        "title": "Easy to deal with",
+        "body": "The most-mentioned topic in their Google reviews."
+      },
+      {
+        "title": "Tidy, efficient crew",
+        "body": "Tidiness and an efficient crew come up again and again."
+      }
+    ]
+  },
+  "realReviews": [
+    {
+      "author": "Kay Edgenton",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Tom and his team from South Sea Carpentry recently completed a knock down rebuild of our old deck.\n\nThe job was extensive, as it covered decks to all sides of our home and included the complete replacement of the existing framework and the removal and insertion of a new spa within the deck.\n\nWe are very impressed by the end result!\n\nTom and his team are perfectionists, their attention to detail is outstanding, they ensure every aspect of the job was completed to the highest standard and they found clever solutions when faced with unexpected issues.\n\nTom is approachable, always happy to explain the processes, everything from their punctuality, hard work, care and commitment ensured the best result possible and the quality of the materials used, was greatly appreciated by us both.\n\nWe highly recommend Tom, Dean and Sam to anyone looking for a high quality and  professional renovation."
+    },
+    {
+      "author": "Clint Murdoch",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Tom and his crew at South Sea Carpentry are amazing. Tom completed a deck restoration for us, including frame correction and replacing our old spotted gum with new composite decking. Tom and his crew are very meticulous, professional, and informative about everything they are doing for the job. Can’t fault them and definitely recommend."
+    },
+    {
+      "author": "The Bunders!",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "5/5 stars, would give more if we could.  Tom and the team were incredible and professional.  Everything was completed so quickly and the quality of the workmanship was exceptional.  Materials used are of an exceptional quality - we absolutely love our Timbertech deck!!  HUGE thanks to South Sea Decking - we highly recommend."
+    }
+  ],
+  "finalCta": {
+    "headline": "Ready for a deck you'll actually use?",
+    "body": "Send a few details and photos of the space, or pick a time to talk it through. You'll have a clear quote before any work is booked.",
+    "cta": "Get a quote",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "Where are you based?",
+      "a": "Woonona, building decks across the Illawarra."
+    },
+    {
+      "q": "What decking do you use?",
+      "a": "Mostly composite boards, including Trex (we're a TrexPro Platinum installer), TimberTech and NewTechWood. We'll talk you through the options at the quote."
+    },
+    {
+      "q": "Can you fix or rebuild my old deck?",
+      "a": "Yes. We do restorations with frame correction, and full knock-down rebuilds with new framework when the old frame is past saving."
+    },
+    {
+      "q": "Do you do more than decks?",
+      "a": "Yes. Built-in bench seats, planter boxes, BBQ storage, retaining walls and renovation carpentry, and we can coordinate the other trades."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to Tom and the team, you get a text and email confirmation, and we follow up to arrange a site visit and quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
