@@ -1,0 +1,190 @@
+{
+  "_sources": {
+    "website": "https://eandcconstruction.godaddysites.com/ (GoDaddy, checked 2026-12-07): banner 'Dis the Season,Get your Quote now', 'Building Trust with Quality Work', 'We'll get the job done!', 'Our Residential projects include both new construction and repairs/restorations ... we can also plan, manage, and build multi-phase jobs', 'Newark, Texas, United States', '(817) 230-9715'. Gallery pages: Awnings, Covered Patios, Decks, Fencing, Ramps, Stairs and Platforms, Tree House Decks, Patios, Pool Decks, She shed. Contact page form with photo attachments ('Got Photos of what you need to be done? Attach the photos below'); the 'Get A Quote' page returns 'Page Not Found'.",
+    "listing": "No Google Business Profile found (user's Chrome, 2026-12-07): searches for E & C Construction Newark TX / (817) 230-9715 only return 'E&C Metal Construction LLC' (different company, phone 817-718-7987). google = null.",
+    "brand": "Taken from their GoDaddy site: charcoal #303030 and steel blue #609dbf. Blue deepened to #2e6f96 for white text, lightened to #7fb5d4 as accent on charcoal #26292c."
+  },
+  "gap": "The 'Get A Quote' button in their menu leads to a 'Page Not Found' error, and there's no Google Business Profile, so the quote form is only reachable through the Contact page.",
+  "market": "US",
+  "company": {
+    "name": "E & C Construction",
+    "trade": "Decks, patios and fencing",
+    "city": "Newark, TX",
+    "serviceArea": [
+      "Newark",
+      "North Texas"
+    ],
+    "phone": "(817) 230-9715"
+  },
+  "logo": {
+    "initials": "EC",
+    "tagline": "Decks, Patios & Fencing · Newark, TX",
+    "svg": "/assets/logos/e-and-c-construction.svg"
+  },
+  "brand": {
+    "primary": "#2e6f96",
+    "dark": "#26292c",
+    "accent": "#7fb5d4"
+  },
+  "assetFolder": "carpentry",
+  "assistantName": "E & C Construction",
+  "google": null,
+  "hero": {
+    "eyebrow": "Decks · Covered patios · Fencing",
+    "headline": "Decks, patios and fencing in Newark.",
+    "subhead": "Decks, covered patios, awnings, fences, ramps and she sheds, from new builds to repairs. Send a few photos of what you need done and get a quote.",
+    "primaryCta": "Get a quote",
+    "trustLine": [
+      "New builds & repairs",
+      "Decks to she sheds",
+      "Send photos for a quote"
+    ],
+    "photo": "stairs"
+  },
+  "quoteField": {
+    "label": "Project type",
+    "options": [
+      "Deck / pool deck",
+      "Covered patio or awning",
+      "Fence",
+      "Ramp, stairs or platform",
+      "She shed"
+    ]
+  },
+  "skyeGreeting": "Hi, I'm the E & C Construction assistant. Thinking about a deck, a covered patio or a new fence? Tell me a bit about it, add a photo if you have one, and I'll help you get a quote.",
+  "about": {
+    "headline": "Building trust with quality work.",
+    "body": "E & C Construction builds outdoor living around Newark, Texas: decks, covered patios, awnings, fences, ramps and she sheds. Projects include both new construction and repairs, and bigger jobs can be planned and built in phases.",
+    "cards": [
+      {
+        "title": "Outdoor living",
+        "body": "Decks, patios and shade for Texas summers."
+      },
+      {
+        "title": "Access",
+        "body": "Ramps, stairs and platforms that are safe to use."
+      },
+      {
+        "title": "Property",
+        "body": "Fences and she sheds that fit the yard."
+      }
+    ],
+    "closing": "We'll get the job done."
+  },
+  "problems": {
+    "headline": "A backyard project shouldn't drag on all summer.",
+    "points": [
+      {
+        "title": "Unreturned calls & slow quotes",
+        "body": "You send photos and never hear back."
+      },
+      {
+        "title": "Vague pricing & surprise costs",
+        "body": "A deck price that changes once work starts."
+      },
+      {
+        "title": "Missed timelines",
+        "body": "Half-built for weeks while the season passes."
+      },
+      {
+        "title": "Messy job sites",
+        "body": "Offcuts and screws left in the grass."
+      }
+    ],
+    "bridge": "You need one crew that quotes from your photos, shows up and finishes clean."
+  },
+  "solutions": {
+    "headline": "Decks, patios, fences and more.",
+    "services": [
+      {
+        "title": "Decks & pool decks",
+        "body": "New decks, pool decks and even tree house decks, plus stairs and platforms.",
+        "photo": "deck"
+      },
+      {
+        "title": "Covered patios & awnings",
+        "body": "Covered patios, patios and awnings to get you out of the sun.",
+        "photo": "pergola"
+      },
+      {
+        "title": "Fencing, ramps & she sheds",
+        "body": "Fences, access ramps and she sheds, built new or repaired.",
+        "photo": "fence"
+      }
+    ]
+  },
+  "process": {
+    "headline": "Photos. Quote. Build. Done.",
+    "steps": [
+      {
+        "title": "Send photos",
+        "body": "Use the form or call (817) 230-9715."
+      },
+      {
+        "title": "Quote",
+        "body": "Scope and price agreed before work starts."
+      },
+      {
+        "title": "The build",
+        "body": "Clear communication and an organized site."
+      },
+      {
+        "title": "Final walkthrough",
+        "body": "Checked with you before we pack up."
+      }
+    ]
+  },
+  "why": {
+    "headline": "Why Newark calls E & C.",
+    "themes": [
+      {
+        "title": "Range",
+        "body": "Decks, patios, fences, ramps and sheds."
+      },
+      {
+        "title": "New or repair",
+        "body": "New construction and restorations."
+      },
+      {
+        "title": "Organized",
+        "body": "Budgeting, staffing and a tidy site."
+      },
+      {
+        "title": "Local",
+        "body": "Based in Newark, Texas."
+      }
+    ]
+  },
+  "realReviews": [],
+  "finalCta": {
+    "headline": "Got a backyard project in mind?",
+    "body": "Send a few details and photos, or pick a time to talk it through. You'll get a clear quote before any work is booked.",
+    "microcopy": "No pressure. Just a straight answer."
+  },
+  "faq": [
+    {
+      "q": "What do you build?",
+      "a": "Decks, pool decks, tree house decks, covered patios, patios, awnings, fences, ramps, stairs and platforms, and she sheds."
+    },
+    {
+      "q": "Do you do repairs too?",
+      "a": "Yes. Projects include both new construction and repairs and restorations."
+    },
+    {
+      "q": "Can I send photos for a quote?",
+      "a": "Yes. Attach photos of what you need done with the form and we'll use them to prepare your quote."
+    },
+    {
+      "q": "What areas do you cover?",
+      "a": "Newark, Texas and the surrounding North Texas area."
+    },
+    {
+      "q": "What happens after I send a request?",
+      "a": "Your details go straight to the E & C team, you get a text and email confirmation, and we follow up to arrange your quote."
+    }
+  ],
+  "embeds": {
+    "ghlFormUrl": "",
+    "ghlCalendarUrl": ""
+  }
+}
